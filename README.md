@@ -1,5 +1,9 @@
 # ToE calibration ledger
 
+Copyright 2026 Damian Arthur Palumbo
+
+Licensed under the Apache License, Version 2.0. See `LICENSE`. The catalogs in `vendor/` keep the terms of their publishers. `NOTICE` names those files.
+
 `toe.sqlite` is the reference data for the dial described in `To seriously dial in a Theory of Ev.txt`.
 
 Published numbers live in `measurement` and `pdg_particle`. A candidate equation is written to `theory_run` and `prediction`. The view `v_score` compares them. It does not change the published rows.

@@ -1,0 +1,12 @@
+ToE calibration ledger
+Copyright 2026 Damian Arthur Palumbo
+
+This project is licensed under the Apache License, Version 2.0.
+
+The files in vendor/ are published catalogs copied so the ledger can be rebuilt. They keep the terms of their publishers. The Apache license does not replace those terms.
+
+- vendor/allascii.txt — NIST CODATA 2022
+- vendor/mass_width_2024.txt — Particle Data Group 2024
+- vendor/SPARC_Lelli2016c.mrt — Lelli, McGaugh, and Schombert, Astron. J. 152, 157 (2016)
+- vendor/MassModels_Lelli2016c.mrt — the same SPARC release
+- vendor/Pantheon+SH0ES.dat and vendor/Pantheon+SH0ES_STAT+SYS.cov — Pantheon+SH0ES
