@@ -1,0 +1,5 @@
+*.sqlite binary
+*.cov binary
+*.dat binary
+*.mrt binary
+*.txt text eol=lf

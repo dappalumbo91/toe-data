@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToE dial</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <strong>ToE dial</strong>
+      <span id="run">Reading the ledger…</span>
+    </div>
+    <nav>
+      <button type="button" id="mode-dials" class="on">Dials</button>
+      <button type="button" id="mode-galaxy">Galaxy disk</button>
+      <button type="button" id="mode-shape">Missing pull</button>
+      <button type="button" id="walk">Walk the misses</button>
+      <button type="button" id="orbit" class="on">Orbit</button>
+    </nav>
+    <div id="counts"></div>
+  </header>
+  <aside id="list-wrap">
+    <div class="filters">
+      <button type="button" data-filter="all" class="on">All</button>
+      <button type="button" data-filter="inside">Inside</button>
+      <button type="button" data-filter="miss">Misses</button>
+      <button type="button" data-filter="open">Open</button>
+    </div>
+    <div id="faces"></div>
+    <div id="list"></div>
+  </aside>
+  <main>
+    <canvas id="view"></canvas>
+    <div id="float-label" hidden></div>
+    <p id="hint">Drag to look. Scroll to zoom. The glass column is the published ±1σ bar, in z. A bead above or below that glass is outside the bar.</p>
+  </main>
+  <aside id="detail">
+    <p class="muted">Select a dial or a galaxy.</p>
+  </aside>
+  <script src="/app.js"></script>
+</body>
+</html>
