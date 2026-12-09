@@ -5,7 +5,7 @@ Per Damian (2026-12-09 12:53 ET): "sift through the ones that are correct or clo
 - **(a) mismatch:** a repo copy that does not match the source it cites (misprint, rounding, dropped sign, wrong attribution).
 - **(b) superseded edition:** an older edition replaced by a newer edition of the same source series: CODATA 2018 → 2022; PDG 2022/2024 → PDG 2026 (F. Takahashi et al., IJMPA 41, 2630011 (2026)).
 - **(c) independent disagreement:** different experiments, methods, schemes or analyses. These are kept side by side, unchanged.
-- **Uncertain:** not clearly (b) or (c). Kept and listed for Damian.
+- **Uncertain:** none left (all five groups decided by Damian, 13:05; the light-quark label decided at 13:17).
 
 Discarded values are logged in `reports/discarded.md` and `reports/discarded.jsonl` and are no longer records. The discard was applied by `tools/sift_outdated.py`.
 
@@ -78,7 +78,7 @@ The ledger rows are updated in place (ids kept) to the newest verified prints; t
 - #5550 σ0_had: the same print, relabelled to PDG 2026 (Table 10.3).
 - GW150914, 6 rows (#452-457): GWTC-1 Table III replaces the detection-paper prints.
 - `pdg_particle`: 49 of 231 rows changed to the 2026 Monte Carlo file (ids kept). The 2026 file adds one particle, f(2)(2150), which is not imported because `particle_account` has no row for it.
-- Kept because the update needs a decision: ledger #365-367 (m_u, m_d, m_s at 2 GeV). PDG 2026 prints them symmetric with "CL = 90%" (2.16 ± 0.07, 4.70 ± 0.07, 92.9 ± 0.7 MeV), but the approved label mapping has only the PDG-2024 `as_published` row ("asymmetric standard uncertainty") for them, and the new print has no approved label. Adding a mapping row is Damian's call.
+- Ledger #365-367 (m_u, m_d, m_s at 2 GeV): updated to the PDG 2026 quark summary table prints (2.16 ± 0.07, 4.70 ± 0.07, 92.9 ± 0.7 MeV, each "CL = 90%") after Damian approved mapping row 33 at 13:17 (label "uncertainty at CL = 90%"). The replaced PDG 2024 prints are in reports/discarded.md section 2. The pdg-2024 source was then dropped: no row used it any more.
 - Narrative text, derived residuals and four dataset/checklist/pathway notes that quoted the old prints were updated: solutions m-H, m-W, m-Z, ckm-row1, Y_p, D_H, Li7_H, tau-n, gw150914; failure rows fields-lithium (z 4.00 → 4.29), fields-deuterium (z 0.17 → 0.47), ckm-uncorrelated (z -2.24 unchanged to two decimals, sum 0.99836).
 - Quoted PDG 2024 review statements (the 0.9983(7) first-row sum, Review 67) are left as quotations of that edition.
 
@@ -102,4 +102,4 @@ The ledger rows are updated in place (ids kept) to the newest verified prints; t
   - The 2 Lean rows with (a) wrong-attribution conflicts (D/H, Li/H) are counted under (b) because their values are the older PDG 2024 prints.
 - **Class (a) discarded on its own:** 0.
 - **Class (c) discarded:** 0. Every (c) member is kept side by side.
-- **Uncertain:** none left from the first sift (all five groups decided by Damian, 13:05). Open: the ledger m_u, m_d, m_s rows need a label-mapping decision.
+- **Uncertain:** none left (all five groups decided by Damian, 13:05; the light-quark label decided at 13:17).

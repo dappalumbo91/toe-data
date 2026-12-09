@@ -43,6 +43,7 @@ PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.
 | 30 | fsot-coffee |  | all rows (unc_text_blank=False) | (unmapped) | no uncertainty printed only where the uncertainty text is also blank; otherwise unmapped |
 | 31 | fsot-coffee | +/- (type not stated) | all rows | uncertainty as printed, level not stated | approved as proposed |
 | 32 | record | 68% intervals as printed (minus, plus) | FSOT-2.1-Cpp | 68% interval | Cpp CPL (w0, w_a) file header wording; PGI's 68% interval covers asymmetric 68% intervals |
+| 33 | measurement | 90pct | pdg-2026 | uncertainty at CL = 90% | PDG 2026 quark summary table prints the light-quark masses m_u, m_d, m_s at 2 GeV with "CL = 90%"; existing label uncertainty at CL = 90% (Damian, Dec 9, 2026 13:17) |
 
 Records imported from procedural-generated-intelligence already carry PGI labels, so their mapped label is the same label. Records with no label wording in their source (most FSOT-2.1-Cpp rows, whose files give sigma columns only; all SolCascade and FSOT-2.1-Lean rows) stay unmapped.
 
