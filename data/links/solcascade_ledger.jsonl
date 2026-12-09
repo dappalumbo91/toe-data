@@ -1,0 +1,7 @@
+{"key": "codata2022.avogadro_constant", "measurements": [44], "records": ["solcascade.avogadro_per_mol"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.boltzmann_constant", "measurements": [51], "records": ["solcascade.boltzmann_j_k"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.electron_mass", "measurements": [96], "records": ["solcascade.electron_mass_kg"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.elementary_charge", "measurements": [121], "records": ["solcascade.elementary_charge_c"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.inverse_fine-structure_constant", "measurements": [158], "records": ["solcascade.alpha_inverse"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.planck_constant", "measurements": [260], "records": ["solcascade.planck_h_j_s"], "basis": "same quantity name in the CODATA 2022 listing"}
+{"key": "codata2022.speed_of_light_in_vacuum", "measurements": [319], "records": ["solcascade.speed_of_light_m_s"], "basis": "same quantity name in the CODATA 2022 listing"}

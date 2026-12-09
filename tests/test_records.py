@@ -10,7 +10,7 @@ from tests.helpers import ROOT, connect
 from toedata import store
 from toedata.exact import as_text, parse_printed
 
-ROLES = {"measured", "definition", "bound", "measured_reference", "accepted_value", "catalog_row",
+ROLES = {"measured", "definition", "bound", "measured_reference", "accepted_value", "catalog_row", "fit_coefficient",
          "standard_model_value", "review_average"}
 RULE_CATEGORIES = {"gate", "tolerance", "freeze", "scoring", "pin", "convention", "policy", "design", "contract"}
 
