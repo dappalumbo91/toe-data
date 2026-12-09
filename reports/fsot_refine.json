@@ -376,6 +376,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 77.30043668590592,
    "delta_sum_z2": -0.09025654435441766,
+   "delta_sum_z2_without_h0dn_row": -0.09025654435441766,
    "inside_broken": [],
    "outside_to_inside": [],
    "verdict": "improves the total without breaking an inside leaf"
@@ -473,6 +474,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 70.47440015199979,
    "delta_sum_z2": -6.916293078260551,
+   "delta_sum_z2_without_h0dn_row": -6.916293078260555,
    "inside_broken": [
     "sin2_13",
     "delta_cp",
@@ -529,6 +531,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 376.0541610396294,
    "delta_sum_z2": 298.663467809369,
+   "delta_sum_z2_without_h0dn_row": 298.663467809369,
    "inside_broken": [
     "m_W",
     "m_Z"
@@ -572,6 +575,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 441.61806609645635,
    "delta_sum_z2": 364.227372866196,
+   "delta_sum_z2_without_h0dn_row": 364.22737286619605,
    "inside_broken": [],
    "outside_to_inside": [],
    "verdict": "rejected: raises the total"
@@ -622,6 +626,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 89.31074653399995,
    "delta_sum_z2": 11.920053303739607,
+   "delta_sum_z2_without_h0dn_row": -3.968041255087705,
    "inside_broken": [],
    "outside_to_inside": [
     "H0"
@@ -662,6 +667,7 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 78.7787956969609,
    "delta_sum_z2": 1.388102466700559,
+   "delta_sum_z2_without_h0dn_row": 1.388102466700559,
    "inside_broken": [
     "Omega_m"
    ],
@@ -702,18 +708,212 @@
    "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 92.03075058441775,
    "delta_sum_z2": 14.640057354157406,
+   "delta_sum_z2_without_h0dn_row": 14.640057354157399,
    "inside_broken": [
     "omega_c"
    ],
    "outside_to_inside": [],
    "verdict": "rejected: breaks an inside leaf"
+  },
+  {
+   "id": "cosmo-age-route",
+   "title": "Cosmology route D: H0 from FSOT's Age leaf and physical densities (Ω_m, Ω_Λ follow)",
+   "miss": [
+    "H0"
+   ],
+   "fsot_now": "FSOT's h-free physical densities ω_b = |S_cosm|(1−S_chem) and ω_c = (1−S_chem)φA_in fix ω_m = ω_b + ω_c + ω_ν. Its h-carrying leaves are separate closed forms: H0 = 100(1 + S_cosm·A_bleed/A_in), Ω_m = C_eff·C·ln π, Age = A_in·φ + φ⁵, θ* = P_base·φ − γ², r* = π³/P_base − φ.",
+   "missing_piece": "Planck's definitions: flat ΛCDM Friedmann background with T0, N_eff (one 0.06 eV neutrino), Ω_m = ω_m/h² and Ω_Λ = 1 − Ω_m − Ω_r. h is solved from the named FSOT leaf instead of being a separate closed form; Ω_m and Ω_Λ then follow. No new parameter.",
+   "sources": [
+    "planck2018-vi-table2",
+    "hu-sugiyama-1996-e1",
+    "planck2018-vi-table1"
+   ],
+   "notes": [
+    "Age(h) = FSOT's Age leaf A_in·φ + φ⁵: H0 = 67.265, Ω_m = 0.31758, Ω_Λ = 0.68234, Age = 13.7872 Gyr, 100θ* = 1.04254"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "H0",
+     "variant": "planck_2018_lcdm",
+     "measurement_id": 408,
+     "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 67.26531653665006,
+     "z_before": 2.0092510441234563,
+     "z_after": -0.1753397469443293,
+     "bar_before": "outside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "H0",
+     "variant": "h0dn_2026_local",
+     "measurement_id": 409,
+     "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 67.26531653665006,
+     "z_before": -6.240746217497943,
+     "z_after": -7.6971400782098,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "Omega_m",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 405,
+     "measured": "0.3153 ± 0.0073",
+     "before": 0.31532918824500666,
+     "after": 0.31758309587418426,
+     "z_before": 0.003998389726936905,
+     "z_after": 0.31275285947729287,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Omega_L",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 407,
+     "measured": "0.6847 ± 0.0073",
+     "before": 0.6827360381352781,
+     "after": 0.6823371415051365,
+     "z_before": -0.26903587187971495,
+     "z_after": -0.32367924587171326,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 93.81358584901713,
+   "delta_sum_z2": 16.42289261875679,
+   "delta_sum_z2_without_h0dn_row": -3.87615941361188,
+   "inside_broken": [],
+   "outside_to_inside": [
+    "H0"
+   ],
+   "verdict": "rejected: raises the total"
+  },
+  {
+   "id": "cosmo-acoustic-route",
+   "title": "Cosmology route E: H0 from FSOT's θ* and r* leaves and physical densities (Ω_m, Ω_Λ follow)",
+   "miss": [
+    "H0"
+   ],
+   "fsot_now": "FSOT's h-free physical densities ω_b = |S_cosm|(1−S_chem) and ω_c = (1−S_chem)φA_in fix ω_m = ω_b + ω_c + ω_ν. Its h-carrying leaves are separate closed forms: H0 = 100(1 + S_cosm·A_bleed/A_in), Ω_m = C_eff·C·ln π, Age = A_in·φ + φ⁵, θ* = P_base·φ − γ², r* = π³/P_base − φ.",
+   "missing_piece": "Planck's definitions: flat ΛCDM Friedmann background with T0, N_eff (one 0.06 eV neutrino), Ω_m = ω_m/h² and Ω_Λ = 1 − Ω_m − Ω_r. h is solved from the named FSOT leaf instead of being a separate closed form; Ω_m and Ω_Λ then follow. No new parameter.",
+   "sources": [
+    "planck2018-vi-table2",
+    "hu-sugiyama-1996-e1",
+    "planck2018-vi-table1"
+   ],
+   "notes": [
+    "D_M(z*) = r*/θ* with FSOT's leaves r* = π³/P_base − φ, θ* = P_base·φ − γ²: H0 = 66.577, Ω_m = 0.32418, Ω_Λ = 0.67574, Age = 13.8490 Gyr, 100θ* = 1.04048"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "H0",
+     "variant": "planck_2018_lcdm",
+     "measurement_id": 408,
+     "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 66.57725187949836,
+     "z_before": 2.0092510441234563,
+     "z_after": -1.4495335564845127,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "H0",
+     "variant": "h0dn_2026_local",
+     "measurement_id": 409,
+     "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 66.57725187949836,
+     "z_before": -6.240746217497943,
+     "z_after": -8.546602617903256,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "Omega_m",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 405,
+     "measured": "0.3153 ± 0.0073",
+     "before": 0.31532918824500666,
+     "after": 0.3241813518720512,
+     "z_before": 0.003998389726936905,
+     "z_after": 1.2166235441166016,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "Omega_L",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 407,
+     "measured": "0.6847 ± 0.0073",
+     "before": 0.6827360381352781,
+     "after": 0.67573722832149,
+     "z_before": -0.26903587187971495,
+     "z_after": -1.2277769422616447,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 112.4674667410294,
+   "delta_sum_z2": 35.07677351076906,
+   "delta_sum_z2_without_h0dn_row": 0.9792705536331425,
+   "inside_broken": [
+    "Omega_m",
+    "Omega_L"
+   ],
+   "outside_to_inside": [],
+   "verdict": "rejected: breaks an inside leaf"
+  },
+  {
+   "id": "cosmo-flat-lambda",
+   "title": "Cosmology F: Ω_Λ from flatness, 1 − Ω_m − Ω_r, with FSOT's Ω_m and H0",
+   "miss": [
+    "Omega_L"
+   ],
+   "fsot_now": "Ω_Λ = S_quant/e + γ² = 0.68274 and Ω_m = C_eff·C·ln π are separate leaves; Ω_m + Ω_Λ = 0.99807, so together they imply Ω_K ≈ +0.0019 in a model Planck fits as flat.",
+   "missing_piece": "Planck's base model is flat (Ω_K = 0): Ω_Λ = 1 − Ω_m − Ω_r, with Ω_r from T0 and N_eff. No new parameter.",
+   "sources": [
+    "planck2018-vi-table2"
+   ],
+   "notes": [
+    "Ω_r = 7.704e-05; Ω_Λ = 0.68459"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "Omega_L",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 407,
+     "measured": "0.6847 ± 0.0073",
+     "before": 0.6827360381352781,
+     "after": 0.6845937749263797,
+     "z_before": -0.26903587187971495,
+     "z_after": -0.014551379947977585,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 77.31852467256064,
+   "delta_sum_z2": -0.07216855769969754,
+   "delta_sum_z2_without_h0dn_row": -0.07216855769969044,
+   "inside_broken": [],
+   "outside_to_inside": [],
+   "verdict": "improves the total without breaking an inside leaf"
   }
  ],
  "combined_improving": {
   "ids": [
-   "ckm-exact"
+   "ckm-exact",
+   "cosmo-flat-lambda"
   ],
-  "sum_z2_after": 77.30043668590592
+  "sum_z2_after": 77.22826812820624
  },
  "adopted": [
   {
@@ -937,6 +1137,441 @@
   "stored_freeze": "The Lean freeze stores sigma_equivalent 1.0 for w_a against 'measured -1.018' (reference DESI_DR2); -1.018 is not a value printed in DESI DR2 Table V. The freeze and its gate are not changed.",
   "ledger_status": "Ledger: the rows are not in data/ledger yet, because the source label (68pct and 68% upper limit) needs a label-mapping row for desi-dr2, which needs Damian's approval; see tools/ledger_desi_wa.py"
  },
+ "weak_spots": {
+  "h0_reading": [
+   {
+    "row": "#408 planck_2018_lcdm",
+    "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+    "dial": true,
+    "z": 2.0092510441234563
+   },
+   {
+    "row": "#409 h0dn_2026_local",
+    "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+    "dial": true,
+    "z": -6.240746217497943
+   },
+   {
+    "row": "#410 h0dn_quoted_early",
+    "measured": "67.24 ± 0.35 km s^-1 Mpc^-1",
+    "dial": false,
+    "z": 3.4428444680762027
+   },
+   {
+    "row": "#411 desi_dr2_bbn_bao",
+    "measured": "68.51 ± 0.58 km s^-1 Mpc^-1",
+    "dial": false,
+    "z": -0.11207661409196429
+   },
+   {
+    "row": "#438 planck_2018_lensing_bao",
+    "measured": "67.9 +1.2 −1.3 km s^-1 Mpc^-1",
+    "dial": false,
+    "z": 0.45416296985555016
+   },
+   {
+    "row": "DESI DR2 eq. (20), DESI+BBN+θ*",
+    "measured": "68.45 ± 0.47",
+    "dial": false,
+    "z": -0.010647736539014921,
+    "source": "desi-dr2-eq19-21",
+    "context_only": true
+   },
+   {
+    "row": "DESI DR2 eq. (21), DESI+CMB (flat ΛCDM)",
+    "measured": "68.17 ± 0.28",
+    "dial": false,
+    "z": 0.9821270136666574,
+    "source": "desi-dr2-eq19-21",
+    "context_only": true
+   },
+   {
+    "row": "Planck 2018 VI Table 2, TT,TE,EE+lowE+lensing+BAO",
+    "measured": "67.66 ± 0.42",
+    "dial": false,
+    "z": 1.8690370567301648,
+    "source": "planck2018-vi-table2",
+    "context_only": true
+   }
+  ],
+  "early_routes": {
+   "omega_m": 0.14369437192739432,
+   "omega_nu": 0.0006469304122086044,
+   "omega_rad": 3.608957728131455e-05,
+   "z_star_HS96": 1091.8345009193038,
+   "D_M_target_mpc": 13878.247721417143,
+   "inputs": {
+    "omega_b_leaf": 0.02246162141864744,
+    "omega_c": 0.12058582009653829,
+    "N_eff": 3.045134203496527,
+    "T_cmb_leaf": 2.7247116903430664,
+    "theta_star": 0.01040475951507544,
+    "r_star": 144.39983003198907,
+    "age": 13.787196119245323,
+    "Omega_m": 0.31532918824500666,
+    "H0": 68.44499556382667
+   },
+   "validation_at_planck": {
+    "D_M_code_over_printed_r_star_over_theta_star_minus_1": -1.1636043087404069e-05,
+    "age_code_gyr": 13.79706209243433,
+    "age_printed_gyr": 13.797,
+    "Omega_m_code": 0.3151995292521562,
+    "Omega_m_printed": 0.3153,
+    "z_star_HS96_at_planck": 1091.9084104579476,
+    "z_star_printed": 1089.92
+   },
+   "routes": [
+    {
+     "route": "H0 leaf",
+     "how": "H0 = 100·(1 + S_cosm·A_bleed/A_in)",
+     "H0": 68.44499556382667,
+     "Omega_m": 0.3067300738001674,
+     "Omega_L_flat": 0.6931928893712189,
+     "age_gyr": 13.682769833649852,
+     "theta_star_100": 1.0460596255928152,
+     "z_H0_planck": 2.0092510441234563,
+     "z_H0_h0dn": -6.240746217497943,
+     "z_Omega_m_planck": -1.1739624931277535,
+     "z_Omega_L_planck": 1.163409502906705,
+     "z_age_planck_printed": -4.966528971745601,
+     "z_theta_star_planck_printed": 15.998792234887949
+    },
+    {
+     "route": "Ω_m route",
+     "how": "h = √(ω_m/Ω_m) with FSOT's Ω_m leaf C_eff·C·ln π",
+     "H0": 67.50528774899908,
+     "Omega_m": 0.3153291882450067,
+     "Omega_L_flat": 0.684591615214756,
+     "age_gyr": 13.76580073388086,
+     "theta_star_100": 1.043258194690902,
+     "z_H0_planck": 0.26905138703533543,
+     "z_H0_h0dn": -7.400879322223357,
+     "z_Omega_m_planck": 0.00399838972694451,
+     "z_Omega_L_planck": -0.014847230855342173,
+     "z_age_planck_printed": -1.356489831266958,
+     "z_theta_star_planck_printed": 6.961918357748939
+    },
+    {
+     "route": "Age route",
+     "how": "Age(h) = FSOT's Age leaf A_in·φ + φ⁵",
+     "H0": 67.26531653665006,
+     "Omega_m": 0.31758309587418426,
+     "Omega_L_flat": 0.6823371415051365,
+     "age_gyr": 13.787196115327463,
+     "theta_star_100": 1.0425402591930275,
+     "z_H0_planck": -0.1753397469443293,
+     "z_H0_h0dn": -7.6971400782098,
+     "z_Omega_m_planck": 0.31275285947729287,
+     "z_Omega_L_planck": -0.32367924587171326,
+     "z_age_planck_printed": -0.4262558553277251,
+     "z_theta_star_planck_printed": 4.645997396863204
+    },
+    {
+     "route": "acoustic route",
+     "how": "D_M(z*) = r*/θ* with FSOT's leaves r* = π³/P_base − φ, θ* = P_base·φ − γ²",
+     "H0": 66.57725187949836,
+     "Omega_m": 0.3241813518720512,
+     "Omega_L_flat": 0.67573722832149,
+     "age_gyr": 13.848982309335902,
+     "theta_star_100": 1.0404759515588953,
+     "z_H0_planck": -1.4495335564845127,
+     "z_H0_h0dn": -8.546602617903256,
+     "z_Omega_m_planck": 1.2166235441166016,
+     "z_Omega_L_planck": -1.2277769422616447,
+     "z_age_planck_printed": 2.260100405908762,
+     "z_theta_star_planck_printed": -2.0130594874343255
+    }
+   ]
+  },
+  "omega_m_pairing": [
+   {
+    "route": "H0 leaf",
+    "Omega_m": 0.3067300738001674,
+    "z_planck": -1.1739624931277535,
+    "z_desi_cmb": 1.1194649444909444
+   },
+   {
+    "route": "Ω_m route",
+    "Omega_m": 0.3153291882450067,
+    "z_planck": 0.00399838972694451,
+    "z_desi_cmb": 3.5081078458351933
+   },
+   {
+    "route": "Age route",
+    "Omega_m": 0.31758309587418426,
+    "z_planck": 0.31275285947729287,
+    "z_desi_cmb": 4.134193298384511
+   },
+   {
+    "route": "acoustic route",
+    "Omega_m": 0.3241813518720512,
+    "z_planck": 1.2166235441166016,
+    "z_desi_cmb": 5.967042186680887
+   },
+   {
+    "route": "Ω_m leaf as is (C_eff·C·ln π)",
+    "Omega_m": 0.31532918824500666,
+    "z_planck": 0.003998389726936905,
+    "z_desi_cmb": 3.5081078458351778
+   }
+  ],
+  "bbn": {
+   "meta": {
+    "code": "PRyMordial",
+    "repo": "https://github.com/vallima/PRyMordial",
+    "commit": "725d8a8db3ad5ea2630580d825c9d0d69ed76533",
+    "commit_date": "2026-05-08T14:07:06+02:00",
+    "paper": "A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061",
+    "license": "GPL-3.0 (code not vendored; only its outputs)",
+    "environment": {
+     "python": "3.13.5",
+     "numpy": "2.5.5",
+     "scipy": "1.18.1",
+     "numba": "0.68.1"
+    },
+    "settings": {
+     "network": "full 63-reaction network (smallnet_flag False)",
+     "julia_flag": false,
+     "tau_n_s": 878.4,
+     "tau_n_source": "toe-data #423, PDG 2026 BBN input",
+     "N_eff_target": 3.045134203496527,
+     "N_eff_target_formula": "3 + 2*POOF*SUCTION (stored FSOT leaf)",
+     "N_eff_sm_prymordial": 3.04438852027702,
+     "DeltaNeff": 0.0007456832195074092,
+     "rate_sets": {
+      "primat": "PRyMordial default (PRIMAT key rates)",
+      "nacreii": "nacreii_flag True + ReloadKeyRates() (NACRE II key rates)"
+     }
+    },
+    "notes": [
+     "Runs are deterministic (three repeats of the engine-η run gave identical output).",
+     "Near η = 5.98e-10 the PRIMAT-rate D/H is not smooth at the 0.1% level in η (see dh_route_iterations_primat); the D/H-route η is the iterate closest to FSOT's D/H (2.54504e-5 vs 2.54468e-5).",
+     "The D/H-route run under NACRE II reuses the PRIMAT-route η; it is not re-solved."
+    ],
+    "measured": {
+     "D_H": "#419 (25.08 ± 0.29) × 10^-6",
+     "Y_p": "#420 0.245 ± 0.003",
+     "Li7_H": "#422 (1.45 ± 0.25) × 10^-10"
+    }
+   },
+   "rows": [
+    {
+     "rates": "primat",
+     "input": "Planck ω_b 0.02237, SM N_eff (code check)",
+     "eta10": 6.123751832136589,
+     "omega_b": 0.02237,
+     "N_eff": 3.04438852027702,
+     "D_H": 2.447125832561711e-05,
+     "z_D_H": -2.0991092220099694,
+     "Y_p": 0.2469163915257096,
+     "z_Y_p": 0.6387971752365348,
+     "Y_p_cmb_convention": 0.24559038210705503,
+     "Li7_H": 5.463584545922019e-10,
+     "z_Li7_H": 16.054338183688078
+    },
+    {
+     "rates": "primat",
+     "input": "FSOT η leaf Poof¹¹/(πγ)",
+     "eta10": 6.139749535425554,
+     "omega_b": 0.022428439439151678,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.4353376125719148e-05,
+     "z_D_H": -2.505599566485698,
+     "Y_p": 0.24695057954736674,
+     "z_Y_p": 0.650193182455581,
+     "Y_p_cmb_convention": 0.2456244464119456,
+     "Li7_H": 5.4970027742307e-10,
+     "z_Li7_H": 16.188011096922796
+    },
+    {
+     "rates": "primat",
+     "input": "Planck ω_b 0.02237 (reference)",
+     "eta10": 6.123751832136589,
+     "omega_b": 0.02237,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.444533543775684e-05,
+     "z_D_H": -2.1884984904936595,
+     "Y_p": 0.2469260286325341,
+     "z_Y_p": 0.6420095441780349,
+     "Y_p_cmb_convention": 0.2455999843382386,
+     "Li7_H": 5.466696203843223e-10,
+     "z_Li7_H": 16.06678481537289
+    },
+    {
+     "rates": "primat",
+     "input": "D/H route (η that reproduces FSOT's D/H)",
+     "eta10": 5.979914953349941,
+     "omega_b": 0.02184456541893621,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.545041027224396e-05,
+     "z_D_H": 1.2772768008412347,
+     "Y_p": 0.2466996603284153,
+     "z_Y_p": 0.5665534428051048,
+     "Y_p_cmb_convention": 0.24537443558497138,
+     "Li7_H": 5.19976094654563e-10,
+     "z_Li7_H": 14.99904378618252
+    },
+    {
+     "rates": "primat",
+     "input": "Ω_m h² route (Ω_m h² − ω_c − ω_ν)",
+     "eta10": 7.251593607516173,
+     "omega_b": 0.02648999395253719,
+     "N_eff": 3.045141104785468,
+     "D_H": 1.8433678930523863e-05,
+     "z_D_H": -22.91834851543496,
+     "Y_p": 0.24853556721625006,
+     "z_Y_p": 1.1785224054166876,
+     "Y_p_cmb_convention": 0.247203716694328,
+     "Li7_H": 7.634864731496416e-10,
+     "z_Li7_H": 24.739458925985662
+    },
+    {
+     "rates": "primat",
+     "input": "FSOT ω_b leaf abs(S_cosm)·(1−S_chem)",
+     "eta10": 6.148833049405486,
+     "omega_b": 0.02246162141864744,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.4329315727580335e-05,
+     "z_D_H": -2.5885664566195374,
+     "Y_p": 0.24696434230745234,
+     "z_Y_p": 0.6547807691507831,
+     "Y_p_cmb_convention": 0.2456381593731898,
+     "Li7_H": 5.50562474904879e-10,
+     "z_Li7_H": 16.222498996195156
+    },
+    {
+     "rates": "nacreii",
+     "input": "FSOT η leaf Poof¹¹/(πγ)",
+     "eta10": 6.139749535425554,
+     "omega_b": 0.022428439439151678,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.4899964231791312e-05,
+     "z_D_H": -0.6208129938230645,
+     "Y_p": 0.24686635004313942,
+     "z_Y_p": 0.6221166810464751,
+     "Y_p_cmb_convention": 0.24554052174038432,
+     "Li7_H": 5.202808114981172e-10,
+     "z_Li7_H": 15.011232459924688
+    },
+    {
+     "rates": "nacreii",
+     "input": "Planck ω_b 0.02237 (reference)",
+     "eta10": 6.123751832136589,
+     "omega_b": 0.02237,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.500570671691456e-05,
+     "z_D_H": -0.25618373477737627,
+     "Y_p": 0.2468429451057572,
+     "z_Y_p": 0.6143150352523977,
+     "Y_p_cmb_convention": 0.24551720152506215,
+     "Li7_H": 5.174067899585673e-10,
+     "z_Li7_H": 14.896271598342691
+    },
+    {
+     "rates": "nacreii",
+     "input": "D/H route (η that reproduces FSOT's D/H)",
+     "eta10": 5.979914953349941,
+     "omega_b": 0.02184456541893621,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.6045441595914853e-05,
+     "z_D_H": 3.3291089514305265,
+     "Y_p": 0.24661550418726338,
+     "z_Y_p": 0.538501395754463,
+     "Y_p_cmb_convention": 0.2452905843110087,
+     "Li7_H": 4.906668998783187e-10,
+     "z_Li7_H": 13.826675995132748
+    },
+    {
+     "rates": "nacreii",
+     "input": "Ω_m h² route (Ω_m h² − ω_c − ω_ν)",
+     "eta10": 7.251593607516173,
+     "omega_b": 0.02648999395253719,
+     "N_eff": 3.045141104785468,
+     "D_H": 1.8871549177466607e-05,
+     "z_D_H": -21.408451112184117,
+     "Y_p": 0.2484452028574855,
+     "z_Y_p": 1.1484009524951693,
+     "Y_p_cmb_convention": 0.24711367733929987,
+     "Li7_H": 7.298762839388156e-10,
+     "z_Li7_H": 23.395051357552624
+    },
+    {
+     "rates": "nacreii",
+     "input": "FSOT ω_b leaf abs(S_cosm)·(1−S_chem)",
+     "eta10": 6.148833049405486,
+     "omega_b": 0.02246162141864744,
+     "N_eff": 3.045141104785468,
+     "D_H": 2.4852495503322372e-05,
+     "z_D_H": -0.7844982644056145,
+     "Y_p": 0.24687812319677044,
+     "z_Y_p": 0.6260410655901475,
+     "Y_p_cmb_convention": 0.24555225228006008,
+     "Li7_H": 5.21042913241364e-10,
+     "z_Li7_H": 15.04171652965456
+    }
+   ]
+  },
+  "vud": {
+   "fsot_now": "|V_ud| = 0.974324 from FSOT's λ = 0.225150 (unitary row); z = +2.04 against PDG 2026 0.97367 ± 0.00032 (toe-data #356, superallowed β decay).",
+   "high_scale_reading": {
+    "what": "Read FSOT's λ as the Cabibbo angle at a high scale (up to 10 TeV) and run it to MZ with the printed SM values (Antusch & Maurer 2013, Table 1: θ12^q = 0.22736 at 10 TeV, 0.22735 at MZ).",
+    "printed_ratio_theta12_MZ_over_10TeV": 0.9999560168895144,
+    "vud_after": 0.974326468525046,
+    "z_after": 2.051464140768663,
+    "delta_z": 0.007027617300245037,
+    "verdict": "No effect: θ12^q changes by 1 part in 2×10⁵ between MZ and 10 TeV and is untouched by SUSY threshold corrections (their eq. 23). No tree-level or high-scale reading can move |V_ud| by the 2σ needed. Branch closed with a derived null."
+   },
+   "radiative": "The superallowed extraction already contains Δ_R^V and δ_NS; adding them to FSOT's value would double count.",
+   "other_printed_routes": [
+    {
+     "route": "neutron decay, PDG averages (67.7)",
+     "value": 0.97441,
+     "unc_total": 0.00088,
+     "z": -0.09747762782962399
+    },
+    {
+     "route": "neutron decay, best values (67.8)",
+     "value": 0.97413,
+     "unc_total": 0.00042,
+     "z": 0.462427827404471
+    },
+    {
+     "route": "superallowed, PDG 2018 (quoted in the text)",
+     "value": 0.9742,
+     "unc_total": 0.00021,
+     "z": 0.5915223214760684
+    }
+   ],
+   "reading": "FSOT's |V_ud| is inside 1σ of both neutron-decay determinations PDG 2026 prints (eqs. 67.7, 67.8) and of the 2018 superallowed value PDG quotes. The 2σ miss is against the 2026 superallowed value after the nuclear-structure (δ_NS) shift. These are side-by-side context rows, not a dial change; the dial stays the PDG 2026 magnitude.",
+   "sources": [
+    "antusch-maurer-2013-table1",
+    "pdg2026-vud-neutron"
+   ]
+  },
+  "theta23": {
+   "fsot_now": "sin²θ23 = ψ_con·e/π = 0.54695; z = +4.53 against NuFIT 6.1 0.470 +0.017 −0.014 (NO, toe-data #379).",
+   "running_bound": {
+    "what": "Largest SM running of θ23 between MZ and 10 TeV from eq. (10) of Antusch et al. 2003 (C = −3/2), with the phases set to maximise it, FSOT's own splittings (Δm²21 and Δm²32 under the approved reading), the lightest mass at the largest value Σm_ν < 0.12 eV (toe-data #413) allows, and yτ at its printed 10 TeV value (the top of the printed range).",
+    "m1_max_eV": 0.0301197067350131,
+    "m2_eV": 0.031343953902736,
+    "m3_eV": 0.058536339362356644,
+    "bracket": 3.2484111004418708,
+    "ytau": 0.010329,
+    "ln_mu_ratio": 4.697421449052245,
+    "max_delta_theta23_rad": 7.697785414325517e-06,
+    "max_delta_sin2_theta23": 7.663779453736356e-06,
+    "needed_delta_sin2_theta23": -0.07694609324847446,
+    "max_z_change": 0.0005474128181240254,
+    "verdict": "SM running cannot close it. Running to a higher scale needs yτ above 10 TeV (not printed by the source) and a scale FSOT does not state; an MSSM reading needs tan β, which no source prints for FSOT. Branch stopped; those are the missing values."
+   },
+   "octant": "Against NuFIT 6.1's inverted-ordering column (sin²θ23 = 0.550, upper octant) FSOT's value is at −0.19σ (test row pmns-inverted-ordering). The miss is an octant/ordering question in the data, not a missing correction; the dial stays NO.",
+   "msw": "Matter effects are modelled inside NuFIT's fit; adding them would double count.",
+   "sources": [
+    "antusch2003-eq10",
+    "antusch-maurer-2013-table1"
+   ]
+  }
+ },
  "stopped": [
   {
    "id": "vud-radiative",
@@ -950,7 +1585,7 @@
    "miss": "sin2_23",
    "fsot_now": "sin²θ23 = ψ_con·e/π.",
    "considered": "Renormalisation-group running of θ23 from a high scale to low energy (Antusch et al. 2003).",
-   "why_stopped": "The size of the running needs the absolute neutrino mass and the scale the FSOT value would be set at. No source prints the absolute mass (toe-data #413 is only an upper bound) and FSOT states no scale. Branch stopped."
+   "why_stopped": "Bounded on Dec 9, 2026 (see the θ23 branch): even with the mass at the Σm_ν < 0.12 eV edge and phases maximising it, SM running to 10 TeV moves sin²θ23 by under 10⁻⁵ (7.7×10⁻⁶). Higher scales need yτ above 10 TeV and a scale FSOT does not state; MSSM needs tan β. None is printed for FSOT. Branch stopped."
   },
   {
    "id": "theta23-msw",
@@ -1104,7 +1739,97 @@
    "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
    "doi": null,
    "printed": "marginalized posterior means and 68% credible intervals, or 68% upper limits (Table V caption); rows in vendor/desi-dr2/desi_dr2_table5_wa.tsv"
+  },
+  "planck2018-vi-table2": {
+   "short": "Planck 2018 VI, Table 2 (TT,TE,EE+lowE+lensing and +BAO columns)",
+   "cite": "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', A&A 641, A6 (2020), arXiv:1807.06209v4, Table 2",
+   "url": "https://arxiv.org/pdf/1807.06209v4",
+   "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+   "doi": "10.1051/0004-6361/201833910",
+   "printed": "TT,TE,EE+lowE+lensing: Ωb h² 0.02237 ± 0.00015, Ωc h² 0.1200 ± 0.0012, H0 67.36 ± 0.54, Age 13.797 ± 0.023 Gyr, z* 1089.92 ± 0.25, r* 144.43 ± 0.26 Mpc, 100θ* 1.04110 ± 0.00031. +BAO: H0 67.66 ± 0.42, Age 13.787 ± 0.020. Section 3: 'We take T0 = 2.7255 K (Fixsen 2009)'; base model N_eff = 3.046 with one 0.06 eV neutrino.",
+   "wb": 0.02237,
+   "wc": 0.12,
+   "h": 0.6736,
+   "age": 13.797,
+   "z_star": 1089.92,
+   "r_star": 144.43,
+   "theta_star_100": 1.0411,
+   "theta_star_100_unc": 0.00031,
+   "r_star_unc": 0.26,
+   "age_unc": 0.023,
+   "t0": 2.7255,
+   "neff": 3.046
+  },
+  "hu-sugiyama-1996-e1": {
+   "short": "Hu & Sugiyama 1996, eq. (E-1)",
+   "cite": "W. Hu and N. Sugiyama, 'Small-scale cosmological perturbations: an analytic approach', ApJ 471, 542 (1996), arXiv:astro-ph/9510117, eq. (E-1)",
+   "url": "https://arxiv.org/pdf/astro-ph/9510117",
+   "sha256": "75240619e2b558d7a16dc16a5b1c26e9d145bc74a0e465813515740bb364e5e5",
+   "doi": "10.1086/177989",
+   "printed": "z* = 1048[1 + 0.00124(Ωb h²)^−0.738][1 + g1(Ω0 h²)^g2], g1 = 0.0783(Ωb h²)^−0.238[1 + 39.5(Ωb h²)^0.763]^−1, g2 = 0.560[1 + 21.1(Ωb h²)^1.81]^−1"
+  },
+  "desi-dr2-eq19-21": {
+   "short": "DESI DR2 Results II, eqs. (19)-(21)",
+   "cite": "DESI Collaboration, 'DESI DR2 Results II', Phys. Rev. D 112, 083515 (2025), arXiv:2503.14738v3, eqs. (19), (20), (21), CC BY 4.0",
+   "url": "https://arxiv.org/pdf/2503.14738v3",
+   "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+   "doi": null,
+   "printed": "H0 = (68.51 ± 0.58) km s−1 Mpc−1 (DESI+BBN) (19); H0 = (68.45 ± 0.47) km s−1 Mpc−1 (DESI+BBN+θ*) (20); Ωm = 0.3027 ± 0.0036, H0 = (68.17 ± 0.28) km s−1 Mpc−1 (DESI+CMB), correlation coefficient r = −0.975 (21). Flat ΛCDM."
+  },
+  "prymordial": {
+   "short": "PRyMordial (Burns, Tait, Valli 2024), commit 725d8a8",
+   "cite": "A.-K. Burns, T. M. P. Tait, M. Valli, 'PRyMordial: the first three minutes, within and beyond the standard model', Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061; code github.com/vallima/PRyMordial commit 725d8a8db3ad5ea2630580d825c9d0d69ed76533 (2026-05-08), GPL-3.0",
+   "url": "https://github.com/vallima/PRyMordial/tree/725d8a8db3ad5ea2630580d825c9d0d69ed76533",
+   "sha256": null,
+   "doi": null,
+   "printed": "code output, not a print: vendor/bbn-prymordial/results.json (inputs, flags and outputs per run)"
+  },
+  "antusch2003-eq10": {
+   "short": "Antusch et al. 2003, eqs. (4) and (10)",
+   "cite": "S. Antusch, J. Kersten, M. Lindner, M. Ratz, Nucl. Phys. B 674 (2003) 401, arXiv:hep-ph/0305273, eqs. (4) and (10)",
+   "url": "https://arxiv.org/pdf/hep-ph/0305273",
+   "sha256": "f486eb2778dac7a43b2f14cb5cf774144a308eb545da8669ed4f29e4b3390a8b",
+   "doi": "10.1016/j.nuclphysb.2003.09.050",
+   "printed": "θ̇23 = −(C yτ²/32π²) sin 2θ23 (1/Δm²atm) [c12² |m2 e^iϕ2 + m3|² + s12² |m1 e^iϕ1 + m3|²/(1+ζ)] + O(θ13) (10); C = −3/2 in the SM, C = 1 in the MSSM (4); Δm²atm := m3² − m2², ζ := Δm²sol/Δm²atm, t = ln(μ/μ0)",
+   "C_SM": -1.5
+  },
+  "antusch-maurer-2013-table1": {
+   "short": "Antusch & Maurer 2013, Table 1 and eq. (23)",
+   "cite": "S. Antusch and V. Maurer, 'Running quark and lepton parameters at various scales', JHEP 11 (2013) 115, arXiv:1306.6879v2, Table 1, eq. (23)",
+   "url": "https://arxiv.org/pdf/1306.6879v2",
+   "sha256": "fb539b4eb5c67ab0a60256ff52397601bf9d3c6b9181a0bcde241f27ba9ae5e9",
+   "doi": "10.1007/JHEP11(2013)115",
+   "printed": "SM: θ12^q 0.22735 ± 0.00072 (μ = MZ), 0.22736 (1 TeV, 3 TeV, 10 TeV); yτ/10⁻² 1.002950 (MZ), 1.02213 (1 TeV), 1.0280 (3 TeV), 1.0329 (10 TeV). Eq. (23): θ12^q,SM ≃ θ12^q,MSSM; 'θ12 ... not affected by the threshold corrections and ... stable under the RG evolution'.",
+   "theta12_mz": 0.22735,
+   "theta12_10tev": 0.22736,
+   "ytau_mz": 0.0100295,
+   "ytau_10tev": 0.010329
+  },
+  "pdg2026-vud-neutron": {
+   "short": "PDG 2026 rev. 67, eqs. (67.7)-(67.8)",
+   "cite": "F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026), review 67 'Vud, Vus, the Cabibbo Angle, and CKM Unitarity', eqs. (67.5)-(67.8)",
+   "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-vud-vus.pdf",
+   "sha256": "a0d717b9e0695dd6b8768a430e8b7c971c3cb8fc237e9cb7e677c4619590cd0e",
+   "doi": null,
+   "printed": "|Vud^n,PDG| = 0.97441(28)τn(82)λ(13)ΔR(88)TOT (67.7); |Vud^n,best| = 0.97413(20)τn(35)λ(13)ΔR(42)TOT (67.8); 'the 2018 PDG value of 0.97420(21)'",
+   "rows": [
+    [
+     "neutron decay, PDG averages (67.7)",
+     0.97441,
+     0.00088
+    ],
+    [
+     "neutron decay, best values (67.8)",
+     0.97413,
+     0.00042
+    ],
+    [
+     "superallowed, PDG 2018 (quoted in the text)",
+     0.9742,
+     0.00021
+    ]
+   ]
   }
  },
- "unified_form": "No single physical correction emerged. What works is a definition map: evaluate the measured quantity's exact published definition on FSOT's existing seeds (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 = Δm²32 + Δm²21, now adopted; Planck's Ω_m h² = ω_b + ω_c + ω_ν for the cosmology leaves). Written as one layer, prediction = O_measured(FSOT seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology it exposes that FSOT's H0, Ω_m and ω_c cannot all be independent leaves; it does not resolve H0 (an open tension), sin²θ23 (octant), or V_ud (row-1 theorem)."
+ "unified_form": "No single physical correction emerged. What works is a definition map: evaluate the measured quantity's exact published definition on FSOT's existing seeds (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 = Δm²32 + Δm²21, now adopted; Planck's Ω_m h² = ω_b + ω_c + ω_ν for the cosmology leaves). Written as one layer, prediction = O_measured(FSOT seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology (Dec 9 weak-spot pass) the same layer becomes one function: FSOT's h-free densities (ω_b, ω_c) plus Planck's definitions give ω_m, and every h-carrying leaf (H0, Ω_m, Ω_Λ, Age, θ*) becomes a function of a single h. The Ω_m and Age leaves agree on h ≈ 67.3-67.5, θ* with r* gives 66.6 and the H0 leaf gives 68.4, so the layer exposes a dataset-class split rather than resolving it. It does not resolve H0 (an open tension), sin²θ23 (octant) or V_ud (row-1 theorem; the printed high-scale running is null)."
 }

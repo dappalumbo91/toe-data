@@ -40,6 +40,21 @@ class FsotRefine(unittest.TestCase):
         js = json.loads((ROOT / "reports/fsot_refine.json").read_text(encoding="utf-8"))
         self.assertEqual(js["engine_sha256"], M.PIN)
 
+    def test_bbn_outputs_have_provenance(self):
+        js = json.loads((ROOT / "vendor/bbn-prymordial/results.json").read_text(encoding="utf-8"))
+        self.assertEqual(js["commit"], "725d8a8db3ad5ea2630580d825c9d0d69ed76533")
+        self.assertIn("arXiv:2307.07061", js["paper"])
+        self.assertEqual(js["settings"]["tau_n_s"], 878.4)
+        self.assertTrue(js["runs"])
+
+    def test_weak_spots_are_report_only(self):
+        w = self.d["weak_spots"]
+        for k in ("h0_reading", "early_routes", "bbn", "vud", "theta23"):
+            self.assertIn(k, w)
+        v = w["early_routes"]["validation_at_planck"]
+        self.assertLess(abs(v["D_M_code_over_printed_r_star_over_theta_star_minus_1"]), 1e-4)
+        self.assertLess(abs(v["age_code_gyr"] - v["age_printed_gyr"]), 0.01)
+
 
 if __name__ == "__main__":
     unittest.main()

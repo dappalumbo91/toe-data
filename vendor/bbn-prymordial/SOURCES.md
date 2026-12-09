@@ -1,0 +1,22 @@
+# PRyMordial BBN runs for fsot_refine (Dec 9, 2026)
+
+Code: PRyMordial, https://github.com/vallima/PRyMordial at commit `725d8a8db3ad5ea2630580d825c9d0d69ed76533` (2026-05-08).
+Paper: A.-K. Burns, T. M. P. Tait, M. Valli, "PRyMordial: the first three minutes, within and beyond the standard model",
+Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061. License GPL-3.0: the code is not vendored here, only its outputs.
+
+AlterBBN was the first choice; its download page (alterbbn.hepforge.org) returned a bot-check page to curl, so it was
+not installed. PRIMAT (Mathematica) and PArthENoPE were not used.
+
+Reproduce:
+
+```
+git clone https://github.com/vallima/PRyMordial && cd PRyMordial && git checkout 725d8a8db3ad5ea2630580d825c9d0d69ed76533
+python3 -m venv ../venv && ../venv/bin/pip install numpy scipy numba mpmath
+cp <toe-data>/vendor/bbn-prymordial/run_prym.py ..      # one run: label mode value DeltaNeff tau_n smallnet
+python ../drive.py      # FSOT inputs from the pinned engine; D/H-route secant (paths in the scripts are the box's)
+python ../drive2.py     # PRIMAT rate set, repeats
+python ../drive3.py     # NACRE II rate set (NACRE=1)
+```
+
+`results.json` holds the inputs, flags, versions and every output used by `fsot_refine`. Nothing in toe-data runs
+PRyMordial at test time; the report reads this file.

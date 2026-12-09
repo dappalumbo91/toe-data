@@ -97,4 +97,74 @@ SOURCES = {
         "doi": None,
         "printed": "marginalized posterior means and 68% credible intervals, or 68% upper limits (Table V caption); rows in vendor/desi-dr2/desi_dr2_table5_wa.tsv",
     },
+    "planck2018-vi-table2": {
+        "short": "Planck 2018 VI, Table 2 (TT,TE,EE+lowE+lensing and +BAO columns)",
+        "cite": "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', A&A 641, A6 (2020), arXiv:1807.06209v4, Table 2",
+        "url": "https://arxiv.org/pdf/1807.06209v4",
+        "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+        "doi": "10.1051/0004-6361/201833910",
+        "printed": "TT,TE,EE+lowE+lensing: Ωb h² 0.02237 ± 0.00015, Ωc h² 0.1200 ± 0.0012, H0 67.36 ± 0.54, Age 13.797 ± 0.023 Gyr, "
+                   "z* 1089.92 ± 0.25, r* 144.43 ± 0.26 Mpc, 100θ* 1.04110 ± 0.00031. +BAO: H0 67.66 ± 0.42, Age 13.787 ± 0.020. "
+                   "Section 3: 'We take T0 = 2.7255 K (Fixsen 2009)'; base model N_eff = 3.046 with one 0.06 eV neutrino.",
+        "wb": 0.02237, "wc": 0.1200, "h": 0.6736, "age": 13.797, "z_star": 1089.92, "r_star": 144.43, "theta_star_100": 1.04110,
+        "theta_star_100_unc": 0.00031, "r_star_unc": 0.26, "age_unc": 0.023, "t0": 2.7255, "neff": 3.046,
+    },
+    "hu-sugiyama-1996-e1": {
+        "short": "Hu & Sugiyama 1996, eq. (E-1)",
+        "cite": "W. Hu and N. Sugiyama, 'Small-scale cosmological perturbations: an analytic approach', ApJ 471, 542 (1996), arXiv:astro-ph/9510117, eq. (E-1)",
+        "url": "https://arxiv.org/pdf/astro-ph/9510117",
+        "sha256": "75240619e2b558d7a16dc16a5b1c26e9d145bc74a0e465813515740bb364e5e5",
+        "doi": "10.1086/177989",
+        "printed": "z* = 1048[1 + 0.00124(Ωb h²)^−0.738][1 + g1(Ω0 h²)^g2], g1 = 0.0783(Ωb h²)^−0.238[1 + 39.5(Ωb h²)^0.763]^−1, g2 = 0.560[1 + 21.1(Ωb h²)^1.81]^−1",
+    },
+    "desi-dr2-eq19-21": {
+        "short": "DESI DR2 Results II, eqs. (19)-(21)",
+        "cite": "DESI Collaboration, 'DESI DR2 Results II', Phys. Rev. D 112, 083515 (2025), arXiv:2503.14738v3, eqs. (19), (20), (21), CC BY 4.0",
+        "url": "https://arxiv.org/pdf/2503.14738v3",
+        "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+        "doi": None,
+        "printed": "H0 = (68.51 ± 0.58) km s−1 Mpc−1 (DESI+BBN) (19); H0 = (68.45 ± 0.47) km s−1 Mpc−1 (DESI+BBN+θ*) (20); "
+                   "Ωm = 0.3027 ± 0.0036, H0 = (68.17 ± 0.28) km s−1 Mpc−1 (DESI+CMB), correlation coefficient r = −0.975 (21). Flat ΛCDM.",
+    },
+    "prymordial": {
+        "short": "PRyMordial (Burns, Tait, Valli 2024), commit 725d8a8",
+        "cite": "A.-K. Burns, T. M. P. Tait, M. Valli, 'PRyMordial: the first three minutes, within and beyond the standard model', "
+                "Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061; code github.com/vallima/PRyMordial commit 725d8a8db3ad5ea2630580d825c9d0d69ed76533 "
+                "(2026-05-08), GPL-3.0",
+        "url": "https://github.com/vallima/PRyMordial/tree/725d8a8db3ad5ea2630580d825c9d0d69ed76533",
+        "sha256": None,
+        "doi": None,
+        "printed": "code output, not a print: vendor/bbn-prymordial/results.json (inputs, flags and outputs per run)",
+    },
+    "antusch2003-eq10": {
+        "short": "Antusch et al. 2003, eqs. (4) and (10)",
+        "cite": "S. Antusch, J. Kersten, M. Lindner, M. Ratz, Nucl. Phys. B 674 (2003) 401, arXiv:hep-ph/0305273, eqs. (4) and (10)",
+        "url": "https://arxiv.org/pdf/hep-ph/0305273",
+        "sha256": "f486eb2778dac7a43b2f14cb5cf774144a308eb545da8669ed4f29e4b3390a8b",
+        "doi": "10.1016/j.nuclphysb.2003.09.050",
+        "printed": "θ̇23 = −(C yτ²/32π²) sin 2θ23 (1/Δm²atm) [c12² |m2 e^iϕ2 + m3|² + s12² |m1 e^iϕ1 + m3|²/(1+ζ)] + O(θ13) (10); "
+                   "C = −3/2 in the SM, C = 1 in the MSSM (4); Δm²atm := m3² − m2², ζ := Δm²sol/Δm²atm, t = ln(μ/μ0)",
+        "C_SM": -1.5,
+    },
+    "antusch-maurer-2013-table1": {
+        "short": "Antusch & Maurer 2013, Table 1 and eq. (23)",
+        "cite": "S. Antusch and V. Maurer, 'Running quark and lepton parameters at various scales', JHEP 11 (2013) 115, arXiv:1306.6879v2, Table 1, eq. (23)",
+        "url": "https://arxiv.org/pdf/1306.6879v2",
+        "sha256": "fb539b4eb5c67ab0a60256ff52397601bf9d3c6b9181a0bcde241f27ba9ae5e9",
+        "doi": "10.1007/JHEP11(2013)115",
+        "printed": "SM: θ12^q 0.22735 ± 0.00072 (μ = MZ), 0.22736 (1 TeV, 3 TeV, 10 TeV); yτ/10⁻² 1.002950 (MZ), 1.02213 (1 TeV), 1.0280 (3 TeV), 1.0329 (10 TeV). "
+                   "Eq. (23): θ12^q,SM ≃ θ12^q,MSSM; 'θ12 ... not affected by the threshold corrections and ... stable under the RG evolution'.",
+        "theta12_mz": 0.22735, "theta12_10tev": 0.22736, "ytau_mz": 1.002950e-2, "ytau_10tev": 1.0329e-2,
+    },
+    "pdg2026-vud-neutron": {
+        "short": "PDG 2026 rev. 67, eqs. (67.7)-(67.8)",
+        "cite": PDG2026 + ", review 67 'Vud, Vus, the Cabibbo Angle, and CKM Unitarity', eqs. (67.5)-(67.8)",
+        "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-vud-vus.pdf",
+        "sha256": "a0d717b9e0695dd6b8768a430e8b7c971c3cb8fc237e9cb7e677c4619590cd0e",
+        "doi": None,
+        "printed": "|Vud^n,PDG| = 0.97441(28)τn(82)λ(13)ΔR(88)TOT (67.7); |Vud^n,best| = 0.97413(20)τn(35)λ(13)ΔR(42)TOT (67.8); "
+                   "'the 2018 PDG value of 0.97420(21)'",
+        "rows": [["neutron decay, PDG averages (67.7)", 0.97441, 0.00088], ["neutron decay, best values (67.8)", 0.97413, 0.00042],
+                 ["superallowed, PDG 2018 (quoted in the text)", 0.97420, 0.00021]],
+    },
 }

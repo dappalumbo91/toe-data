@@ -143,8 +143,9 @@ STOPPED = [
     {"id": "theta23-running", "miss": "sin2_23",
      "fsot_now": "sin²θ23 = ψ_con·e/π.",
      "considered": "Renormalisation-group running of θ23 from a high scale to low energy (Antusch et al. 2003).",
-     "why_stopped": "The size of the running needs the absolute neutrino mass and the scale the FSOT value would be set at. No source "
-                    "prints the absolute mass (toe-data #413 is only an upper bound) and FSOT states no scale. Branch stopped."},
+     "why_stopped": "Bounded on Dec 9, 2026 (see the θ23 branch): even with the mass at the Σm_ν < 0.12 eV edge and phases maximising "
+                    "it, SM running to 10 TeV moves sin²θ23 by under 10⁻⁵ (7.7×10⁻⁶). Higher scales need yτ above 10 TeV and a scale FSOT does not "
+                    "state; MSSM needs tan β. None is printed for FSOT. Branch stopped."},
     {"id": "theta23-msw", "miss": "sin2_23",
      "fsot_now": "sin²θ23 = ψ_con·e/π.",
      "considered": "MSW matter effects.",
@@ -250,6 +251,9 @@ def cosmo_omega_c_closure(seeds, meas, side_z):
     }
 
 
-ALL = [ckm_exact, pmns_inverted, wz_width_scheme, dh_from_fsot_eta, cosmo_h0_closure, cosmo_omega_m_closure, cosmo_omega_c_closure]
+from . import weak_spots as W  # noqa: E402
+
+ALL = [ckm_exact, pmns_inverted, wz_width_scheme, dh_from_fsot_eta, cosmo_h0_closure, cosmo_omega_m_closure, cosmo_omega_c_closure,
+       *W.CANDIDATES]
 
 ADOPTED = [dm2_convention]

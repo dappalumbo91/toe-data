@@ -57,6 +57,12 @@ def build():
         "H0": pred[("H0", "planck_2018_lcdm")], "Omega_m": pred[("Omega_m", "ttteee_lowE_lensing")],
         "omega_c": pred[("omega_c", "ttteee_lowE_lensing")], "D_H": pred[("D_H", "pdg_2026_recommended")],
         "w_a_engine": float(-(F.GAMMA * F.E * F.PHI / F.PI)),
+        # h-free and h-carrying cosmology leaves of the pinned engine (wave 1 / validation suite / wave 3), for the weak-spot pass
+        "omega_b_leaf": float(abs(F.S_COSM) * (1 - F.S_CHEM)), "T_cmb_leaf": float(F.PHI ** 2 + F.P_BASE * abs(F.S_COSM)),
+        "theta_star": float(F.P_BASE * F.PHI - F.GAMMA ** 2), "r_star": float(F.PI ** 3 / F.P_BASE - F.PHI),
+        "age": float(F.A_IN * F.PHI + F.PHI ** 5), "eta_leaf": float(F.POOF ** 11 / (F.PI * F.GAMMA)),
+        "N_eff": pred[("N_eff", "planck_plus_bao")], "Omega_L": pred[("Omega_L", "ttteee_lowE_lensing")],
+        "Vud": pred[("Vud", "pdg_2026_magnitude")],
     }
     total0 = sum(z * z for z in base.values())
 
@@ -76,6 +82,8 @@ def build():
                            "before": pred[key], "after": val, "z_before": base[key], "z_after": z,
                            "bar_before": R.bar(base[key]), "bar_after": R.bar(z)})
         total1 = sum(z * z for z in newz.values())
+        nolocal = ("H0", "h0dn_2026_local")
+        d_wo = sum(z * z for k, z in newz.items() if k != nolocal) - sum(z * z for k, z in base.items() if k != nolocal)
         broke = [l["observable_id"] for l in leaves if l["bar_before"] == "inside" and l["bar_after"] == "outside"]
         joined = [l["observable_id"] for l in leaves if l["bar_before"] == "outside" and l["bar_after"] == "inside"]
         verdict = ("improves the total without breaking an inside leaf" if total1 < total0 and not broke
@@ -84,7 +92,7 @@ def build():
             verdict += " (test only; dial ordering unchanged)"
         out.append({k: v for k, v in c.items() if k != "new"} | {
             "status": C.STATUS, "leaves": leaves, "sum_z2_before": total0, "sum_z2_after": total1,
-            "delta_sum_z2": total1 - total0, "inside_broken": broke, "outside_to_inside": joined, "verdict": verdict})
+            "delta_sum_z2": total1 - total0, "delta_sum_z2_without_h0dn_row": d_wo, "inside_broken": broke, "outside_to_inside": joined, "verdict": verdict})
 
     # Row-1 floor from the toe-lean theorem: best any unitary row can do, with FSOT's |Vub|. A bound, not a prediction.
     mud, mus = meas[("Vud", "pdg_2026_magnitude")], meas[("Vus", "pdg_2026_magnitude")]
@@ -116,6 +124,7 @@ def build():
                             "approved": "Approved by Damian Dec 9, 2026 (2:42 PM EST); look-elsewhere caveat: the reading was chosen after the data were seen"})
     cosmo = _cosmo(seeds, meas)
     wa = _wa(seeds)
+    weak = _weak_spots(seeds, meas)
     return {
         "title": "FSOT refinement candidates (report-only)",
         "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, "
@@ -130,6 +139,7 @@ def build():
         "adopted": adopted,
         "cosmology_dh_diagnosis": cosmo,
         "w_a": wa,
+        "weak_spots": weak,
         "stopped": C.STOPPED,
         "vud_row1_floor": floor,
         "h0_non_dial_rows": nondial,
@@ -159,6 +169,61 @@ def _cosmo(seeds, meas):
         "eta10_from_fsot_dh": eta10, "omega_b_from_fsot_dh": wb_dh, "z_omega_b_from_dh": z(wb_dh, ob),
         "share_of_h": 2 * (h / h_pl - 1),
     }
+
+
+# Transcribed for side-by-side context only (not ledger rows, not scored): printed values with their sources.
+H0_CONTEXT = [
+    ("DESI DR2 eq. (20), DESI+BBN+θ*", 68.45, 0.47, "desi-dr2-eq19-21"),
+    ("DESI DR2 eq. (21), DESI+CMB (flat ΛCDM)", 68.17, 0.28, "desi-dr2-eq19-21"),
+    ("Planck 2018 VI Table 2, TT,TE,EE+lowE+lensing+BAO", 67.66, 0.42, "planck2018-vi-table2"),
+]
+OM_CONTEXT = [("DESI DR2 eq. (21), DESI+CMB (flat ΛCDM)", 0.3027, 0.0036, "desi-dr2-eq19-21")]
+
+
+def _weak_spots(seeds, meas):
+    from fsot_refine import weak_spots as W
+    z = lambda v, m: R.side_z(v, m["value_real"], m["unc_plus"], m["unc_minus"])
+    # 1. H0 reading: the one engine number against every stored H0 row plus printed context rows
+    h0rows = []
+    for (o, v), m in sorted(meas.items(), key=lambda kv: kv[1]["id"]):
+        if o == "H0":
+            h0rows.append({"row": f"#{m['id']} {v}", "measured": m["value_text"], "dial": bool(m["use_for_dial"]), "z": z(seeds["H0"], m)})
+    for name, c, u, src in H0_CONTEXT:
+        h0rows.append({"row": name, "measured": f"{c} ± {u}", "dial": False, "z": (seeds["H0"] - c) / u, "source": src, "context_only": True})
+    er = W.early_routes(seeds)
+    mom = meas[("Omega_m", "ttteee_lowE_lensing")]
+    om_pairs = []
+    for r in er["routes"]:
+        row = {"route": r["route"], "Omega_m": r["Omega_m"], "z_planck": z(r["Omega_m"], mom)}
+        for name, c, u, src in OM_CONTEXT:
+            row["z_desi_cmb"] = (r["Omega_m"] - c) / u
+        om_pairs.append(row)
+    om_pairs.append({"route": "Ω_m leaf as is (C_eff·C·ln π)", "Omega_m": seeds["Omega_m"], "z_planck": z(seeds["Omega_m"], mom),
+                     "z_desi_cmb": (seeds["Omega_m"] - OM_CONTEXT[0][1]) / OM_CONTEXT[0][2]})
+    for r in er["routes"]:
+        r["z_H0_planck"] = z(r["H0"], meas[("H0", "planck_2018_lcdm")])
+        r["z_H0_h0dn"] = z(r["H0"], meas[("H0", "h0dn_2026_local")])
+        r["z_Omega_m_planck"] = z(r["Omega_m"], mom)
+        r["z_Omega_L_planck"] = z(r["Omega_L_flat"], meas[("Omega_L", "ttteee_lowE_lensing")])
+        P = SOURCES["planck2018-vi-table2"]
+        r["z_age_planck_printed"] = (r["age_gyr"] - P["age"]) / P["age_unc"]
+        r["z_theta_star_planck_printed"] = (r["theta_star_100"] - P["theta_star_100"]) / P["theta_star_100_unc"]
+    # 2. BBN through PRyMordial (outputs vendored with provenance)
+    bbn = json.loads((ROOT / "vendor" / "bbn-prymordial" / "results.json").read_text(encoding="utf-8"))
+    mdh, myp, mli = meas[("D_H", "pdg_2026_recommended")], meas[("Y_p", "pdg_2026_recommended")], meas[("Li7_H", "pdg_2026_recommended")]
+    names = {"planck_omega_b_sm_neff": "Planck ω_b 0.02237, SM N_eff (code check)", "planck_omega_b": "Planck ω_b 0.02237 (reference)",
+             "engine_eta_leaf": "FSOT η leaf Poof¹¹/(πγ)", "engine_omega_b_leaf": "FSOT ω_b leaf abs(S_cosm)·(1−S_chem)",
+             "dh_route": "D/H route (η that reproduces FSOT's D/H)", "omega_m_h2_route": "Ω_m h² route (Ω_m h² − ω_c − ω_ν)"}
+    bbn_rows = []
+    for key, r in bbn["runs"].items():
+        rate, lab = key.split(":")
+        bbn_rows.append({"rates": rate, "input": names[lab], "eta10": r["eta0b"] * 1e10, "omega_b": r["Omegabh2"], "N_eff": r["Neff"],
+                         "D_H": r["DH_e5"] * 1e-5, "z_D_H": z(r["DH_e5"] * 1e-5, mdh), "Y_p": r["YP_BBN"], "z_Y_p": z(r["YP_BBN"], myp),
+                         "Y_p_cmb_convention": r["YP_CMB"], "Li7_H": r["Li7H_e10"] * 1e-10, "z_Li7_H": z(r["Li7H_e10"] * 1e-10, mli)})
+    bbn_meta = {k: bbn[k] for k in ("code", "repo", "commit", "commit_date", "paper", "license", "environment", "settings", "notes")}
+    bbn_meta["measured"] = {"D_H": f"#{mdh['id']} {mdh['value_text']}", "Y_p": f"#{myp['id']} {myp['value_text']}", "Li7_H": f"#{mli['id']} {mli['value_text']}"}
+    return {"h0_reading": h0rows, "early_routes": er, "omega_m_pairing": om_pairs, "bbn": {"meta": bbn_meta, "rows": bbn_rows},
+            "vud": W.vud_branch(seeds, meas, R.side_z), "theta23": W.theta23_branch(seeds, meas, R.side_z)}
 
 
 def _wa(seeds):
@@ -199,8 +264,11 @@ UNIFIED = (
     "No single physical correction emerged. What works is a definition map: evaluate the measured quantity's exact published "
     "definition on FSOT's existing seeds (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 = Δm²32 + Δm²21, now "
     "adopted; Planck's Ω_m h² = ω_b + ω_c + ω_ν for the cosmology leaves). Written as one layer, prediction = O_measured(FSOT "
-    "seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology it exposes that FSOT's H0, Ω_m and "
-    "ω_c cannot all be independent leaves; it does not resolve H0 (an open tension), sin²θ23 (octant), or V_ud (row-1 theorem)."
+    "seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology (Dec 9 weak-spot pass) the same layer "
+    "becomes one function: FSOT's h-free densities (ω_b, ω_c) plus Planck's definitions give ω_m, and every h-carrying leaf "
+    "(H0, Ω_m, Ω_Λ, Age, θ*) becomes a function of a single h. The Ω_m and Age leaves agree on h ≈ 67.3-67.5, θ* with r* gives 66.6 "
+    "and the H0 leaf gives 68.4, so the layer exposes a dataset-class split rather than resolving it. It does not resolve H0 (an open tension), "
+    "sin²θ23 (octant) or V_ud (row-1 theorem; the printed high-scale running is null)."
 )
 
 
@@ -210,6 +278,11 @@ def _fmt(x, nd=4):
 
 def _val(x):
     return f"{x:.6g}" if isinstance(x, float) else str(x)
+
+
+W_NOW = ("H0 = 100·(1 + S_cosm·A_bleed/A_in) (engine wave 1), Ω_m = C_eff·C·ln π and ω_c = (1 − S_chem)·φ·A_in (validation suite), "
+         "ω_b = |S_cosm|·(1 − S_chem) (wave 1; not a scored toe-data leaf), Age = A_in·φ + φ⁵, θ* = P_base·φ − γ², r* = π³/P_base − φ "
+         "(wave 3), η = Poof¹¹/(πγ) (wave 3). Each is its own closed form in fsot_compute.py; none is computed from another.")
 
 
 def render_md(d):
@@ -281,6 +354,85 @@ def render_md(d):
           "Planck's ΛCDM numbers separately, but only two of them are independent under Planck's definitions.",
           "- Candidate fixes are the three closures above (A, B, C): each derives one of H0, Ω_m, ω_c from the other two plus the "
           "D/H-implied ω_b, with no new parameter. None is adopted."]
+    w5 = d["weak_spots"]
+    er = w5["early_routes"]
+    v = er["validation_at_planck"]
+    L += ["", "## Weak-spot pass (Dec 9, 2026): H0 / Ω_m / ω_c", "",
+          "Damian asked (Dec 9, 2026, 2:56 PM EST) to refine every discrepancy area without adopting a closure. Everything here is a "
+          "proposal awaiting Damian's review; no stored prediction changes.", "",
+          "**How the engine gets them.** " + W_NOW, "",
+          "**The inconsistent step.** FSOT's h-free physical densities give ω_m = ω_b + ω_c + ω_ν = "
+          f"{er['omega_m']:.5f} (ω_ν = {er['omega_nu']:.6f} for Planck's one 0.06 eV neutrino, from T0 and the Fermi-Dirac integral). "
+          "Every h-carrying leaf then implies its own h under Planck's flat-ΛCDM definitions. The Ω_m, Age and θ*/r* leaves all land "
+          "on Planck-like values (66.6 to 67.5); the H0 leaf alone sits at 68.4. So the conflict is Ω_m (and Age, θ*) matched to Planck's "
+          "CMB-only fit while H0 is matched to a BAO-calibrated value. It is a dataset-class mismatch between leaves, not a missing radiation "
+          "or neutrino term (those move ω_m by under 0.5%) and not a redshift-convention slip.", "",
+          f"Code check at Planck's printed point (Table 2, TT,TE,EE+lowE+lensing): D_M(z*) vs printed r*/θ*: {v['D_M_code_over_printed_r_star_over_theta_star_minus_1']:+.1e}; "
+          f"Age {v['age_code_gyr']:.4f} vs printed {v['age_printed_gyr']} Gyr; Ω_m {v['Omega_m_code']:.4f} vs printed {v['Omega_m_printed']}. "
+          f"The Hu & Sugiyama z* formula gives {v['z_star_HS96_at_planck']:.1f} against the printed {v['z_star_printed']}; that 0.18% moves D_M(z*) by about 3×10⁻⁵, "
+          "about 0.1σ in θ*.", "",
+          "| route | how h is set | H0 | z Planck | z H0DN | Ω_m (z Planck) | Ω_Λ flat (z) | Age Gyr (z vs 13.797 ± 0.023) | 100θ* with FSOT r* (z vs 1.04110 ± 0.00031) |",
+          "|---|---|---:|---:|---:|---|---|---|---|"]
+    for r in er["routes"]:
+        L.append(f"| {r['route']} | {r['how']} | {r['H0']:.3f} | {r['z_H0_planck']:+.2f} | {r['z_H0_h0dn']:+.2f} | {r['Omega_m']:.5f} ({r['z_Omega_m_planck']:+.2f}) | "
+                 f"{r['Omega_L_flat']:.5f} ({r['z_Omega_L_planck']:+.2f}) | {r['age_gyr']:.4f} ({r['z_age_planck_printed']:+.2f}) | "
+                 f"{r['theta_star_100']:.5f} ({r['z_theta_star_planck_printed']:+.2f}) |")
+    L += ["", "Scored candidates from these routes are cosmo-age-route, cosmo-acoustic-route and cosmo-flat-lambda above. Under the "
+          "sum-z² rule every route that lowers H0 is rejected, because the H0DN local row is a dial and grows by more than the Planck row "
+          "shrinks; the 'without the H0DN row' column shows the Planck-only effect side by side:", "",
+          "| candidate | Δ sum z² (all dials) | Δ sum z² without the H0DN row | verdict |", "|---|---:|---:|---|"]
+    for c in d["candidates"]:
+        if c["id"].startswith("cosmo"):
+            L.append(f"| {c['id']} | {c['delta_sum_z2']:+.3f} | {c['delta_sum_z2_without_h0dn_row']:+.3f} | {c['verdict']} |")
+    L += ["", "**Is FSOT's H0 an early-universe or a local value?** One engine number, side by side against every stored H0 row and "
+          "three printed context rows (context rows are transcribed, not ledger rows, not scored):", "",
+          "| row | measured | dial | z |", "|---|---|---|---:|"]
+    for r in w5["h0_reading"]:
+        L.append(f"| {r['row']} | {r['measured']} | {'yes' if r['dial'] else 'no'} | {r['z']:+.2f} |")
+    L += ["", "It is 6.2σ below the local ladder and within 0.1σ of the BAO+BBN calibrated values (DESI DR2 eqs. 19-20): FSOT's H0 reads "
+          "as an early-universe, BAO-calibrated number, not a local one. The implication: if H0 is that class, Ω_m should be paired with "
+          "the same class. Against DESI+CMB (eq. 21, Ω_m = 0.3027 ± 0.0036; transcribed, correlation −0.975 with H0 not used):", "",
+          "| Ω_m from | Ω_m | z vs Planck 0.3153 ± 0.0073 | z vs DESI+CMB 0.3027 ± 0.0036 |", "|---|---:|---:|---:|"]
+    for r in w5["omega_m_pairing"]:
+        L.append(f"| {r['route']} | {r['Omega_m']:.5f} | {r['z_planck']:+.2f} | {r['z_desi_cmb']:+.2f} |")
+    L += ["", "Reading: either FSOT's set is CMB-class (then the H0 leaf is the odd one out, about 67.3-67.5 would be consistent) or "
+          "BAO-class (then the Ω_m leaf is, and ω_m/h² = 0.3067 is the consistent value). Neither choice is adopted; it is Damian's call.", ""]
+    b = w5["bbn"]
+    mt = b["meta"]
+    L += ["## Weak-spot pass: D/H through a BBN network", "",
+          f"Code: {mt['code']} ({mt['paper']}), {mt['repo']} commit `{mt['commit'][:12]}` ({mt['commit_date']}), {mt['license']}. "
+          f"Python {mt['environment']['python']}, numpy {mt['environment']['numpy']}, scipy {mt['environment']['scipy']}, numba {mt['environment']['numba']}. "
+          f"Full network, τn = {mt['settings']['tau_n_s']} s ({mt['settings']['tau_n_source']}), N_eff = {mt['settings']['N_eff_target']:.6f} "
+          f"(FSOT's stored leaf; PRyMordial's own SM value is {mt['settings']['N_eff_sm_prymordial']:.5f}). AlterBBN's download page returned a "
+          "bot-check page to curl, so PRyMordial was used. Outputs are in vendor/bbn-prymordial/results.json; nothing runs the code at test time.", "",
+          f"Measured: D/H {mt['measured']['D_H']}; Y_p {mt['measured']['Y_p']}; Li-7/H {mt['measured']['Li7_H']}. Y_p is the BBN mass fraction "
+          "(PRyMordial YP_BBN).", "",
+          "| rates | input | η10 | ω_b | D/H | z | Y_p | z | Li-7/H | z |", "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for r in b["rows"]:
+        L.append(f"| {r['rates']} | {r['input']} | {r['eta10']:.4f} | {r['omega_b']:.5f} | {r['D_H']:.4e} | {r['z_D_H']:+.2f} | {r['Y_p']:.5f} | "
+                 f"{r['z_Y_p']:+.2f} | {r['Li7_H']:.3e} | {r['z_Li7_H']:+.1f} |")
+    L += ["", "Findings: FSOT's η leaf, its ω_b leaf and Planck's ω_b agree with each other to 0.4% and give the same light-element pattern. "
+          "The network's own rate set moves D/H by 2% (PRIMAT vs NACRE II), as large as the measurement error: with PRIMAT rates even "
+          "Planck's ω_b lands at −2.2σ, with NACRE II at −0.3σ. FSOT's closed-form D/H (+1.26σ) needs η10 = 5.98, 2.6% below its own η "
+          "leaf, so the D/H leaf and the η leaf are mildly inconsistent through standard BBN. The Ω_m h² route (η10 = 7.25) is excluded by "
+          "D/H at over 20σ, which confirms the H0 diagnosis above. Y_p sits inside 1.2σ for every input. Li-7/H misses by 14-25σ for every "
+          "input including Planck's: that is the known cosmological lithium problem, not an FSOT-specific miss.", ""]
+    for n in mt["notes"]:
+        L.append(f"- {n}")
+    vb = w5["vud"]
+    tb = w5["theta23"]
+    hs = vb["high_scale_reading"]
+    rb = tb["running_bound"]
+    L += ["", "## Weak-spot pass: V_ud and θ23 as tree-level or high-scale values", "",
+          f"**V_ud.** {vb['fsot_now']} {hs['what']} Result: |V_ud| = {hs['vud_after']:.6f}, z {hs['z_after']:+.3f} (Δz {hs['delta_z']:+.4f}). "
+          f"{hs['verdict']} {vb['radiative']}", "",
+          "| other printed V_ud route (PDG 2026 rev. 67) | value | total unc | z |", "|---|---:|---:|---:|"]
+    for r in vb["other_printed_routes"]:
+        L.append(f"| {r['route']} | {r['value']} | {r['unc_total']} | {r['z']:+.2f} |")
+    L += ["", vb["reading"], "",
+          f"**θ23.** {tb['fsot_now']} {rb['what']} With m1 ≤ {rb['m1_max_eV']:.4f} eV, the largest shift is Δθ23 = {rb['max_delta_theta23_rad']:.2e} rad, "
+          f"Δsin²θ23 = {rb['max_delta_sin2_theta23']:.2e}, against {rb['needed_delta_sin2_theta23']:+.4f} needed (at most {rb['max_z_change']:.4f} in z). "
+          f"{rb['verdict']} {tb['octant']} {tb['msw']}", ""]
     w = d["w_a"]
     L += ["", "## w_a against DESI DR2 Table V", "", f"FSOT values: " + "; ".join(f"{k} = {v:.6f}" for k, v in w["fsot_values"].items()) + ".",
           "", f"{w['stored_freeze']} {w['ledger_status']}.", "", "| model | data | printed w_a | " + " | ".join(["z (engine)", "z (freeze closure)"]) + " |", "|---|---|---|---:|---:|"]

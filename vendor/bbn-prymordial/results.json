@@ -1,0 +1,279 @@
+{
+ "code": "PRyMordial",
+ "repo": "https://github.com/vallima/PRyMordial",
+ "commit": "725d8a8db3ad5ea2630580d825c9d0d69ed76533",
+ "commit_date": "2026-05-08T14:07:06+02:00",
+ "paper": "A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061",
+ "license": "GPL-3.0 (code not vendored; only its outputs)",
+ "environment": {
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "numba": "0.68.1"
+ },
+ "settings": {
+  "network": "full 63-reaction network (smallnet_flag False)",
+  "julia_flag": false,
+  "tau_n_s": 878.4,
+  "tau_n_source": "toe-data #423, PDG 2026 BBN input",
+  "N_eff_target": 3.045134203496527,
+  "N_eff_target_formula": "3 + 2*POOF*SUCTION (stored FSOT leaf)",
+  "N_eff_sm_prymordial": 3.04438852027702,
+  "DeltaNeff": 0.0007456832195074092,
+  "rate_sets": {
+   "primat": "PRyMordial default (PRIMAT key rates)",
+   "nacreii": "nacreii_flag True + ReloadKeyRates() (NACRE II key rates)"
+  }
+ },
+ "fsot_inputs": {
+  "H0": 68.44499556382667,
+  "Omega_m": 0.31532918824500666,
+  "omega_c": 0.12058582009653829,
+  "omega_nu": 0.0006469999999999948,
+  "omega_b_cosmo": 0.02648999395253719,
+  "omega_b_leaf": 0.02246162141864744,
+  "eta_leaf": 6.139749535425554e-10,
+  "D_H": 2.5446825859417006e-05,
+  "N_eff": 3.045134203496527,
+  "N_eff_sm_prym": 3.04438852027702,
+  "tau_n": 878.4
+ },
+ "runs": {
+  "primat:planck_omega_b_sm_neff": {
+   "label": "planck_omega_b_sm_neff",
+   "mode": "wb",
+   "input": 0.02237,
+   "eta0b": 6.12375183213659e-10,
+   "Omegabh2": 0.02237,
+   "DeltaNeff": 0.0,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "Neff": 3.04438852027702,
+   "YP_CMB": 0.24559038210705503,
+   "YP_BBN": 0.2469163915257096,
+   "DH_e5": 2.447125832561711,
+   "He3H_e5": 1.039878173039041,
+   "Li7H_e10": 5.46358454592202,
+   "seconds": 8.729429244995117
+  },
+  "primat:engine_eta_leaf": {
+   "label": "engine_eta_leaf_primat_rep0",
+   "mode": "eta",
+   "input": 6.139749535425554e-10,
+   "eta0b": 6.139749535425554e-10,
+   "Omegabh2": 0.022428439439151678,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": false,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.2456244464119456,
+   "YP_BBN": 0.24695057954736674,
+   "DH_e5": 2.4353376125719146,
+   "He3H_e5": 1.0381082873529213,
+   "Li7H_e10": 5.497002774230699,
+   "seconds": 8.672772884368896
+  },
+  "primat:planck_omega_b": {
+   "label": "planck_omega_b_primat",
+   "mode": "wb",
+   "input": 0.02237,
+   "eta0b": 6.12375183213659e-10,
+   "Omegabh2": 0.02237,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": false,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.2455999843382386,
+   "YP_BBN": 0.2469260286325341,
+   "DH_e5": 2.444533543775684,
+   "He3H_e5": 1.0397551957639803,
+   "Li7H_e10": 5.466696203843223,
+   "seconds": 8.776692390441895
+  },
+  "primat:dh_route": {
+   "label": "dh_route_primat",
+   "mode": "eta",
+   "input": 5.979914953349941e-10,
+   "eta0b": 5.979914953349941e-10,
+   "Omegabh2": 0.02184456541893621,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": false,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.24537443558497138,
+   "YP_BBN": 0.2466996603284153,
+   "DH_e5": 2.5450410272243955,
+   "He3H_e5": 1.054344823331408,
+   "Li7H_e10": 5.19976094654563,
+   "seconds": 8.458693027496338
+  },
+  "primat:omega_m_h2_route": {
+   "label": "omega_m_h2_route_primat",
+   "mode": "wb",
+   "input": 0.02648999395253719,
+   "eta0b": 7.251593607516173e-10,
+   "Omegabh2": 0.02648999395253719,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": false,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.247203716694328,
+   "YP_BBN": 0.24853556721625006,
+   "DH_e5": 1.8433678930523862,
+   "He3H_e5": 0.9452647498187078,
+   "Li7H_e10": 7.634864731496415,
+   "seconds": 9.14380955696106
+  },
+  "primat:engine_omega_b_leaf": {
+   "label": "engine_omega_b_leaf_primat",
+   "mode": "wb",
+   "input": 0.02246162141864744,
+   "eta0b": 6.148833049405486e-10,
+   "Omegabh2": 0.02246162141864744,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": false,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.2456381593731898,
+   "YP_BBN": 0.24696434230745234,
+   "DH_e5": 2.4329315727580334,
+   "He3H_e5": 1.0377147663421211,
+   "Li7H_e10": 5.505624749048789,
+   "seconds": 9.019998550415039
+  },
+  "nacreii:engine_eta_leaf": {
+   "label": "engine_eta_leaf_nacreii_rep0",
+   "mode": "eta",
+   "input": 6.139749535425554e-10,
+   "eta0b": 6.139749535425554e-10,
+   "Omegabh2": 0.022428439439151678,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": true,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.24554052174038432,
+   "YP_BBN": 0.24686635004313942,
+   "DH_e5": 2.489996423179131,
+   "He3H_e5": 1.0807757702848302,
+   "Li7H_e10": 5.202808114981172,
+   "seconds": 8.238920211791992
+  },
+  "nacreii:planck_omega_b": {
+   "label": "planck_omega_b_nacreii",
+   "mode": "wb",
+   "input": 0.02237,
+   "eta0b": 6.12375183213659e-10,
+   "Omegabh2": 0.02237,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": true,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.24551720152506215,
+   "YP_BBN": 0.2468429451057572,
+   "DH_e5": 2.500570671691456,
+   "He3H_e5": 1.082297966208781,
+   "Li7H_e10": 5.174067899585673,
+   "seconds": 8.31318187713623
+  },
+  "nacreii:dh_route": {
+   "label": "dh_route_nacreii",
+   "mode": "eta",
+   "input": 5.979914953349941e-10,
+   "eta0b": 5.979914953349941e-10,
+   "Omegabh2": 0.02184456541893621,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": true,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.2452905843110087,
+   "YP_BBN": 0.24661550418726338,
+   "DH_e5": 2.604544159591485,
+   "He3H_e5": 1.0972811404155656,
+   "Li7H_e10": 4.906668998783187,
+   "seconds": 9.230484247207642
+  },
+  "nacreii:omega_m_h2_route": {
+   "label": "omega_m_h2_route_nacreii",
+   "mode": "wb",
+   "input": 0.02648999395253719,
+   "eta0b": 7.251593607516173e-10,
+   "Omegabh2": 0.02648999395253719,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": true,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.24711367733929987,
+   "YP_BBN": 0.2484452028574855,
+   "DH_e5": 1.8871549177466607,
+   "He3H_e5": 0.9884197434979388,
+   "Li7H_e10": 7.298762839388156,
+   "seconds": 9.079541683197021
+  },
+  "nacreii:engine_omega_b_leaf": {
+   "label": "engine_omega_b_leaf_nacreii",
+   "mode": "wb",
+   "input": 0.02246162141864744,
+   "eta0b": 6.148833049405486e-10,
+   "Omegabh2": 0.02246162141864744,
+   "DeltaNeff": 0.0007456832,
+   "tau_n": 878.4,
+   "smallnet": false,
+   "nacreii": true,
+   "Neff": 3.045141104785468,
+   "YP_CMB": 0.24555225228006008,
+   "YP_BBN": 0.24687812319677044,
+   "DH_e5": 2.485249550332237,
+   "He3H_e5": 1.0803691459533953,
+   "Li7H_e10": 5.21042913241364,
+   "seconds": 8.874511241912842
+  }
+ },
+ "dh_route_iterations_primat": [
+  {
+   "eta0b": 5.955889050284582e-10,
+   "DH_e5": 2.5620473517943037
+  },
+  {
+   "eta0b": 5.979914953349941e-10,
+   "DH_e5": 2.5450410272243955
+  },
+  {
+   "eta0b": 5.980424116833095e-10,
+   "DH_e5": 2.538858170126415
+  },
+  {
+   "eta0b": 5.979944436315339e-10,
+   "DH_e5": 2.5418741384982413
+  },
+  {
+   "eta0b": 5.979498307377515e-10,
+   "DH_e5": 2.543541344802026
+  },
+  {
+   "eta0b": 5.979193109575507e-10,
+   "DH_e5": 2.542752412328243
+  },
+  {
+   "eta0b": 5.979939655542387e-10,
+   "DH_e5": 2.5434670737567595
+  },
+  {
+   "eta0b": 5.981209129971818e-10,
+   "DH_e5": 2.5409399338308662
+  }
+ ],
+ "notes": [
+  "Runs are deterministic (three repeats of the engine-\u03b7 run gave identical output).",
+  "Near \u03b7 = 5.98e-10 the PRIMAT-rate D/H is not smooth at the 0.1% level in \u03b7 (see dh_route_iterations_primat); the D/H-route \u03b7 is the iterate closest to FSOT's D/H (2.54504e-5 vs 2.54468e-5).",
+  "The D/H-route run under NACRE II reuses the PRIMAT-route \u03b7; it is not re-solved."
+ ]
+}
