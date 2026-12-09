@@ -20,3 +20,10 @@ python ../drive3.py     # NACRE II rate set (NACRE=1)
 
 `results.json` holds the inputs, flags, versions and every output used by `fsot_refine`. Nothing in toe-data runs
 PRyMordial at test time; the report reads this file.
+
+## Lithium-pattern grid (Dec 9, 2026)
+
+`li_grid.json` comes from `grid.py` and `grid2.py`, run on a copy of the PRyMordial checkout with two print lines added after
+the verbose `YBe7 =` print in `PRyM/PRyM_main.py` (`YLi6` and `YHe3` at the end of BBN), so the Li-6 abundance and the 7Be share
+of mass-7 can be read. No physics was changed. Each config is one subprocess run; rate shifts use PRyMordial's own
+`p_<reaction>` (shift in units of that rate's tabulated sigma) with `NP_nuclear_flag = True`.

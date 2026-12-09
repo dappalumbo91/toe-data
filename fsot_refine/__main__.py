@@ -125,6 +125,8 @@ def build():
     cosmo = _cosmo(seeds, meas)
     wa = _wa(seeds)
     weak = _weak_spots(seeds, meas)
+    from fsot_refine import lithium as LI
+    lith = LI.build(meas, dict(seeds, z_DH_leaf=base[("D_H", "pdg_2026_recommended")]))
     return {
         "title": "FSOT refinement candidates (report-only)",
         "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, "
@@ -140,6 +142,7 @@ def build():
         "cosmology_dh_diagnosis": cosmo,
         "w_a": wa,
         "weak_spots": weak,
+        "lithium_pattern": lith,
         "stopped": C.STOPPED,
         "vud_row1_floor": floor,
         "h0_non_dial_rows": nondial,
@@ -433,6 +436,43 @@ def render_md(d):
           f"**θ23.** {tb['fsot_now']} {rb['what']} With m1 ≤ {rb['m1_max_eV']:.4f} eV, the largest shift is Δθ23 = {rb['max_delta_theta23_rad']:.2e} rad, "
           f"Δsin²θ23 = {rb['max_delta_sin2_theta23']:.2e}, against {rb['needed_delta_sin2_theta23']:+.4f} needed (at most {rb['max_z_change']:.4f} in z). "
           f"{rb['verdict']} {tb['octant']} {tb['msw']}", ""]
+    li = d["lithium_pattern"]
+    gm = li["grid_meta"]
+    sn, nd, gp = li["sensitivities"], li["single_knob_needs"], li["gap_predictions"]
+    L += ["## Lithium as a puzzle piece (Dec 9, 2026)", "",
+          f"Status: {li['status']}. Runs: {gm['code']} commit `{gm['commit'][:12]}` ({gm['paper']}); base: {gm['base']}. {gm['local_patch']} "
+          f"Rate shifts: {gm['rate_shift_convention']}.", "",
+          f"Measured: Li-7/H {li['measured']['Li7_H']}, D/H {li['measured']['D_H']}, Y_p {li['measured']['Y_p']}. {li['measured']['pdg_note']}", "",
+          "### How the miss behaves", "",
+          "| config | η10 | N_eff | τn | rates | D/H (z) | Y_p (z) | ³He/H | Li-7/H (z) | ×measured | ⁷Be share | Li-6/H |",
+          "|---|---:|---:|---:|---|---|---|---:|---|---:|---:|---:|"]
+    for r in li["rows"]:
+        rs = "NACRE II" if r["nacreii"] else ("PRIMAT" + ("".join(f" {k}{v:+.0f}σ" for k, v in r["rate_shift"].items())))
+        L.append(f"| {r['config']} | {r['eta10']:.3f} | {r['N_eff']:.3f} | {r['tau_n']} | {rs} | {r['D_H']:.3e} ({r['z_D_H']:+.1f}) | {r['Y_p']:.4f} ({r['z_Y_p']:+.1f}) | "
+                 f"{r['He3_H']:.3e} | {r['Li7_H']:.3e} ({r['z_Li7_H']:+.1f}) | {r['Li7_over_measured']:.2f} | {r['Be7_share']:.3f} | {r['Li6_H']:.2e} |")
+    L += ["", f"Sensitivities at FSOT's η: d ln Li/d ln η = {sn['dlnLi_dlneta']:+.2f} (D/H {sn['dlnDH_dlneta']:+.2f}); d ln Li/dN_eff = {sn['dlnLi_dNeff']:+.3f}; "
+          f"d ln Li/dτn = {sn['dlnLi_dtau_per_s']:+.1e} per s; NACRE II vs PRIMAT {100 * sn['nacreii_vs_primat']:+.1f}%. Each key rate at +1σ: "
+          + ", ".join(f"{k} {100 * v:+.2f}%" for k, v in li["per_rate_1sigma"].items()) + f" (quadrature {100 * li['rate_sigma_frac']:.1f}%).", "",
+          f"What a single knob would need to reach the measured Li-7 (log-linear, extrapolated): η10 ≈ {nd['eta10_for_measured_Li']:.2f}, where D/H ≈ "
+          f"{nd['D_H_at_that_eta']:.1e} (z ≈ {nd['z_D_H_at_that_eta']:+.0f}); ΔN_eff ≈ {nd['DeltaNeff_for_measured_Li']:+.0f}, where Y_p ≈ {nd['Y_p_at_that_DeltaNeff']:.2f} "
+          f"(z ≈ {nd['z_Y_p_at_that_DeltaNeff']:+.0f}); or {nd['rate_sigmas_for_measured_Li']:.0f}σ of the combined key-rate uncertainty. τn does nothing.", "",
+          "Reading: the miss is a constant factor of about 3.8 (2.8 against the 2σ upper edge of the plateau value), it is the same for FSOT's η, Planck's η and "
+          "the D/H-route η, D/H and Y_p stay within about 2.5σ in every standard run, and no single standard input can move Li-7 alone. "
+          "95% of the mass-7 is made as ⁷Be, so it is a ⁷Be-production problem.", "",
+          "### Shared misses in toe-data (FSOT vs the mainstream reference, same measured row)", "",
+          "| miss | FSOT z | mainstream z | mainstream reference | same way | environment-dependent step | correction-light route |", "|---|---:|---:|---|---|---|---|"]
+    for m in li["shared_misses"]:
+        f = lambda x: "" if x is None else f"{x:+.2f}"
+        sw = {True: "yes", False: "no", None: "untested"}[m["same_way"]]
+        L.append(f"| {m['miss']} | {f(m['fsot'])} | {f(m['mainstream'])} | {m['mainstream_ref']} | {sw} | {m['environment_dependent_step']} | {m['correction_light_route']} |")
+    L += ["", "### Published explanations and what FSOT can derive", "", "| class | status (as printed) | sources | FSOT |", "|---|---|---|---|"]
+    for x in li["literature"]:
+        L.append(f"| {x['class']} ({x['examples']}) | {x['status']} | {x['cites']} | {x['fsot']} |")
+    L += ["", "No class yields a parameter-free mechanism from FSOT's structure; nothing is scored into the total.", "",
+          "### Gap predictions (falsifiable, proposals awaiting Damian's review)", ""]
+    L += [f"- {t}" for t in gp["statements"]]
+    L += [f"- Depletion needed if FSOT's η is right: ×{gp['depletion_factor_needed_vs_PDG']:.2f} ({gp['depletion_dex']:.2f} dex) against PDG's plateau value.", "",
+          "### Black holes and lithium", "", li["black_hole_link"], ""]
     w = d["w_a"]
     L += ["", "## w_a against DESI DR2 Table V", "", f"FSOT values: " + "; ".join(f"{k} = {v:.6f}" for k, v in w["fsot_values"].items()) + ".",
           "", f"{w['stored_freeze']} {w['ledger_status']}.", "", "| model | data | printed w_a | " + " | ".join(["z (engine)", "z (freeze closure)"]) + " |", "|---|---|---|---:|---:|"]

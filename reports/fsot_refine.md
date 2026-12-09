@@ -346,6 +346,83 @@ FSOT's |V_ud| is inside 1σ of both neutron-decay determinations PDG 2026 prints
 
 **θ23.** sin²θ23 = ψ_con·e/π = 0.54695; z = +4.53 against NuFIT 6.1 0.470 +0.017 −0.014 (NO, toe-data #379). Largest SM running of θ23 between MZ and 10 TeV from eq. (10) of Antusch et al. 2003 (C = −3/2), with the phases set to maximise it, FSOT's own splittings (Δm²21 and Δm²32 under the approved reading), the lightest mass at the largest value Σm_ν < 0.12 eV (toe-data #413) allows, and yτ at its printed 10 TeV value (the top of the printed range). With m1 ≤ 0.0301 eV, the largest shift is Δθ23 = 7.70e-06 rad, Δsin²θ23 = 7.66e-06, against -0.0769 needed (at most 0.0005 in z). SM running cannot close it. Running to a higher scale needs yτ above 10 TeV (not printed by the source) and a scale FSOT does not state; an MSSM reading needs tan β, which no source prints for FSOT. Branch stopped; those are the missing values. Against NuFIT 6.1's inverted-ordering column (sin²θ23 = 0.550, upper octant) FSOT's value is at −0.19σ (test row pmns-inverted-ordering). The miss is an octant/ordering question in the data, not a missing correction; the dial stays NO. Matter effects are modelled inside NuFIT's fit; adding them would double count.
 
+## Lithium as a puzzle piece (Dec 9, 2026)
+
+Status: report-only; no candidate mechanism emerged from FSOT's structure without a new parameter, so nothing is scored into the total. Runs: PRyMordial commit `725d8a8db3ad` (A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061); base: FSOT eta leaf Poof^11/(pi*gamma) = 6.139749535425554e-10, N_eff 3.045134 (DeltaNeff 0.0007456832), tau_n 878.4 s, PRIMAT key rates, full network. Two print lines added after the verbose 'YBe7 =' print in PRyM/PRyM_main.py (YLi6 and YHe3 at the end of BBN) so Li-6 and the 7Be share can be read; no physics changed. Rate shifts: p_<reaction> = shift of the key rate in units of its own tabulated log-normal sigma (rate = median * expsigma^p), NP_nuclear_flag True.
+
+Measured: Li-7/H (1.45 ± 0.25) × 10^-10, D/H (25.08 ± 0.29) × 10^-6, Y_p 0.245 ± 0.003. PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.' toe-data stores it two-sided (#422); a lower-limit variant row would need Damian's approval.
+
+### How the miss behaves
+
+| config | η10 | N_eff | τn | rates | D/H (z) | Y_p (z) | ³He/H | Li-7/H (z) | ×measured | ⁷Be share | Li-6/H |
+|---|---:|---:|---:|---|---|---|---:|---|---:|---:|---:|
+| base | 6.140 | 3.045 | 878.4 | PRIMAT | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.497e-10 (+16.2) | 3.79 | 0.948 | 1.18e-14 |
+| eta_5.5 | 5.500 | 3.045 | 878.4 | PRIMAT | 2.909e-05 (+13.8) | 0.2459 (+0.3) | 1.107e-05 | 4.356e-10 (+11.6) | 3.00 | 0.926 | 1.40e-14 |
+| eta_6.8 | 6.800 | 3.045 | 878.4 | PRIMAT | 2.057e-05 (-15.5) | 0.2479 (+1.0) | 9.797e-06 | 6.748e-10 (+21.2) | 4.65 | 0.963 | 1.01e-14 |
+| planck_eta | 6.124 | 3.045 | 878.4 | PRIMAT | 2.445e-05 (-2.2) | 0.2469 (+0.6) | 1.040e-05 | 5.467e-10 (+16.1) | 3.77 | 0.948 | 1.18e-14 |
+| dh_route_eta | 5.980 | 3.045 | 878.4 | PRIMAT | 2.545e-05 (+1.3) | 0.2467 (+0.6) | 1.054e-05 | 5.200e-10 (+15.0) | 3.59 | 0.944 | 1.23e-14 |
+| neff_m0.3 | 6.140 | 2.742 | 878.4 | PRIMAT | 2.335e-05 (-6.0) | 0.2428 (-0.7) | 1.023e-05 | 5.652e-10 (+16.8) | 3.90 | 0.953 | 1.10e-14 |
+| neff_p0.3 | 6.140 | 3.348 | 878.4 | PRIMAT | 2.532e-05 (+0.8) | 0.2509 (+2.0) | 1.052e-05 | 5.350e-10 (+15.6) | 3.69 | 0.944 | 1.27e-14 |
+| tau_877.75 | 6.140 | 3.045 | 877.75 | PRIMAT | 2.434e-05 (-2.5) | 0.2468 (+0.6) | 1.038e-05 | 5.497e-10 (+16.2) | 3.79 | 0.948 | 1.18e-14 |
+| tau_879.4 | 6.140 | 3.045 | 879.4 | PRIMAT | 2.435e-05 (-2.5) | 0.2472 (+0.7) | 1.038e-05 | 5.500e-10 (+16.2) | 3.79 | 0.948 | 1.18e-14 |
+| nacreii | 6.140 | 3.045 | 878.4 | NACRE II | 2.490e-05 (-0.6) | 0.2469 (+0.6) | 1.081e-05 | 5.203e-10 (+15.0) | 3.59 | 0.941 | 1.21e-14 |
+| p_He3aBe7g_+1 | 6.140 | 3.045 | 878.4 | PRIMAT He3aBe7g+1σ | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.625e-10 (+16.7) | 3.88 | 0.949 | 1.18e-14 |
+| p_Be7nLi7p_+1 | 6.140 | 3.045 | 878.4 | PRIMAT Be7nLi7p+1σ | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.425e-10 (+15.9) | 3.74 | 0.948 | 1.18e-14 |
+| p_Be7daap_+1 | 6.140 | 3.045 | 878.4 | PRIMAT Be7daap+1σ | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.411e-10 (+15.8) | 3.73 | 0.948 | 1.18e-14 |
+| p_Li7paa_+1 | 6.140 | 3.045 | 878.4 | PRIMAT Li7paa+1σ | 2.437e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.486e-10 (+16.1) | 3.78 | 0.950 | 1.17e-14 |
+| p_dpHe3g_+1 | 6.140 | 3.045 | 878.4 | PRIMAT dpHe3g+1σ | 2.418e-05 (-3.1) | 0.2470 (+0.7) | 1.047e-05 | 5.565e-10 (+16.5) | 3.84 | 0.949 | 1.14e-14 |
+| p_Be7naa_+1 | 6.140 | 3.045 | 878.4 | PRIMAT Be7naa+1σ | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.492e-10 (+16.2) | 3.79 | 0.948 | 1.18e-14 |
+| p_He3aBe7g_-1 | 6.140 | 3.045 | 878.4 | PRIMAT He3aBe7g-1σ | 2.435e-05 (-2.5) | 0.2470 (+0.7) | 1.038e-05 | 5.372e-10 (+15.7) | 3.70 | 0.948 | 1.15e-14 |
+| eta_2.0 | 2.000 | 3.045 | 878.4 | PRIMAT | 1.455e-04 (+415.3) | 0.2343 (-3.6) | 2.169e-05 | 1.304e-10 (-0.6) | 0.90 | 0.116 | 6.48e-14 |
+| eta_2.5 | 2.500 | 3.045 | 878.4 | PRIMAT | 1.016e-04 (+263.9) | 0.2373 (-2.6) | 1.858e-05 | 1.158e-10 (-1.2) | 0.80 | 0.306 | 4.72e-14 |
+| eta_3.0 | 3.000 | 3.045 | 878.4 | PRIMAT | 7.601e-05 (+175.6) | 0.2395 (-1.8) | 1.638e-05 | 1.305e-10 (-0.6) | 0.90 | 0.522 | 3.49e-14 |
+| eta_9.0 | 9.000 | 3.045 | 878.4 | PRIMAT | 1.261e-05 (-43.0) | 0.2505 (+1.8) | 8.435e-06 | 1.110e-09 (+38.6) | 7.65 | 0.985 | 6.41e-15 |
+
+Sensitivities at FSOT's η: d ln Li/d ln η = +2.06 (D/H -1.63); d ln Li/dN_eff = -0.091; d ln Li/dτn = +3.6e-04 per s; NACRE II vs PRIMAT -5.4%. Each key rate at +1σ: He3aBe7g +2.30%, Be7nLi7p -1.32%, Be7daap -1.57%, Li7paa -0.20%, dpHe3g +1.24%, Be7naa -0.08% (quadrature 3.3%).
+
+What a single knob would need to reach the measured Li-7 (log-linear, extrapolated): η10 ≈ 3.16, where D/H ≈ 7.0e-05 (z ≈ +155); ΔN_eff ≈ +15, where Y_p ≈ 0.44 (z ≈ +66); or 40σ of the combined key-rate uncertainty. τn does nothing.
+
+Reading: the miss is a constant factor of about 3.8 (2.8 against the 2σ upper edge of the plateau value), it is the same for FSOT's η, Planck's η and the D/H-route η, D/H and Y_p stay within about 2.5σ in every standard run, and no single standard input can move Li-7 alone. 95% of the mass-7 is made as ⁷Be, so it is a ⁷Be-production problem.
+
+### Shared misses in toe-data (FSOT vs the mainstream reference, same measured row)
+
+| miss | FSOT z | mainstream z | mainstream reference | same way | environment-dependent step | correction-light route |
+|---|---:|---:|---|---|---|---|
+| Li-7/H (#422) | +16.19 | +16.07 | standard BBN at Planck's ω_b (PRyMordial, PRIMAT) | yes | stellar-atmosphere Li in old halo stars (depletion model) | interstellar Li in low-metallicity gas: Howk 2012 near BBN; Molaro 2024 low (mixed) |
+| H0 local ladder (#409) | -6.24 | -7.58 | Planck 2018 base-ΛCDM H0 67.36 (#408) | yes | Cepheid/SN Ia distance-ladder calibration | no ladder-independent late-time H0 row in toe-data (cannot test here) |
+| CKM first row (V_ud #356) | +2.04 | +2.43 | SM unitarity 1 vs PDG 2026 eq. (67.21) row-1 sum of squared moduli = 0.9983(7) (z of the SM value) | yes | superallowed nuclear β decay with the nuclear-structure correction δ_NS | neutron decay, PDG 2026 eqs. (67.7)/(67.8): FSOT −0.10σ / +0.46σ |
+| sin²θ23 (NuFIT 6.1 NO) |  |  | the SM does not predict θ23 (it is an input) | no | octant/ordering choice of the global fit | IO column: FSOT −0.19σ |
+| S8 (weak lensing) |  |  | no weak-lensing S8 row in toe-data; Planck σ8 (#406) only, FSOT −0.45σ | untested |  | cannot test with toe-data rows |
+| D/H (#419) | +1.26 | -2.19 | standard BBN at Planck's ω_b (PRIMAT); NACRE II gives −0.26σ | no | nuclear rate set | opposite signs: not a shared miss |
+
+### Published explanations and what FSOT can derive
+
+| class | status (as printed) | sources | FSOT |
+|---|---|---|---|
+| nuclear rates (7Be(n,p)7Li, 7Be(d,p)2α and other 7Be-destroying channels; missed resonances) | PDG 2026 §24.5: experimental searches have closed off the resonance possibilities, 'making a nuclear fix increasingly unlikely'. | PDG 2026 rev. 24 §24.5 and its refs. [30, 95-100]: Cyburt et al. JCAP 1305 014 (2013); Chakraborty, Fields, Olive PRD 83 063006 (2011); Broggini et al. JCAP 1206 030 (2012); O'Malley et al. PRC 84 042801 (2011); Hammache et al. PRC 88 062802 (2013); Paris et al. NDS 120 184 (2014) | FSOT has no nuclear cross-section structure; nothing to derive. The grid below shows each key rate moved by its own 1σ changes Li-7 by 0.1-2.3%. |
+| stellar depletion (Spite plateau stars) (atomic diffusion, rotational mixing, pre-main-sequence burning; plateau 'meltdown' at low [Fe/H]) | PDG 2026: Li/H_p 'should be regarded as a lower bound rather than a direct measurement'; Li-6 non-detections now imply substantial depletion, 'the leading resolution to the lithium problem'. | Spite & Spite, Nature 297, 483 (1982); Korn et al., Nature 442, 657 (2006); Sbordone et al., A&A 522, A26 (2010); Fields & Olive, JCAP 10 (2022) 078 (arXiv:2204.03167); Borisov et al., A&A 690, A245 (2024); PDG 2026 rev. 24 eq. (24.4) and §24.5 | Stellar astrophysics, outside FSOT. Compatible with FSOT's η; requires depletion by the factor in the table below. |
+| Li-6 (the 'second lithium problem') | Gone: ESPRESSO finds no Li-6 in three plateau stars, 2σ limits Li-6/Li-7 < 0.7%, 0.6%, 1.7%; SMC interstellar Li-6/Li-7 < 0.1. | Wang et al., MNRAS 509, 1521 (2021) (arXiv:2110.03822); Molaro et al., A&A 690, A38 (2024) (arXiv:2407.10818); PDG 2026 §24.5 | Standard BBN at FSOT's η gives Li-6/Li-7 ≈ 2×10⁻⁵ (table below), far under every limit. |
+| interstellar lithium (depletion-free probe) (Li I 670.7 nm absorption in low-metallicity gas) | Mixed: Howk et al. find SMC gas 'nearly equal to the BBN predictions'; Molaro et al. 2024 find A(7Li) ≈ 2.2 on the Sk 143 sightline ([Zn/H] = −1.28), which 'differs from the expectation from big bang nucleosynthesis'. | Howk et al., Nature 489, 121 (2012) (arXiv:1207.3081); Molaro et al., A&A 690, A38 (2024) (arXiv:2407.10818) | This is where FSOT's gap prediction can be tested (below). |
+| late decays / non-thermal particles (decaying relics injecting hadrons or photons during or after BBN) | PDG 2026: D/H precision 'now forces particle injection scenarios to make very small 7Li perturbations — far short of the level needed', except an MeV-scale deuteron-dissociation model. | Jedamzik, PRD 70 063524 (2004); Kawasaki, Kohri, Moroi, PRD 71 083502 (2005); Goudelis, Pospelov, Pradler, PRL 116 211303 (2016); Jedamzik & Pospelov, NJP 11 105028 (2009) | FSOT has no unstable relic with a mass and lifetime; adding one would be a new free parameter. Not derivable. |
+| varying fundamental constants (weaker deuteron binding at BBN) | Model-dependent; raises D/H while lowering Li (PDG 2026 §24.5). | Coc et al., PRD 76 023511 (2007); Berengut et al., PRD 87 085018 (2013); Martins, A&A 646 A47 (2021) | FSOT's constants (α, mass ratios) are fixed closed forms with no time dependence, so FSOT predicts no variation: this class is excluded within FSOT, not derived. |
+| entropy change between BBN and CMB (e.g. photon cooling) (η_BBN ≠ η_CMB) | PDG 2026: no CMB spectral distortions allows no significant energy injection up to z ~ 10⁷; and Li needs η_BBN ≈ 3.2×10⁻¹⁰ (grid), where D/H is ~7×10⁻⁵. | Fixsen et al., ApJ 473, 576 (1996); PDG 2026 §24.5 | FSOT's own two η values (η leaf 6.14 vs the D/H route 5.98) differ by 2.6%, far too little and lowering Li by only 5%. |
+
+No class yields a parameter-free mechanism from FSOT's structure; nothing is scored into the total.
+
+### Gap predictions (falsifiable, proposals awaiting Damian's review)
+
+- Primordial Li-7/H from FSOT's η through standard BBN: 5.50×10⁻¹⁰ (PRIMAT) with a ±3.3% rate uncertainty; across FSOT's two η routes and both rate sets 5.0-5.7×10⁻¹⁰, i.e. A(Li) = 2.70-2.76.
+- Depletion-free test: interstellar Li in gas too metal-poor for Galactic Li production must sit near A(Li) ≈ 2.7. If several such sightlines settle at A(Li) ≈ 2.2 (as Molaro et al. 2024 report for one SMC sightline), stellar depletion cannot be the answer and FSOT plus standard BBN is falsified for lithium.
+- Plateau envelope: no unevolved halo dwarf below [Fe/H] ≈ −1.5 should show A(Li) above about 2.76; a robust star above it falsifies FSOT's η.
+- Li-6: primordial Li-6/H = 1.2e-14 (Li-6/Li-7 = 2.2e-05); any detected Li-6 is post-BBN (cosmic rays).
+- He-3: primordial ³He/H = 1.04×10⁻⁵ (PRIMAT), 1.08×10⁻⁵ (NACRE II); toe-data has no ³He row to score it against.
+- 94.8% of primordial mass-7 is made as ⁷Be (decays to ⁷Li by electron capture), so the Li problem is a ⁷Be-production problem.
+- Depletion needed if FSOT's η is right: ×3.79 (0.58 dex) against PDG's plateau value.
+
+### Black holes and lithium
+
+Damian's black-hole/expansion hypothesis acts when black holes exist, long after BBN (t ≈ 1-1000 s). It cannot change η, the BBN expansion rate or the nuclear rates, so it does not reach lithium. If any extra energy did speed up expansion during BBN, Li-7 falls only 9.1% per unit of N_eff; matching the measured Li would need ΔN_eff ≈ +15, which drives Y_p to about 0.44 (z ≈ +66, linear extrapolation). The connection is structural only: Li-7, H0 and V_ud are each a theory-clean early value against a late measurement that leans on an environment-dependent correction. That shared shape is a lead, not evidence; it is not forced into a mechanism here.
+
 
 ## w_a against DESI DR2 Table V
 

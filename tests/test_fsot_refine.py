@@ -55,6 +55,13 @@ class FsotRefine(unittest.TestCase):
         self.assertLess(abs(v["D_M_code_over_printed_r_star_over_theta_star_minus_1"]), 1e-4)
         self.assertLess(abs(v["age_code_gyr"] - v["age_printed_gyr"]), 0.01)
 
+    def test_lithium_pattern_is_report_only(self):
+        li = self.d["lithium_pattern"]
+        self.assertIn("report-only", li["status"])
+        self.assertTrue(li["rows"] and li["shared_misses"] and li["literature"] and li["gap_predictions"]["statements"])
+        js = json.loads((ROOT / "vendor/bbn-prymordial/li_grid.json").read_text(encoding="utf-8"))
+        self.assertEqual(js["commit"], "725d8a8db3ad5ea2630580d825c9d0d69ed76533")
+
 
 if __name__ == "__main__":
     unittest.main()
