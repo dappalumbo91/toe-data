@@ -1,23 +1,23 @@
 {
- "head": "7d4d8dd",
+ "head": "c66483b",
  "sources": {
   "ledger_source_rows": 28,
   "source_registry": 1750,
   "reference_manifests": 12414
  },
  "records": {
-  "active": 5979,
+  "active": 5964,
   "by_repo": {
    "fsot-coffee": 3298,
-   "procedural-generated-intelligence": 2097,
+   "procedural-generated-intelligence": 2083,
    "FSOT-2.1-Lean": 303,
-   "FSOT-2.1-Cpp": 173,
+   "FSOT-2.1-Cpp": 172,
    "SolCascade": 50,
    "FSOT-FatBurn": 48,
    "FSOT-Monte-Carlo-Intelligence": 10
   },
-  "discarded_records": 31,
-  "replaced_ledger_prints": 30,
+  "discarded_records": 46,
+  "replaced_ledger_prints": 54,
   "replaced_pdg_particle_rows": 49
  },
  "links": {
@@ -57,7 +57,7 @@
    "constant_account": 355,
    "particle_account": 231,
    "closure_check": 17,
-   "paper": 19,
+   "paper": 20,
    "theory_quote": 36,
    "failure": 39,
    "failure_paper": 34,
@@ -70,7 +70,7 @@
    "sparc": 3391,
    "pantheon": 1701,
    "codata-2022": 355,
-   "nufit-6.0": 24,
+   "nufit-6.1": 24,
    "planck-2018": 17,
    "desi-dr2": 13,
    "pdg-ckm-2026": 9,
