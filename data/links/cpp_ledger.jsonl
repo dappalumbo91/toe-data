@@ -1,8 +1,7 @@
 {"key": "bbn.d_h", "measurements": [], "records": ["cpp.published.D_H_Cooke2018", "cpp.scoring_criteria_ironout2.wave5_d_h_ratio"], "basis": "primordial D/H; different editions and sources"}
-{"key": "bbn.y_p", "measurements": [], "records": ["cpp.published.Y_p"], "basis": "primordial helium mass fraction"}
 {"key": "ckm.v_cd", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.ckm_v_cd_pin_wave8_v_cd_wave8_v_cd"], "basis": "|V_cd|; fit and direct"}
 {"key": "ckm.v_cs", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.ckm_v_cs_pin_wave8_v_cs_wave8_v_cs"], "basis": "|V_cs|; fit and direct"}
-{"key": "ckm.v_tb", "measurements": [], "records": ["cpp.published.CKM_V_tb", "cpp.scoring_criteria_ironout2.ckm_v_tb_pin_wave9_v_tb_wave9_v_tb"], "basis": "|V_tb|; fit and direct (single top)"}
+{"key": "ckm.v_tb", "measurements": [], "records": ["cpp.published.CKM_V_tb"], "basis": "|V_tb|; fit and direct (single top)"}
 {"key": "ckm.v_td", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.ckm_v_td_pin_wave4_v_td"], "basis": "|V_td|; fit and direct"}
 {"key": "ckm.v_ts", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.ckm_v_ts_pin_wave4_v_ts"], "basis": "|V_ts|; fit and direct"}
 {"key": "ckm.v_ud", "measurements": [], "records": ["cpp.published.CKM_V_ud", "cpp.published.CKM_V_ud_direct", "cpp.scoring_criteria_ironout2.ckm_v_ud_pin_wave8_v_ud_wave8_v_ud"], "basis": "|V_ud|; fit and direct values stay side by side"}
@@ -48,8 +47,8 @@
 {"key": "m_w", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.m_w_host_leaf_folded_diagnostic"], "basis": "W boson mass; PDG 2024 and 2026"}
 {"key": "nufit.dm2_21", "measurements": [], "records": ["cpp.scoring_criteria_ironout1.43_5pp_dm2_21_solar", "cpp.scoring_criteria_ironout2.43_5pp_dm2_21_solar"], "basis": "Delta m^2_21; NuFIT and PDG editions"}
 {"key": "nufit.sin2_12", "measurements": [], "records": ["cpp.published.sin2_12"], "basis": "sin^2 theta_12"}
-{"key": "nufit.sin2_13", "measurements": [], "records": ["cpp.published.sin2_13"], "basis": "sin^2 theta_13"}
+{"key": "nufit.sin2_13", "measurements": [], "records": ["cpp.published.sin2_13"], "basis": "sin^2 theta_13; cpp.published.sin2_13 0.0218 is the PDG 2026 neutrino-mixing listing and pgi.pdg2026.nu.sin2_theta13 0.0217 is the PDG 2026 summary table, two different tables of the same edition; both kept (Damian, Dec 9, 2026)"}
 {"key": "nufit.sin2_23", "measurements": [], "records": ["cpp.published.sin2_23_nufit", "cpp.nufit61.no_with_sk.sin2_theta23"], "basis": "sin^2 theta_23; PDG and NuFIT editions"}
 {"key": "planck2018.tau", "measurements": [], "records": ["cpp.published.tau_reion_Planck", "cpp.scoring_criteria_ironout2.wave2_tau_reion"], "basis": "Planck 2018 reionization optical depth"}
-{"key": "t_cmb", "measurements": [], "records": ["cpp.published.T0_K", "cpp.published.T0_CO_fit"], "basis": "CMB temperature today; the CO fit is a different method"}
+{"key": "t_cmb", "measurements": [], "records": ["cpp.published.T0_K", "cpp.published.T0_CO_fit"], "basis": "CMB temperature today; the CO fit is a different method; Fixsen 2009 2.72548 K and PDG 2.7255 K (cpp.published.T0_K) are each a source's own print, both kept (Damian, Dec 9, 2026)"}
 {"key": "tau_n", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.tau_n_all_fsot_tau_n_rows"], "basis": "free neutron lifetime; different sources and editions"}

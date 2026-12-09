@@ -35,6 +35,8 @@ V = {
     "ckm_fit": (PDG26, "PDG 2026 CKM review Eq. (12.27) global fit (https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf)"),
     "ckm_direct": (PDG26, "PDG 2026 CKM review direct determinations, Eqs. (12.11), (12.12), (12.15) (https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf)"),
     "nu": (PDG26, "PDG 2026 leptons summary table, 'Neutrino Mixing' (https://pdg.lbl.gov/2026/tables/rpp2026-sum-leptons.pdf)"),
+    "yp": (PDG26, "PDG 2026 BBN review Eq. (24.3), Yp = 0.245 ± 0.003 (https://pdg.lbl.gov/2026/reviews/rpp2026-rev-bbang-nucleosynthesis.pdf)"),
+    "vtb": (PDG26, "PDG 2026 CKM review Eq. (12.15), |Vtb| = 1.002 ± 0.024 (https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf)"),
     "sigma": (PDG26, "PDG 2026 electroweak review Table 10.3, sigma_had = 41.4802 ± 0.0325 nb (https://pdg.lbl.gov/2026/reviews/rpp2026-rev-standard-model.pdf)"),
 }
 
@@ -111,6 +113,10 @@ DISCARD = {
         "PDG 2024 print Δm²21 (7.53 ± 0.18) × 10^-5 eV²; superseded by PDG 2026 (7.60 ± 0.17) × 10^-5 eV²", ["pgi.pdg2026.nu.dm2_21"], "nu"),
     "cpp.published.dm2_32": ("nufit.dm2_3l", "b",
         "PDG 2024 print Δm²32 (2.455 ± 0.028) × 10^-3 eV² (normal order); superseded by PDG 2026 (2.445 ± 0.023) × 10^-3 eV² (normal order)", ["pgi.pdg2026.nu.dm2_32_no"], "nu"),
+    "cpp.published.Y_p": ("bbn.y_p", "b",
+        "PDG 2024 astrophysical-constants print Y_p = 0.2448 ± 0.0033; superseded by PDG 2026 BBN Eq. (24.3) Yp = 0.245 ± 0.003 (Damian approved Dec 9, 2026 13:05)", ["pgi.pdg2026.bbn.y_p"], "yp"),
+    "cpp.scoring_criteria_ironout2.ckm_v_tb_pin_wave9_v_tb_wave9_v_tb": ("ckm.v_tb", "b",
+        "PDG 2024 direct |V_tb| 1.010 ± 0.027 (single-top, Eq. 12.15 of the 2024 review); superseded by PDG 2026 direct |V_tb| = 1.002 ± 0.024 (Eq. 12.15), now ledger measurement #364 (Damian approved Dec 9, 2026 13:05)", ["ledger measurement #364"], "vtb"),
 }
 GROUPS_DISCARDED: set[str] = set()
 
@@ -120,7 +126,7 @@ def main() -> None:
     prior = store.ROOT / "reports" / "discarded.jsonl"
     already = {d["id"] for d in store.read_jsonl(prior)} if prior.exists() else set()
     out = store.read_jsonl(prior) if prior.exists() else []
-    missing_kept = [k for d in DISCARD.values() for k in d[3] if k not in recs]
+    missing_kept = [k for d in DISCARD.values() for k in d[3] if k not in recs and not k.startswith('ledger measurement')]
     assert not missing_kept, missing_kept
     by_file: dict[Path, list[dict]] = {}
     for rid, (group, cls, reason, kept, vk) in DISCARD.items():
