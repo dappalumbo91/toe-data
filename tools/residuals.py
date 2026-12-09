@@ -189,6 +189,23 @@ def main():
                                             "z_old": zo, "z_new": zn, "bar_old": bar(zo), "bar_new": bar(zn), "moved_target": old_t != t})
     result["store_checked"] = n_checked
 
+    # E. derived (non-engine) leaves stored in the ledger, scored one-sided (Li-7; Damian, Dec 9, 2026, 3:45 PM EST)
+    from toedata import derived as DV
+    c2 = sqlite3.connect(new_db)
+    c2.row_factory = sqlite3.Row
+    der = []
+    for d_ in c2.execute("SELECT p.id, p.observable_id, p.value_real, p.expression, m.id AS mid, m.variant, m.value_text, m.value_real AS bound, m.unc_plus, m.unc_minus, m.limit_kind "
+                         "FROM prediction p JOIN measurement m ON m.id = p.measurement_id WHERE p.run_id != 1 ORDER BY p.id"):
+        z_d = DV.one_sided_z(d_["value_real"], d_["bound"], d_["unc_plus"], d_["unc_minus"], d_["limit_kind"])
+        der.append({"prediction_id": d_["id"], "observable_id": d_["observable_id"], "variant": d_["variant"], "measurement_id": d_["mid"],
+                    "measured": d_["value_text"], "limit_kind": d_["limit_kind"], "predicted": d_["value_real"], "z": z_d, "bar": "inside_limit" if z_d == 0 else "outside",
+                    "expression": d_["expression"]})
+    c2.close()
+    result["derived"] = der
+    eng_z = [e["z_new"] for e in (result["engine"] or []) if e["z_new"] is not None]
+    result["totals"] = {"engine_leaves": len(eng_z), "derived_leaves": len(der), "leaves": len(eng_z) + len(der),
+                        "sum_z2_engine": sum(z * z for z in eng_z), "sum_z2": sum(z * z for z in eng_z) + sum(d_["z"] ** 2 for d_ in der)}
+
     # D. ledger failure residuals (stored degree values, as rebuilt from the ledger)
     def fails(db):
         c = sqlite3.connect(db)
@@ -239,6 +256,15 @@ def write_md(r):
           "| failure | observable | kind | old | new | text new |", "|---|---|---|---|---|---|"]
     for e in r.get("failures", []):
         L.append(f"| {e['id']} | {e['observable_id']} | {e['kind']} | {e['old']} | {e['new']} | {e['text_new']} |")
+    if r.get("derived"):
+        t = r["totals"]
+        L += ["", "## E. Derived leaves (not engine leaves) and the total", "",
+              "Approved by Damian on Dec 9, 2026 (3:45 PM EST). Li-7 is FSOT's η leaf through PRyMordial (PRIMAT rates), scored one-sided against the PDG 2026 lower bound (ledger row 5555): "
+              "z = 0 at or above the bound, (predicted − bound) / unc_minus below it.", "",
+              "| prediction | observable | predicted | bar | z | bar state |", "|---|---|---|---|---|---|"]
+        for d_ in r["derived"]:
+            L.append(f"| {d_['prediction_id']} | {d_['observable_id']} | {d_['predicted']:.6g} | #{d_['measurement_id']} {d_['measured']} ({d_['limit_kind']} limit) | {f(d_['z'])} | {d_['bar']} |")
+        L += ["", f"Total z²: {t['sum_z2']:.4f} over {t['leaves']} leaves ({t['engine_leaves']} engine leaves, {t['sum_z2_engine']:.4f}; {t['derived_leaves']} derived leaf, 0).", ""]
     (ROOT / "reports" / "residuals.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 

@@ -161,7 +161,7 @@ def main():
     vs = [dict(r) for r in con.execute("SELECT observable_id, variant, z, bar FROM v_score")]
     T["predictions"] = {"ledger_prediction_rows": len(vs), "v_score_bars": dict(Counter(r["bar"] for r in vs))}
     for r in vs:
-        if r["bar"] not in ("inside",):
+        if r["bar"] not in ("inside", "inside_limit"):
             flagged = r["observable_id"].replace("_", "/") in (ROOT / "README.md").read_text(encoding="utf-8").split("stays stored and flagged")[0][-400:]
             issue("predictions", "info" if flagged else "stale", f"v_score {r['observable_id']} ({r['variant']}) z={r['z']:+.3f} is {r['bar']}",
                   "kept stored and flagged outside (Damian, Dec 9, 2026; README says so)" if flagged else "README still says every stored prediction is inside a bar")
@@ -188,6 +188,8 @@ def main():
         issue("predictions", "broken", f"compares_to to discarded {ct.get('discarded record (stale)', 0)}, dangling {ct.get('dangling', 0)}", "repoint")
     res = json.loads((ROOT / "reports" / "residuals.json").read_text(encoding="utf-8")) if (ROOT / "reports" / "residuals.json").exists() else {}
     T["engine_replay"] = {"engine_present": bool(res.get("engine")), "leaves": len(res.get("engine") or []),
+                          "derived_leaves": len(res.get("derived") or []), "scored_leaves": (res.get("totals") or {}).get("leaves"),
+                          "sum_z2": (res.get("totals") or {}).get("sum_z2"),
                           "notes_new": (res.get("engine_notes") or {}).get("new", [])}
     for n in T["engine_replay"]["notes_new"]:
         issue("engine replay (lean_more)", "broken", f"lean_more.bundle would stop: {n}", "needs Damian: EXPECTED_Z/EXPECTED_OUTSIDE are the 2026-12-08 survey values and the 'left the bar' stop is a gate; not changed here")
@@ -241,7 +243,7 @@ def write_md(T):
     p = T["predictions"]
     L += ["", "## 6. Predictions comparison", "", f"- ledger prediction rows (v_score): {p['ledger_prediction_rows']}; bars: " + ", ".join(f"{a} {b}" for a, b in p["v_score_bars"].items()),
           f"- predictions store: {p['store']['main']} main, {p['store']['bulk']} bulk; compares_to: " + ", ".join(f"{a} {b}" for a, b in p["store"]["compares_to"].items()),
-          f"- engine replay (lean_more against the pinned engine): {T['engine_replay']['leaves']} leaves; stops it would raise on the new data: {len(T['engine_replay']['notes_new'])}. Old vs new z in `reports/residuals.md`.", ""]
+          f"- engine replay (lean_more against the pinned engine): {T['engine_replay']['leaves']} engine leaves plus {T['engine_replay'].get('derived_leaves', 0)} derived leaf (Li-7, one-sided against the lower bound; total z² {T['engine_replay'].get('sum_z2') or 0:.4f} over {T['engine_replay'].get('scored_leaves')} leaves); stops it would raise on the new data: {len(T['engine_replay']['notes_new'])}. Old vs new z in `reports/residuals.md`.", ""]
     u = T["ui"]
     L += ["## 7. User interface", "", f"- {u['server']}; endpoints {', '.join(u['endpoints'])}; audit page present: {u['audit_page']}", ""]
     L += ["## Broken or stale after today's changes", "", "| stage | kind | what | what to do |", "|---|---|---|---|"]

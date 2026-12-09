@@ -827,6 +827,18 @@
    "z_new": 0.3955377210376374,
    "bar_old": null,
    "bar_new": "inside"
+  },
+  {
+   "prediction_id": 34,
+   "observable_id": "Li7_H",
+   "measurement_id": 5555,
+   "predicted": 5.4970027742307e-10,
+   "measured_old": null,
+   "measured_new": "(1.45 ± 0.25) × 10^-10",
+   "z_old": null,
+   "z_new": null,
+   "bar_old": null,
+   "bar_new": "inside_limit"
   }
  ],
  "store_predictions": [
@@ -923,6 +935,27 @@
   }
  ],
  "store_checked": 291,
+ "derived": [
+  {
+   "prediction_id": 34,
+   "observable_id": "Li7_H",
+   "variant": "pdg_2026_lower_bound",
+   "measurement_id": 5555,
+   "measured": "(1.45 ± 0.25) × 10^-10",
+   "limit_kind": "lower",
+   "predicted": 5.4970027742307e-10,
+   "z": 0.0,
+   "bar": "inside_limit",
+   "expression": "Li7/H = PRyMordial(eta = POOF^11/(pi*gamma), DeltaNeff = (3 + 2*POOF*SUCTION) - N_eff,SM(PRyMordial), tau_n = 878.4 s, PRIMAT key rates, 63-reaction network)"
+  }
+ ],
+ "totals": {
+  "engine_leaves": 34,
+  "derived_leaves": 1,
+  "leaves": 35,
+  "sum_z2_engine": 77.39069323026034,
+  "sum_z2": 77.39069323026034
+ },
  "failures": [
   {
    "id": "ckm-uncorrelated",

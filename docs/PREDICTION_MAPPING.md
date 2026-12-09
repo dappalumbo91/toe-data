@@ -22,3 +22,21 @@ The engine itself (engine/FSOT-2.1-Lean, pinned AEB2AD) and the FSOT-2.1-Lean re
   predictions/LEDGER_A_FREEZE.yaml, predictions/toe_prereg_freeze*.json, data/contested_observables_closure.json,
   data/freeze_z_sources.json, data/freeze_total_miss_baseline.json, data/domain_table_freeze.json,
   papers/03-fsot-theory-of-everything-claim/FREEZE.yaml for neutrino/Δm² entries). No freeze was touched.
+
+## Li-7: FSOT's η leaf through standard BBN, scored against the lower bound
+
+**Approved by Damian on 2026-12-09 (3:45 PM EST).**
+
+- Prediction: ledger prediction 34 (theory run 2, hypothesis 12), ⁷Li/H = 5.497003 × 10⁻¹⁰. It is not an engine leaf. FSOT's η leaf
+  `POOF^11/(π·γ)` = 6.139749535425554 × 10⁻¹⁰ and N_eff = 3 + 2·POOF·SUCTION come from the pinned engine; PRyMordial
+  (Burns, Tait, Valli, EPJC 84, 86 (2024), arXiv:2307.07061, commit `725d8a8db3ad5ea2630580d825c9d0d69ed76533`, GPL-3.0, outputs only) with the
+  PRIMAT key-rate set, τn = 878.4 s and the 63-reaction network gives the abundance (`vendor/bbn-prymordial/results.json`, see `SOURCES.md` there).
+  NACRE II key rates give 5.202808 × 10⁻¹⁰, noted beside it and not stored. The rate uncertainty is about ±3.3%.
+- Bar: ledger row 5555, PDG 2026 review 24 eq. (24.4), printed (1.45 ± 0.25) × 10⁻¹⁰, read as a lower bound ("Strictly speaking, the inferred
+  primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement."). Row 5555 is now the Li-7 dial bar
+  (`use_for_dial` 1); the two-sided row 422 is kept unchanged with `use_for_dial` 0.
+- Score (`toedata/derived.py`, `one_sided_z`): z = 0 at or above the bound, (predicted − bound)/unc_minus below it. The prediction is above it, so z = 0, bar `inside_limit`.
+  The total z² stays 77.3907 and is over 35 leaves. Against the two-sided row the same leaf would be z = +16.19 and the total 339.44.
+- Look-elsewhere caveat: the lower-bound reading was chosen after the +16σ miss was seen. It is the review's own wording, but a one-sided score cannot fail by being too high.
+  A prediction below the bound would score against it.
+- Replay: `rules.py` rule 15 (`derived-leaf`). The engine, `lean_more.py` and the Lean freezes are not changed.

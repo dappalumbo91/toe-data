@@ -20,6 +20,4 @@ same paper. w_a is printed jointly with w0 and is strongly correlated with it; a
 Is DR2 the latest DESI release with w0/w_a? A web search on Dec 9, 2026 found no later DESI collaboration release printing
 w0/w_a (later papers re-analyse DR2 BAO with other data). DR2 Results II is used.
 
-Ledger status: the rows are not in `data/ledger/` yet. Their source label (`68pct`, and a 68% upper limit) has no approved
-row in `data/label_mapping.jsonl` for `desi-dr2` (row 5 covers only the Table IV `1sigma` BAO rows), and label-mapping changes
-need Damian's approval. `tools/ledger_desi_wa.py` writes them once that row exists.
+Ledger status: the 18 rows are in `data/ledger/measurement/desi-dr2.jsonl` (ids 5556–5573, observable `w_a`, use_for_dial 0). Damian approved the mapping on Dec 9, 2026 (3:45 PM EST): rows 42 and 43 of `data/label_mapping.jsonl` (`68pct` two-sided → `68% interval`; the three 68% upper limits unmapped, `limit_kind` upper). Every combination is kept side by side; none is the w_a dial and w_a is in no total. Written by `tools/ledger_desi_wa.py`.

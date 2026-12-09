@@ -1,11 +1,10 @@
-"""Write DESI DR2 Table V w_a rows into the ledger (BLOCKED until the label mapping covers them).
+"""Write DESI DR2 Table V w_a rows into the ledger.
 
-Approved by Damian Dec 9, 2026 (2:42 PM EST): "add a sourced DESI w_a record". The rows keep the printed text and the
-source's own label: two-sided rows are "marginalized posterior means and 68% credible intervals" (confidence 68pct),
-one-sided rows are "68% upper limits" (confidence 68pct, limit_kind upper). data/label_mapping.jsonl has no desi-dr2 row
-for 68pct, and label-mapping changes need Damian's approval, so this tool stops with the proposed rows unless one exact
-mapping row applies to each measurement. Every combination is kept side by side; use_for_dial = 0 for all (no dial is
-chosen here). Run: python tools/ledger_desi_wa.py [--write]
+Approved by Damian Dec 9, 2026 (2:42 PM EST): "add a sourced DESI w_a record"; the label mapping (rows 42 and 43 of
+data/label_mapping.jsonl, 68pct -> "68% interval", upper limits unmapped) was approved at 3:45 PM EST. The rows keep the printed
+text and the source's own label: two-sided rows are "marginalized posterior means and 68% credible intervals" (confidence 68pct),
+one-sided rows are "68% upper limits" (confidence 68pct, limit_kind upper). Every combination is kept side by side; use_for_dial = 0
+for all (no w_a dial is chosen, and w_a stays out of every total). Run: python tools/ledger_desi_wa.py [--write]
 """
 from __future__ import annotations
 
@@ -21,7 +20,8 @@ from toedata import labels, store  # noqa: E402
 from toedata.exact import parse_printed  # noqa: E402
 
 TSV = ROOT / "vendor" / "desi-dr2" / "desi_dr2_table5_wa.tsv"
-FIRST_ID = 5555
+FIRST_ID = 5556  # 5555 is the Li-7 lower-bound row
+PAPER = "https://arxiv.org/pdf/2503.14738v3 sha256 1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841"
 
 
 def _num(t: str) -> float:
@@ -41,7 +41,7 @@ def rows() -> list[dict]:
                 "value_text": text, "range_low": None, "range_high": None, "unit": "1", "exact": 0, "truncated": 0,
                 "confidence": "68pct", "bar_role": "derived_under_" + r["model"], "use_for_dial": 0,
                 "table_ref": "DESI DR2 Results II, Table V, arXiv:2503.14738v3",
-                "notes": f"{r['model']}, {r['dataset']}. Printed jointly with w0 and strongly correlated with it."}
+                "notes": f"{r['model']}, {r['dataset']}. Printed jointly with w0 and strongly correlated with it. Table V caption: marginalized posterior means and 68% credible intervals where two-sided, 68% upper limits where one-sided. Paper {PAPER}."}
         if r["kind"] == "upper68":
             base |= {"uncertainty_text": "68% upper limit", "value_real": _num(text.lstrip("<").strip()), "unc_plus": None,
                      "unc_minus": None, "limit_kind": "upper"}
@@ -62,19 +62,33 @@ def rows() -> list[dict]:
 
 def main(argv: list[str]) -> int:
     rs = rows()
-    blocked = []
+    from toedata.exact import as_text, parse_printed as pp
     for r in rs:
-        hits = labels.match("measurement", r["source_id"], r["confidence"], {"value_exact_status": "ok", "limit": r["limit_kind"] is not None})
+        v, st = pp(r["value_text"].replace("<", "").replace("−", "-"))
+        r["value_exact"], r["value_exact_status"] = as_text(v), st
+        r["unc_label_source"] = r["confidence"]
+        hits = labels.match("measurement", r["source_id"], r["confidence"], {"value_exact_status": st, "limit": r["limit_kind"] is not None})
         if len(hits) != 1:
-            blocked.append((r["id"], r["limit_kind"]))
-    if blocked or "--write" not in argv:
-        print(json.dumps(rs, ensure_ascii=False, indent=1))
-        if blocked:
-            print(f"BLOCKED: {len(blocked)} rows have no approved label-mapping row. Proposed (needs Damian):")
-            print('  measurement | 68pct | desi-dr2 (limit=False) -> "68% interval" (same as row 32 for the Cpp CPL w0/w_a file)')
-            print('  measurement | 68pct | desi-dr2 (limit=True)  -> unmapped (no PGI label for a 68% upper limit)')
-        return 1 if blocked else 0
-    raise SystemExit("write path intentionally not implemented until the mapping is approved")
+            raise SystemExit(f"row {r['id']}: {len(hits)} label-mapping rows apply")
+        r["unc_label_pgi"] = hits[0]["pgi_label"]
+    taken = {m["id"] for p in (store.LEDGER / "measurement").glob("*.jsonl") for m in store.read_jsonl(p)}
+    if "--write" not in argv:
+        for r in rs:
+            print(r["id"], r["variant"], r["value_text"], r["limit_kind"], "->", r["unc_label_pgi"])
+        return 0
+    if taken & {r["id"] for r in rs}:
+        raise SystemExit("ids already used; rows are probably already in the ledger")
+    op = store.LEDGER / "observable.jsonl"
+    obs = store.read_jsonl(op)
+    if not any(o["id"] == "w_a" for o in obs):
+        obs.append({"id": "w_a", "domain_id": "late", "name": "Dark-energy evolution parameter w_a (CPL)", "symbol": "w_a", "quantity_kind": "cosmology",
+                    "dimensionless": 1, "unit": "1", "why": "DESI DR2 Table V, w0waCDM. Printed jointly with w0 and strongly correlated with it. Every combination is kept side by side; no w_a dial is chosen.",
+                    "required": 0, "sort_order": 144})
+        store.write_jsonl(op, obs)
+    path = store.LEDGER / "measurement" / "desi-dr2.jsonl"
+    store.write_jsonl(path, store.read_jsonl(path) + rs)
+    print(f"wrote {len(rs)} rows, ids {rs[0]['id']}..{rs[-1]['id']}")
+    return 0
 
 
 if __name__ == "__main__":

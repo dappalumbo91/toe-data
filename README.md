@@ -87,6 +87,8 @@ Inside, besides the three anchors: the electron, proton, muon, and tau masses; N
 
 Ω_m is z ≈ +0.004 and τ_re is z ≈ −0.0005. The engine lists those Planck centers beside the formulas. That is not a held-out confirmation.
 
+**Derived leaf (not an engine leaf): Li-7.** Approved by Damian on 2026-12-09 (3:45 PM EST). FSOT's η leaf `POOF^11/(π·γ)` and its N_eff leaf, both from the pinned engine, are run through PRyMordial (Burns, Tait, Valli, EPJC 84, 86 (2024), commit `725d8a8`, PRIMAT key rates; outputs only, in `vendor/bbn-prymordial/results.json`) and give ⁷Li/H = 5.497 × 10⁻¹⁰ (NACRE II rates 5.203 × 10⁻¹⁰, noted beside it and not stored). It is stored as prediction 34 on `theory_run` 2 and `hypothesis` 12 (`tools/ledger_li7_prediction.py`) and scored one-sided against ledger row 5555, PDG 2026 review 24 eq. (24.4) read as a lower bound: at or above the bound is z = 0, below it scores against the printed 0.25 × 10⁻¹⁰. Row 5555 is the Li-7 dial bar; the two-sided row 422 is kept beside it, unchanged, with `use_for_dial` 0 (z = +16.19 against it). v_score shows the bar as `inside_limit`. The total z² stays 77.3907 and is now over 35 leaves (34 engine leaves plus this one). `rules.py` rule 15 (`derived-leaf`) replays it against the stored PRyMordial output and a fresh evaluation of the engine's η leaf. The engine and the Lean freezes are not touched.
+
 Outside, and stored only as hypothesis notes:
 
 - The Hubble seed `100*(1+S_cosm*A_bleed/A_in)` is 68.445. It is z ≈ +2.01 above Planck 2018 and z ≈ −6.24 below the local ladder. The two bars were not averaged. The SH0ES ladder check reads measured objects and is not an H0 derivation.
@@ -143,7 +145,7 @@ A pass is one predeclared output inside one named bar, |z| ≤ 1. A failure is a
 
 ## Mathematical rules
 
-`math_rule` names each operation the ledger is allowed to use. `rules.py` evaluates that operation a second time, from the stored measurements and quotes, and writes `math_check`. A rebuild stops if a recomputed number disagrees with the stored one. The view `v_math` lists the checks. Fourteen rules and 90 checks held on the 2026-12-08 rebuild. The catalog-leaf rule replays the two anchors. The gap-leaf rule replays the 28 later leaves that land inside a dial bar. Both stop if a stored number disagrees with a fresh replay. Neither writes `prediction`, and neither gives a `not_derived` row a degree.
+`math_rule` names each operation the ledger is allowed to use. `rules.py` evaluates that operation a second time, from the stored measurements and quotes, and writes `math_check`. A rebuild stops if a recomputed number disagrees with the stored one. The view `v_math` lists the checks. Fifteen rules and 95 checks hold on the 2026-12-09 rebuild (rule 15 replays the derived Li-7 leaf). The catalog-leaf rule replays the two anchors. The gap-leaf rule replays the 28 later leaves that land inside a dial bar. Both stop if a stored number disagrees with a fresh replay. Neither writes `prediction`, and neither gives a `not_derived` row a degree.
 
 The functions in use are addition, subtraction, multiplication, division, powers, and square root, plus three comparisons:
 
@@ -201,4 +203,4 @@ The blue curve on the galaxy disk is a frozen lognormal Φ(g_bar), with its numb
 
 `python -m fsot_refine` writes `reports/fsot_refine.md` and `.json`: published pieces (exact CKM parametrisation, NuFIT's Δm²3ℓ definition, BBN η dependence, W/Z width scheme) added one at a time to the pinned engine's output and scored against the active dial rows. Every candidate is a proposal awaiting Damian's review; nothing there changes the engine, `lean_more.py`, a freeze, a rule, a gate, a tolerance or a stored prediction.
 
-Prediction-mapping choices (for example the Δm²3ℓ leaf read as Δm²32 + Δm²21, approved by Damian on 2026-12-09) are recorded in `docs/PREDICTION_MAPPING.md`. DESI DR2 Table V w_a rows are transcribed in `vendor/desi-dr2/` and scored in `reports/fsot_refine.md`; they enter the ledger once their label-mapping row is approved (`tools/ledger_desi_wa.py`).
+Prediction-mapping choices (for example the Δm²3ℓ leaf read as Δm²32 + Δm²21, approved by Damian on 2026-12-09) are recorded in `docs/PREDICTION_MAPPING.md`. DESI DR2 Table V w_a rows are in the ledger (ids 5556–5573, `tools/ledger_desi_wa.py`, label-mapping rows 42–43, approved 2026-12-09 3:45 PM EST), every combination side by side, none a dial, w_a in no total. The correction-light measurements (TDCOSMO 2025, H0LiCOW XIII, MCP XIII, GW170817, GWTC-3, Howk 2012, Molaro 2024 and the neutron-decay |Vud| of PDG review 67) are ledger rows 5574–5584 (`tools/ledger_correction_light.py`, label-mapping rows 34–41), with use_for_dial 0; `reports/fsot_refine.md` scores FSOT against them.

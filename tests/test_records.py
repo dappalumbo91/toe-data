@@ -45,7 +45,7 @@ class Records(unittest.TestCase):
         rows = labels.mapping()
         self.assertTrue(all(r["approved"] == "Approved by Damian, Dec 9, 2026" for r in rows))
         self.assertTrue(all(r["pgi_label"] is None or r["pgi_label"] in labels.ALLOWED_LABELS for r in rows), "only approved labels")
-        self.assertEqual(sorted({r["row"] for r in rows}), list(range(1, 34)))
+        self.assertEqual(sorted({r["row"] for r in rows}), list(range(1, 44)))
         doc = (ROOT / "docs" / "LABEL_MAPPING.md").read_text(encoding="utf-8")
         self.assertIn("Approved by Damian on Dec 9, 2026", doc)
         for r in rows:

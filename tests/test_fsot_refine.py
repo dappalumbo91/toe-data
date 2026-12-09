@@ -62,8 +62,9 @@ class FsotRefine(unittest.TestCase):
         js = json.loads((ROOT / "vendor/bbn-prymordial/li_grid.json").read_text(encoding="utf-8"))
         self.assertEqual(js["commit"], "725d8a8db3ad5ea2630580d825c9d0d69ed76533")
 
-    def test_li_lower_bound_and_correction_light(self):
-        cl = self.d["correction_light"]
+    def test_li_lower_bound_leaf_and_correction_light_rows(self):
+        d = self.d
+        cl = d["correction_light"]
         lb = cl["li_bound"]
         self.assertEqual(lb["row_lower_bound"]["limit_kind"], "lower")
         self.assertEqual(lb["row_lower_bound"]["printed"], lb["row_two_sided"]["printed"])
@@ -71,19 +72,21 @@ class FsotRefine(unittest.TestCase):
         base = next(r for r in lb["rows"] if r["config"] == "base")
         self.assertEqual(base["z_lower_bound"], 0.0)
         self.assertGreater(base["z_two_sided"], 10)
-        self.assertAlmostEqual(lb["total_z2_baseline"], self.d["sum_z2_baseline"])
-        from toedata import labels
-        rows = [json.loads(l) for l in (ROOT / "data/label_mapping.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
-        have = {r["row"] for r in rows}
-        for m in cl["proposed_mapping_rows"]:
-            self.assertTrue(m["decision"].startswith("PROPOSED"))
-            self.assertNotIn(m["row"], have)
-            self.assertIn(m["pgi_label"], labels.ALLOWED_LABELS)
-        from fsot_refine.sources import CORRECTION_LIGHT_SOURCES as CS
-        for x in cl["staged"]:
-            if x["source"] != "pdg-2026":
-                self.assertIn(x["source"], CS)
-                self.assertEqual(len(CS[x["source"]]["sha256"]), 64)
+        # Li-7 is the 35th scored leaf, one-sided, z = 0: the total is unchanged
+        self.assertEqual(d["scored_leaves"], 35)
+        self.assertEqual(d["engine_leaves"], 34)
+        self.assertEqual([x["observable_id"] for x in d["derived_leaves"]], ["Li7_H"])
+        self.assertEqual(d["derived_leaves"][0]["z"], 0.0)
+        self.assertAlmostEqual(d["sum_z2_baseline"], 77.3907, places=3)
+        self.assertAlmostEqual(lb["total_z2_baseline"], d["sum_z2_baseline"])
+        # every correction-light row is in the ledger with a mapped label and is not a dial bar
+        self.assertEqual(len(cl["ledger_rows"]), 10)
+        for x in cl["ledger_rows"]:
+            self.assertEqual(x["use_for_dial"], 0)
+            self.assertTrue(x["label_pgi"])
+        self.assertEqual({m["row"] for m in cl["added_mapping_rows"]}, set(range(34, 44)))
+        self.assertEqual(len(cl["desi_wa_rows"]), 18)
+        self.assertEqual(sum(1 for r in cl["desi_wa_rows"] if r["limit_kind"] == "upper" and r["unc_label_pgi"] is None), 3)
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 {
- "head": "b60a381",
+ "head": "0fba3ae",
  "sources": {
-  "ledger_source_rows": 28,
+  "ledger_source_rows": 35,
   "source_registry": 1750,
   "reference_manifests": 12414
  },
@@ -33,19 +33,19 @@
  },
  "ledger": {
   "tables": {
-   "source": 28,
+   "source": 35,
    "domain": 5,
    "criterion": 4,
    "dial_step": 3,
    "limit_check": 5,
    "correspondence": 4,
-   "observable": 76,
-   "measurement": 5554,
+   "observable": 78,
+   "measurement": 5584,
    "pdg_particle": 231,
    "dataset": 13,
    "checklist": 22,
-   "theory_run": 1,
-   "prediction": 33,
+   "theory_run": 2,
+   "prediction": 34,
    "sparc_galaxy": 175,
    "sparc_point": 3391,
    "sparc_baryon": 3391,
@@ -61,20 +61,20 @@
    "theory_quote": 36,
    "failure": 39,
    "failure_paper": 34,
-   "hypothesis": 11,
+   "hypothesis": 12,
    "dial_target": 16,
-   "math_rule": 14,
-   "math_check": 91
+   "math_rule": 15,
+   "math_check": 95
   },
   "measurement_by_source": {
    "sparc": 3391,
    "pantheon": 1701,
    "codata-2022": 355,
+   "desi-dr2": 31,
    "nufit-6.1": 24,
    "planck-2018": 17,
-   "desi-dr2": 13,
+   "pdg-2026": 11,
    "pdg-ckm-2026": 9,
-   "pdg-2026": 8,
    "pdg-2026-mc": 7,
    "gw150914": 6,
    "carullo-2019": 4,
@@ -84,13 +84,20 @@
    "sk-proton-2020": 2,
    "sk-proton-2024": 2,
    "sk-proton-2026": 2,
+   "gwtc3-cosmo-2023": 2,
+   "howk-2012": 2,
    "fixsen-2009": 1,
    "lee-2020": 1,
    "takamoto-2020": 1,
-   "bothwell-2022": 1
+   "bothwell-2022": 1,
+   "tdcosmo-2025": 1,
+   "h0licow-xiii-2020": 1,
+   "mcp-2020": 1,
+   "gw170817-h0-2017": 1,
+   "molaro-2024": 1
   },
   "dial_bars": 71,
-  "label_mapping_rows": 34,
+  "label_mapping_rows": 44,
   "sources_without_rows": [
    "cern-open",
    "clocks",
@@ -104,7 +111,7 @@
   "solution": 83,
   "failure": 39,
   "closure_check": 17,
-  "math_check": 91
+  "math_check": 95
  },
  "rules_verify": {
   "engine_present": true,
@@ -113,10 +120,11 @@
   "error": null
  },
  "predictions": {
-  "ledger_prediction_rows": 33,
+  "ledger_prediction_rows": 34,
   "v_score_bars": {
    "inside": 32,
-   "outside": 1
+   "outside": 1,
+   "inside_limit": 1
   },
   "store": {
    "main": 1268,
@@ -132,6 +140,9 @@
  "engine_replay": {
   "engine_present": true,
   "leaves": 34,
+  "derived_leaves": 1,
+  "scored_leaves": 35,
+  "sum_z2": 77.39069323026034,
   "notes_new": []
  },
  "ui": {

@@ -98,6 +98,13 @@ Copy the block below to the top of the entries, above the older ones. Status is 
 - Boundary: A leaf aimed at a bar is a comparison, not a held-out confirmation. A miss is not repaired by retuning the same expression or by pointing it at a different bar.
 - Do not: Rescore these leaves. Use `seed_alpha_inv` or the engine constant ALPHA as the fine-structure leaf. Average the two H0 bars. Relabel sin²θ23 onto the other octant or the atmospheric splitting onto Δm²32. Install law 13. Load FSUFT-U prose numbers.
 
+### 2026-12-09 — lithium as a lower bound, Li-7 in the total
+- Status: stored (Damian, 3:45 PM EST). Held-out count stays 0.
+- Tried: FSOT's η leaf through PRyMordial (PRIMAT rates) against the PDG 2026 review-24 lower bound, row 5555, scored one-sided.
+- Result: ⁷Li/H = 5.497 × 10⁻¹⁰ against (1.45 ± 0.25) × 10⁻¹⁰ read as a lower bound: z = 0, inside_limit. The two-sided row 422 gives z = +16.19. The total stays 77.3907 over 35 leaves.
+- Boundary: this is a derived leaf, not an engine leaf; it is consistent only because the bound is one-sided. The abundance is still a factor 3.8 above the plateau; a bound cannot tell a high prediction from a correct one.
+- Do not: Score it against the two-sided row and the one-sided row in the same total. Retune η or add a depletion factor to move it.
+
 ## Still open
 
 These have no entry above that closes them.

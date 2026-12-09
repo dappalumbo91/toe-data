@@ -98,6 +98,12 @@ RULES: tuple[tuple[int, str, str, str], ...] = (
         "Replay of the later inside leaves",
         "Later hub leaves are stored only when |z| <= 1 on one use_for_dial measurement. The closer of two inside leaves is the one stored. A miss stays a hypothesis note. The stored values must equal a fresh replay of the pinned engine. H0, |Vud|, and sin^2 theta_23 are outside and are not predictions. D/H is stored and flagged outside (Damian, Dec 9, 2026). Delta m^2_3l is the engine's atmospheric splitting read as Delta m^2_32 plus the engine's Delta m^2_21 (Damian, Dec 9, 2026; the reading was chosen after the data were seen). This replay does not clear a not_derived row. The hub's confirmed held-out count stays 0.",
     ),
+    (
+        15,
+        "derived-leaf",
+        "Replay of the derived Li-7 leaf",
+        "FSOT's Li-7 prediction is its η leaf POOF^11/(π·γ) run through standard BBN (PRyMordial, PRIMAT key rates), not an engine leaf (Damian, Dec 9, 2026, 3:45 PM EST). The stored value must equal PRyMordial's stored output in vendor/bbn-prymordial/results.json, that file's η must equal a fresh evaluation of the pinned engine's η leaf, and the leaf is scored one-sided against the PDG 2026 lower bound (ledger row 5555): z = 0 at or above the bound, (predicted − bound) / unc_minus below it. NACRE II is noted beside it and is not stored. This replay does not clear fields-lithium and does not touch the engine or the Lean freezes.",
+    ),
 )
 
 ALLOWED_UNITS = {
@@ -251,7 +257,7 @@ def _replay_catalog(conn: sqlite3.Connection, hold) -> None:
     from lean_anchors import leaves
 
     leaf = leaves()
-    run = conn.execute("SELECT COUNT(*) AS n, MIN(pin) AS pin FROM theory_run").fetchone()
+    run = conn.execute("SELECT COUNT(*) AS n, MIN(pin) AS pin FROM theory_run WHERE id = 1").fetchone()
     if run["n"] != 1 or run["pin"] != leaf["engine_sha256"]:
         _fail("theory run pin is not the Lean hub engine")
     expected = {
@@ -265,6 +271,7 @@ def _replay_catalog(conn: sqlite3.Connection, hold) -> None:
         SELECT p.observable_id, p.value_real, p.expression, h.failure_id
         FROM prediction p
         JOIN hypothesis h ON h.id = p.hypothesis_id
+        WHERE p.run_id = 1
         """
     ):
         if row["observable_id"] in found:
@@ -312,6 +319,40 @@ def _replay_catalog(conn: sqlite3.Connection, hold) -> None:
     )
 
 
+def _replay_derived(conn: sqlite3.Connection, hold) -> None:
+    """Rule 15: the derived Li-7 leaf (Damian, Dec 9, 2026, 3:45 PM EST). The stored value must equal PRyMordial's stored output for FSOT's
+    engine η leaf, that η must equal a fresh evaluation on the pinned engine, and the one-sided score against the lower bound must hold."""
+    from lean_more import _engine
+    from toedata import derived
+
+    rows = conn.execute(
+        """
+        SELECT p.id, p.run_id, p.observable_id, p.value_real, p.expression, m.value_real AS bound, m.unc_plus, m.unc_minus, m.limit_kind,
+               m.use_for_dial, r.pin
+        FROM prediction p
+        JOIN measurement m ON m.id = p.measurement_id
+        JOIN theory_run r ON r.id = p.run_id
+        WHERE p.run_id != 1
+        """
+    ).fetchall()
+    if len(rows) != 1 or rows[0]["observable_id"] != "Li7_H":
+        _fail(f"derived predictions {[r['observable_id'] for r in rows]}")
+    row = rows[0]
+    leaf = derived.li7_leaf()
+    F = _engine()[0]
+    eta = float(F.POOF ** 11 / (F.PI * F.GAMMA))
+    if row["expression"] != leaf["expression"]:
+        _fail("Li7_H derived expression")
+    if row["limit_kind"] != "lower" or row["use_for_dial"] != 1:
+        _fail("Li7_H derived leaf is not scored against a lower-limit dial row")
+    hold("derived-leaf", "Li7_H-eta-leaf", eta, leaf["eta"], "engine eta leaf POOF^11/(pi*gamma) against the eta given to PRyMordial", tol=1e-9)
+    hold("derived-leaf", "Li7_H-replay", leaf["value"], row["value_real"], "PRyMordial output (PRIMAT rates) at the engine eta leaf; stored value equals results.json", tol=0.0)
+    z = derived.one_sided_z(row["value_real"], row["bound"], row["unc_plus"], row["unc_minus"], row["limit_kind"])
+    hold("derived-leaf", "Li7_H-one-sided-z", float(z), 0.0,
+         "lower bound: z = 0 at or above 1.45e-10, (pred - bound)/unc_minus below it; the stored prediction is at or above the bound, so z = 0", tol=0.0)
+    hold("derived-leaf", "leaf-count", float(len(rows)), 1.0, "one derived leaf beside the 34 engine leaves", tol=0.0)
+
+
 def _replay_gap(conn: sqlite3.Connection, hold) -> None:
     from lean_more import EXPECTED_OUTSIDE, bundle
 
@@ -322,6 +363,7 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
         SELECT p.observable_id, p.value_real, p.expression, p.notes, h.failure_id
         FROM prediction p
         JOIN hypothesis h ON h.id = p.hypothesis_id
+        WHERE p.run_id = 1
         """
     ):
         if row["observable_id"] in found:
@@ -364,7 +406,10 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
     for observable_id, _variant in EXPECTED_OUTSIDE:
         if observable_id in found and observable_id not in flagged_outside:
             _fail(f"{observable_id} is outside the bar and was stored")
-    n_hyp = conn.execute("SELECT COUNT(*) AS n FROM hypothesis").fetchone()["n"]
+    # Hypotheses that only a derived (non-engine) run uses are replayed by _replay_derived.
+    n_hyp = conn.execute(
+        "SELECT COUNT(*) AS n FROM hypothesis WHERE id NOT IN (SELECT hypothesis_id FROM prediction WHERE run_id != 1)"
+    ).fetchone()["n"]
     if n_hyp != 2 + len(packed["hypotheses"]):
         _fail(f"hypothesis count {n_hyp}")
     for hyp in packed["hypotheses"]:
@@ -775,6 +820,7 @@ def verify(conn: sqlite3.Connection) -> None:
             _fail("a prediction was written before alpha and m_p/m_e")
     _replay_catalog(conn, hold)
     _replay_gap(conn, hold)
+    _replay_derived(conn, hold)
     cov = conn.execute(
         "SELECT n, n_entries FROM pantheon_cov WHERE id = 'stat+sys'"
     ).fetchone()
