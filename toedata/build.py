@@ -71,6 +71,16 @@ def build(db_path: Path) -> sqlite3.Connection:
             out.append(row)
         out.sort(key=lambda x: x["id"])
         _insert(conn, table, out)
+    for table, rows in (("reference_manifest", store.references()), ("prediction_record", store.predictions()),
+                        ("source_registry", store.sources())):
+        out = []
+        for r in rows:
+            o = r["origin"]
+            row = {k: (_j(v) if isinstance(v, (list, dict)) else v) for k, v in r.items() if k != "origin"}
+            row.update(origin_repo=o["repo"], origin_commit=o["commit"], origin_path=o["path"], origin_line=o["line"])
+            out.append(row)
+        out.sort(key=lambda x: x["id"])
+        _insert(conn, table, out)
     from . import labels
     _insert(conn, "table_label", labels.table_labels())
     bad = conn.execute("PRAGMA foreign_key_check").fetchall()

@@ -86,3 +86,24 @@ CREATE TABLE table_label (
   unc_label_pgi TEXT,
   mapping_row INTEGER NOT NULL
 );
+
+-- Third-party data kept outside the repo (data/references): source, link, how to download, checksum.
+CREATE TABLE reference_manifest (
+  id TEXT PRIMARY KEY, repo TEXT NOT NULL, title TEXT, kind TEXT, source TEXT, doi TEXT, url TEXT, download TEXT,
+  sha256 TEXT, size_bytes INTEGER, hash_check TEXT, access TEXT, license TEXT, local_path TEXT, used_by TEXT, notes TEXT,
+  origin_repo TEXT NOT NULL, origin_commit TEXT, origin_path TEXT NOT NULL, origin_line INTEGER
+);
+
+-- FSOT engine outputs (data/predictions). Never measurements.
+CREATE TABLE prediction_record (
+  id TEXT PRIMARY KEY, repo TEXT NOT NULL, name TEXT NOT NULL, value_text TEXT, value_exact TEXT, value_exact_status TEXT,
+  unit TEXT, engine_pin TEXT, route TEXT, compares_to TEXT, notes TEXT, extra TEXT,
+  origin_repo TEXT NOT NULL, origin_commit TEXT, origin_path TEXT NOT NULL, origin_line INTEGER
+);
+
+-- Source registry (data/sources): datasets, APIs and literature a repo cites for its measured values.
+CREATE TABLE source_registry (
+  id TEXT PRIMARY KEY, repo TEXT NOT NULL, kind TEXT, title TEXT, url TEXT, publisher TEXT, family TEXT, auth TEXT,
+  used_by TEXT, notes TEXT,
+  origin_repo TEXT NOT NULL, origin_commit TEXT, origin_path TEXT NOT NULL, origin_line INTEGER
+);

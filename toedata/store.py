@@ -12,6 +12,9 @@ LEDGER = DATA / "ledger"
 RECORDS = DATA / "records"
 RULES = DATA / "rules"
 CONFLICTS = DATA / "conflicts"
+REFERENCES = DATA / "references"
+PREDICTIONS = DATA / "predictions"
+SOURCES = DATA / "sources"
 
 RECORD_KEYS = (
     "id", "repo", "observable", "name", "symbol", "value_text", "value_exact", "value_exact_status",
@@ -23,6 +26,14 @@ RECORD_KEYS = (
 RULE_KEYS = ("id", "repo", "category", "title", "text", "status", "origin")
 CONFLICT_KEYS = ("id", "title", "text", "status", "involves", "origin")
 ORIGIN_KEYS = ("repo", "commit", "path", "line")
+# Third-party data that is not committed: where it is and how to get the same bytes again.
+REFERENCE_KEYS = ("id", "repo", "title", "kind", "source", "doi", "url", "download", "sha256", "size_bytes", "hash_check",
+                  "access", "license", "local_path", "used_by", "notes", "origin")
+# FSOT engine outputs. Never measurements; compares_to names the record or ledger row it is scored against.
+PREDICTION_KEYS = ("id", "repo", "name", "value_text", "value_exact", "value_exact_status", "unit", "engine_pin", "route",
+                   "compares_to", "notes", "origin", "extra")
+# Where measured values come from (datasets, APIs, literature) as a repo's citation registry lists them.
+SOURCE_KEYS = ("id", "repo", "kind", "title", "url", "publisher", "family", "auth", "used_by", "notes", "origin")
 
 
 def read_jsonl(path: Path) -> list[dict]:
@@ -81,5 +92,18 @@ def conflicts() -> list[dict]:
     return [r for _, r in _walk(CONFLICTS)]
 
 
+def references() -> list[dict]:
+    return [r for _, r in _walk(REFERENCES)]
+
+
+def predictions() -> list[dict]:
+    return [r for _, r in _walk(PREDICTIONS)]
+
+
+def sources() -> list[dict]:
+    return [r for _, r in _walk(SOURCES)]
+
+
 def files(kind: str) -> list[tuple[Path, dict]]:
-    return list(_walk({"records": RECORDS, "rules": RULES, "conflicts": CONFLICTS}[kind]))
+    return list(_walk({"records": RECORDS, "rules": RULES, "conflicts": CONFLICTS, "references": REFERENCES,
+                       "predictions": PREDICTIONS, "sources": SOURCES}[kind]))

@@ -51,6 +51,26 @@ class Records(unittest.TestCase):
         for r in rows:
             self.assertIn(f"| {r['row']} |", doc)
 
+    def test_references_predictions_sources_shape(self):
+        for kind, keys, table in (("references", store.REFERENCE_KEYS, "reference_manifest"),
+                                  ("predictions", store.PREDICTION_KEYS, "prediction_record"),
+                                  ("sources", store.SOURCE_KEYS, "source_registry")):
+            seen = set()
+            for _, r in store.files(kind):
+                self.assertEqual(tuple(r.keys()), keys, kind)
+                self.assertEqual(tuple(r["origin"].keys()), store.ORIGIN_KEYS)
+                self.assertNotIn(r["id"], seen)
+                seen.add(r["id"])
+                if kind == "references":
+                    self.assertTrue(r["url"] or r["download"] or r["doi"] or any("no download URL" in n for n in r["notes"]), r["id"] + ": no way to get the data")
+                    self.assertTrue(r["sha256"] or r["hash_check"] in ("content-varies", "not-applicable", "git-commit"), r["id"])
+                if kind == "predictions":
+                    self.assertTrue(r["engine_pin"] or r["route"], r["id"])
+            self.assertEqual(connect().execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0], len(seen))
+        recs = {r["id"] for r in store.records()}
+        for p in store.predictions():
+            self.assertNotIn(p["id"], recs, "a prediction is never a record")
+
     def test_rules_are_documented_only(self):
         seen = set()
         for _, r in store.files("rules"):
