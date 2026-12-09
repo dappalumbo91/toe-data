@@ -1,0 +1,3654 @@
+{
+ "rule": "approved by Damian 2026-12-09; see docs/EXTERNAL_THEORIES.md",
+ "z_display": "exact rational z, classified exactly; shown rounded half-to-even to 4 decimals",
+ "rows": 121,
+ "tally": {
+  "verified_1sigma": 48,
+  "verified_2sigma": 9,
+  "tension_2to3sigma": 4,
+  "falsified": 29,
+  "within_upper_limit": 7,
+  "not_testable_print_precision": 7,
+  "not_testable_circular": 14,
+  "not_testable": 3
+ },
+ "predictions": [
+  {
+   "id": "ext.Arithmon__K7.001",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "sin^2 theta_W (MSbar, M_Z)",
+   "value_text": "3/13",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L2",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-7.5128",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.002",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "alpha_s(M_Z)",
+   "value_text": "√2/12",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L3",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.alpha_s_mz",
+     "measured_printed": "0.1180",
+     "uncertainty_printed": "0.0009",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-0.1654",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.003",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "1/alpha(0)",
+   "value_text": "267489/1952",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L5",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-128571.2701",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.004",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_tau/m_e",
+   "value_text": "3477",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L7",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:325",
+     "measured_printed": "3477.23",
+     "uncertainty_printed": "0.23",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / tau-electron mass ratio / codata_2022",
+     "side_used": "minus",
+     "z": "-1.0000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.005",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_mu/m_e",
+   "value_text": "27^φ",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L8",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:204",
+     "measured_printed": "206.768 2827",
+     "uncertainty_printed": "0.000 0046",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / muon-electron mass ratio / codata_2022",
+     "side_used": "plus",
+     "z": "+52950.8786",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.006",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "sin^2 theta_12",
+   "value_text": "4/13",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L13",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:375",
+     "measured_printed": "0.3088 +0.0067 −0.0066",
+     "uncertainty_printed": "+0.0067 −0.0066",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_12 / with_SK_NO",
+     "side_used": "minus",
+     "z": "-0.1678",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.007",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "sin^2 theta_23",
+   "value_text": "6/11",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L14",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "measurement:379",
+     "measured_printed": "0.470 +0.017 −0.014",
+     "uncertainty_printed": "+0.017 −0.014",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_23 / with_SK_NO",
+     "side_used": "plus",
+     "z": "+4.4385",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.pdg2026.nu.sin2_theta23_no",
+     "measured_printed": "0.533",
+     "uncertainty_printed": "0.018",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.6919",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.008",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "sin^2 theta_13",
+   "value_text": "11/496",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L15",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:383",
+     "measured_printed": "0.02248 +0.00055 −0.00059",
+     "uncertainty_printed": "+0.00055 −0.00059",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_13 / with_SK_NO",
+     "side_used": "minus",
+     "z": "-0.5128",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.009",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "delta_CP (deg)",
+   "value_text": "197",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L16",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:387",
+     "measured_printed": "212 +26 −36 deg",
+     "uncertainty_printed": "+26.0 −36.0",
+     "uncertainty_label": "1sigma",
+     "unit": "deg",
+     "source": "nufit-6.1 / delta_cp / with_SK_NO",
+     "side_used": "minus",
+     "z": "-0.4167",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.010",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_W/m_Z",
+   "value_text": "37/42",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L22",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:355",
+     "measured_printed": "0.881 45",
+     "uncertainty_printed": "0.000 13",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / W to Z mass ratio / codata_2022",
+     "side_used": "minus",
+     "z": "-3.8278",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.011",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_mu/m_tau",
+   "value_text": "10/168",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L23",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:218",
+     "measured_printed": "5.946 35 e-2",
+     "uncertainty_printed": "0.000 40 e-2",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / muon-tau mass ratio / codata_2022",
+     "side_used": "plus",
+     "z": "+15.0774",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.012",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "Omega_DE (= Omega_Lambda)",
+   "value_text": "ln(2)×98/99",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L24",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:407",
+     "measured_printed": "0.6847 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_Λ / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.1980",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.013",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "n_s",
+   "value_text": "ζ(11)/ζ(5)",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L25",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:404",
+     "measured_printed": "0.9649 ± 0.0042",
+     "uncertainty_printed": "± 0.0042",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / n_s / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-0.0086",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.014",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "H0 (from h)",
+   "value_text": "167/248",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L29",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "measurement:408",
+     "measured_printed": "67.36 ± 0.54 km s^-1 Mpc^-1",
+     "uncertainty_printed": "± 0.54",
+     "uncertainty_label": "68pct",
+     "unit": "km s^-1 Mpc^-1",
+     "source": "planck-2018 / H0 / planck_2018_lcdm",
+     "side_used": "minus",
+     "z": "-0.0394",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "measurement:409",
+     "measured_printed": "73.50 ± 0.81 km s^-1 Mpc^-1",
+     "uncertainty_printed": "± 0.81",
+     "uncertainty_label": "68pct",
+     "unit": "km s^-1 Mpc^-1",
+     "source": "h0dn-2026 / H0 / h0dn_2026_local",
+     "side_used": "minus",
+     "z": "-7.6065",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.015",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "sigma_8",
+   "value_text": "34/42",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L32",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:406",
+     "measured_printed": "0.8111 ± 0.0060",
+     "uncertainty_printed": "± 0.006",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / σ8 / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-0.2627",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.016",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "Y_p",
+   "value_text": "15/61",
+   "genuineness": "selected_relation",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L33",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:420",
+     "measured_printed": "0.245 ± 0.003",
+     "uncertainty_printed": "± 0.003",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-2026 / Y_p / pdg_2026_recommended",
+     "side_used": "plus",
+     "z": "+0.3005",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.017",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_u(2 GeV)",
+   "value_text": "2.160246899469287",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L35",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:365",
+     "measured_printed": "2.16 ± 0.07 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.07 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_u(2 GeV) / msbar_2GeV",
+     "side_used": "plus",
+     "z": "+0.0035",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.018",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_d(2 GeV)",
+   "value_text": "4.673",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L36",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:366",
+     "measured_printed": "4.70 ± 0.07 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.07 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_d(2 GeV) / msbar_2GeV",
+     "side_used": "minus",
+     "z": "-0.3857",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.019",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_s(2 GeV)",
+   "value_text": "93.52",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L37",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:367",
+     "measured_printed": "92.9 ± 0.7 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.7 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_s(2 GeV) / msbar_2GeV",
+     "side_used": "plus",
+     "z": "+0.8857",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.020",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_c",
+   "value_text": "1280.2606278546548",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L38",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:368",
+     "measured_printed": "1.273 ±0.005/−0.005 GeV",
+     "uncertainty_printed": "+0.005 −0.005 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / c / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+1.4521",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.021",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_b",
+   "value_text": "4158.0",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L39",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:369",
+     "measured_printed": "4.186 ±0.006/−0.006 GeV",
+     "uncertainty_printed": "+0.006 −0.006 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / b / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-4.6667",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.022",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_t",
+   "value_text": "172225.0",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L40",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:370",
+     "measured_printed": "172.6 ±0.27/−0.27 GeV",
+     "uncertainty_printed": "+0.27 −0.27 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / t / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-1.3889",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.023",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_W",
+   "value_text": "80.4",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L42",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:372",
+     "measured_printed": "80.362 ±0.008/−0.008 GeV",
+     "uncertainty_printed": "+0.008 −0.008 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / W / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+4.7500",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.024",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "m_Z",
+   "value_text": "91.2",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L43",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:373",
+     "measured_printed": "91.1879 ±0.002/−0.002 GeV",
+     "uncertainty_printed": "+0.002 −0.002 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / Z / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+6.0500",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.025",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_us|",
+   "value_text": "0.2245",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L44",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:357",
+     "measured_printed": "0.22431 ± 0.00085",
+     "uncertainty_printed": "± 0.00085",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vus| / pdg_2026_magnitude",
+     "side_used": "plus",
+     "z": "+0.2235",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.026",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_cb|",
+   "value_text": "0.04214",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L45",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:361",
+     "measured_printed": "(40.7 ± 1.3) × 10^-3",
+     "uncertainty_printed": "± 1.3 × 10^-3",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vcb| / pdg_2026_magnitude",
+     "side_used": "plus",
+     "z": "+1.1077",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.027",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_ub|",
+   "value_text": "0.003947",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L46",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:358",
+     "measured_printed": "(3.89 ± 0.16) × 10^-3",
+     "uncertainty_printed": "± 0.16 × 10^-3",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vub| / pdg_2026_magnitude",
+     "side_used": "plus",
+     "z": "+0.3563",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.028",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_td|",
+   "value_text": "0.008657",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L47",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:362",
+     "measured_printed": "(8.6 ± 0.2) × 10^-3",
+     "uncertainty_printed": "± 0.2 × 10^-3",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vtd| / pdg_2026_magnitude",
+     "side_used": "plus",
+     "z": "+0.2850",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.029",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_ts|",
+   "value_text": "0.04154",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L48",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:363",
+     "measured_printed": "(41.5 ± 0.9) × 10^-3",
+     "uncertainty_printed": "± 0.9 × 10^-3",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vts| / pdg_2026_magnitude",
+     "side_used": "plus",
+     "z": "+0.0444",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Arithmon__K7.030",
+   "theory": "K7 (formerly GIFT)",
+   "candidate": "Arithmon/K7",
+   "quantity": "|V_tb|",
+   "value_text": "0.999106",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Arithmon/K7/blob/a25c3a2bfc988030494828d3c5c94ffa03542d55/publications/references/observables.csv#L49",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:364",
+     "measured_printed": "1.002 ± 0.024",
+     "uncertainty_printed": "± 0.024",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-ckm-2026 / |Vtb| / pdg_2026_magnitude",
+     "side_used": "minus",
+     "z": "-0.1206",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.FloatingPragma__observer-patch-holography.001",
+   "theory": "Observer Patch Holography (OPH)",
+   "candidate": "FloatingPragma/observer-patch-holography",
+   "quantity": "m_tau",
+   "value_text": "1776.969027 MeV",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/FloatingPragma/observer-patch-holography/blob/df945e70fb4dc155de1963fd452afa63d165829f/docs/FROZEN_PREDICTION_LADDER.md#L190",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.m_tau",
+     "measured_printed": "1776.93",
+     "uncertainty_printed": "0.09",
+     "uncertainty_label": "standard uncertainty",
+     "unit": "MeV",
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.4336",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.FloatingPragma__observer-patch-holography.002",
+   "theory": "Observer Patch Holography (OPH)",
+   "candidate": "FloatingPragma/observer-patch-holography",
+   "quantity": "n_s",
+   "value_text": "0.96602149563741751458",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/FloatingPragma/observer-patch-holography/blob/df945e70fb4dc155de1963fd452afa63d165829f/docs/FROZEN_PREDICTION_LADDER.md#L285",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:404",
+     "measured_printed": "0.9649 ± 0.0042",
+     "uncertainty_printed": "± 0.0042",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / n_s / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.2670",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.FloatingPragma__observer-patch-holography.003",
+   "theory": "Observer Patch Holography (OPH)",
+   "candidate": "FloatingPragma/observer-patch-holography",
+   "quantity": "n_s",
+   "value_text": "0.96484114303",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/FloatingPragma/observer-patch-holography/blob/df945e70fb4dc155de1963fd452afa63d165829f/docs/FROZEN_PREDICTION_LADDER.md#L372",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:404",
+     "measured_printed": "0.9649 ± 0.0042",
+     "uncertainty_printed": "± 0.0042",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / n_s / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-0.0140",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.FloatingPragma__observer-patch-holography.004",
+   "theory": "Observer Patch Holography (OPH)",
+   "candidate": "FloatingPragma/observer-patch-holography",
+   "quantity": "w_a",
+   "value_text": "(w_0, w_a) = (-1, 0)",
+   "genuineness": "output_claimed",
+   "flags": [
+    "marginal_1d_only: the repo's registered test is the joint (w0, wa) posterior"
+   ],
+   "permalink": "https://github.com/FloatingPragma/observer-patch-holography/blob/df945e70fb4dc155de1963fd452afa63d165829f/docs/FROZEN_PREDICTION_LADDER.md#L372",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+     "measured_printed": "-0.86",
+     "uncertainty_printed": "+0.23 −0.20",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "plus",
+     "z": "+3.7391",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.wa",
+     "measured_printed": "-0.62",
+     "uncertainty_printed": "+0.22 −0.19",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "plus",
+     "z": "+2.8182",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.wa",
+     "measured_printed": "-1.09",
+     "uncertainty_printed": "+0.31 −0.27",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "plus",
+     "z": "+3.5161",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.wa",
+     "measured_printed": "-1.75",
+     "uncertainty_printed": "0.58",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "plus",
+     "z": "+3.0172",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.FloatingPragma__observer-patch-holography.005",
+   "theory": "Observer Patch Holography (OPH)",
+   "candidate": "FloatingPragma/observer-patch-holography",
+   "quantity": "w_0",
+   "value_text": "(w_0, w_a) = (-1, 0)",
+   "genuineness": "output_claimed",
+   "flags": [
+    "marginal_1d_only: the repo's registered test is the joint (w0, wa) posterior"
+   ],
+   "permalink": "https://github.com/FloatingPragma/observer-patch-holography/blob/df945e70fb4dc155de1963fd452afa63d165829f/docs/FROZEN_PREDICTION_LADDER.md#L372",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+     "measured_printed": "-0.752",
+     "uncertainty_printed": "0.057",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "minus",
+     "z": "-4.3509",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.w0",
+     "measured_printed": "-0.838",
+     "uncertainty_printed": "0.055",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "minus",
+     "z": "-2.9455",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.w0",
+     "measured_printed": "-0.667",
+     "uncertainty_printed": "0.088",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "minus",
+     "z": "-3.7841",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.w0",
+     "measured_printed": "-0.42",
+     "uncertainty_printed": "0.21",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "minus",
+     "z": "-2.7619",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.001",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "1/alpha(0)",
+   "value_text": "503846395469/3676744786",
+   "genuineness": "output_claimed",
+   "flags": [
+    "audit_needed: 12-digit integer ratio landing on the CODATA 2022 center"
+   ],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L73",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+0.0086",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.002",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "m_p/m_e",
+   "value_text": "1836.3254",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L75",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:269",
+     "measured_printed": "1836.152 673 426",
+     "uncertainty_printed": "0.000 000 032",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / proton-electron mass ratio / codata_2022",
+     "side_used": "plus",
+     "z": "+5.3977e+06",
+     "z_nearest": "+5.3961e+06",
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.003",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "Omega_Lambda",
+   "value_text": "2/3",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L84",
+   "classification": "tension_2to3sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:407",
+     "measured_printed": "0.6847 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_Λ / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-2.4703",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.004",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "Omega_m",
+   "value_text": "1/3",
+   "genuineness": "output_claimed",
+   "flags": [
+    "internal_inconsistency: README states Omega_m = 1/3 (line 84) and Omega_m = 5/16 (line 354)"
+   ],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L84",
+   "classification": "tension_2to3sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:405",
+     "measured_printed": "0.3153 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_m / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+2.4703",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.005",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "Omega_m",
+   "value_text": "5/16",
+   "genuineness": "output_claimed",
+   "flags": [
+    "internal_inconsistency: README states Omega_m = 1/3 (line 84) and Omega_m = 5/16 (line 354)"
+   ],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L354",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:405",
+     "measured_printed": "0.3153 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_m / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-0.3836",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.006",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "Omega_c h^2",
+   "value_text": "0.12096",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L526",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:400",
+     "measured_printed": "0.1200 ± 0.0012",
+     "uncertainty_printed": "± 0.0012",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_c h² / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.8000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.007",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "m_H",
+   "value_text": "123.11 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/README.md#L591",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:371",
+     "measured_printed": "125.13 ±0.11/−0.11 GeV",
+     "uncertainty_printed": "+0.11 −0.11 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / H / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-18.3636",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.008",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "sum m_nu",
+   "value_text": "0.0583 eV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/PREDICTIONS.md#L43",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:413",
+     "measured_printed": "< 0.12 eV",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "eV",
+     "source": "planck-2018 / sum m_nu / planck_plus_bao",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.009",
+   "theory": "Smithian Fold Theory v3",
+   "candidate": "MettaMazza/SFT-v3",
+   "quantity": "H0(SH0ES)/H0(Planck) ratio",
+   "value_text": "3305/3048",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/MettaMazza/SFT-v3/blob/0af7c4c26308d8ddb659a518ac52e2db5ea5dc82/PREDICTIONS.md#L61",
+   "classification": "not_testable",
+   "disagreeing_measurements": false,
+   "comparisons": []
+  },
+  {
+   "id": "ext.NachoPeinador__Arithmetic-Vacuum-Alpha.001",
+   "theory": "Arithmetic Vacuum Alpha (MST)",
+   "candidate": "NachoPeinador/Arithmetic-Vacuum-Alpha",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.035999206000015074546...",
+   "genuineness": "fit",
+   "flags": [
+    "mislabelled_reference: target 137.035999206 is labelled 'CODATA 2022' (README line 78); the CODATA 2022 center is 137.035999177"
+   ],
+   "permalink": "https://github.com/NachoPeinador/Arithmetic-Vacuum-Alpha/blob/27feadb100f6f30606dab7ffb48c998738028462/README.md#L77",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+1.3810",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.001",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "sin^2 theta_W",
+   "value_text": "\"0.2312\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L1013",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-0.3333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.002",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "m_W",
+   "value_text": "\"80.37\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L1145",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:372",
+     "measured_printed": "80.362 ±0.008/−0.008 GeV",
+     "uncertainty_printed": "+0.008 −0.008 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / W / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+1.0000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.003",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "alpha_s(M_Z)",
+   "value_text": "\"0.1183\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L1277",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.alpha_s_mz",
+     "measured_printed": "0.1180",
+     "uncertainty_printed": "0.0009",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.3333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.004",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "m_H",
+   "value_text": "\"125.21\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L1461",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:371",
+     "measured_printed": "125.13 ±0.11/−0.11 GeV",
+     "uncertainty_printed": "+0.11 −0.11 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / H / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+0.7273",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.005",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "n_s",
+   "value_text": "\"0.96491\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L2092",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:404",
+     "measured_printed": "0.9649 ± 0.0042",
+     "uncertainty_printed": "± 0.0042",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / n_s / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.0024",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.006",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "r",
+   "value_text": "\"0.0136\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L2134",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:414",
+     "measured_printed": "< 0.06",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "1",
+     "source": "planck-2018 / r_0.002 / planck_bao_bicep_keck",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.007",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "N_eff",
+   "value_text": "\"3.000\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L2551",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:412",
+     "measured_printed": "2.99 ± 0.17",
+     "uncertainty_printed": "± 0.17",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / N_eff / planck_plus_bao",
+     "side_used": "plus",
+     "z": "+0.0588",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.008",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "Omega_b h^2",
+   "value_text": "\"0.02209\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L2588",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:399",
+     "measured_printed": "0.02237 ± 0.00015",
+     "uncertainty_printed": "± 0.00015",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_b h² / ttteee_lowE_lensing",
+     "side_used": "minus",
+     "z": "-1.8667",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.009",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "Y_p",
+   "value_text": "\"0.2469\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L3164",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:420",
+     "measured_printed": "0.245 ± 0.003",
+     "uncertainty_printed": "± 0.003",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-2026 / Y_p / pdg_2026_recommended",
+     "side_used": "plus",
+     "z": "+0.6333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.010",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "D/H",
+   "value_text": "\"2.52!×!10⁻⁵\"",
+   "genuineness": "output_claimed",
+   "flags": [
+    "internal_inconsistency: predictions/d-h.md lines 188-197 state '+2.7% (+2.3σ)' against Cooke et al. 2018, contradicting the registry value 2.52e-5 (-0.4%)"
+   ],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L3231",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:419",
+     "measured_printed": "(25.08 ± 0.29) × 10^-6",
+     "uncertainty_printed": "± 0.29 × 10^-6",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-2026 / D/H / pdg_2026_recommended",
+     "side_used": "plus",
+     "z": "+0.4138",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.011",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "7Li/H",
+   "value_text": "\"1.6!×!10⁻¹⁰\"",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L3423",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:422",
+     "measured_printed": "(1.45 ± 0.25) × 10^-10",
+     "uncertainty_printed": "± 0.25 × 10^-10",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "pdg-2026 / 7Li/H / pdg_2026_recommended",
+     "side_used": "plus",
+     "z": "+0.6000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.012",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "Omega_Lambda",
+   "value_text": "\"0.6849\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L3565",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:407",
+     "measured_printed": "0.6847 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_Λ / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.0274",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.013",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "w_0",
+   "value_text": "\"-0.960\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L3917",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+     "measured_printed": "-0.752",
+     "uncertainty_printed": "0.057",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "minus",
+     "z": "-3.6491",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.w0",
+     "measured_printed": "-0.838",
+     "uncertainty_printed": "0.055",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "minus",
+     "z": "-2.2182",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.w0",
+     "measured_printed": "-0.667",
+     "uncertainty_printed": "0.088",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "minus",
+     "z": "-3.3295",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.w0",
+     "measured_printed": "-0.42",
+     "uncertainty_printed": "0.21",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "minus",
+     "z": "-2.5714",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.014",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "H0 (from h)",
+   "value_text": "\"0.6735\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L4209",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "measurement:408",
+     "measured_printed": "67.36 ± 0.54 km s^-1 Mpc^-1",
+     "uncertainty_printed": "± 0.54",
+     "uncertainty_label": "68pct",
+     "unit": "km s^-1 Mpc^-1",
+     "source": "planck-2018 / H0 / planck_2018_lcdm",
+     "side_used": "minus",
+     "z": "-0.0185",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    },
+    {
+     "ref": "measurement:409",
+     "measured_printed": "73.50 ± 0.81 km s^-1 Mpc^-1",
+     "uncertainty_printed": "± 0.81",
+     "uncertainty_label": "68pct",
+     "unit": "km s^-1 Mpc^-1",
+     "source": "h0dn-2026 / H0 / h0dn_2026_local",
+     "side_used": "minus",
+     "z": "-7.5926",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.015",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "S_8",
+   "value_text": "\"0.760\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L4251",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.planck2018.s_8",
+     "measured_printed": "0.832",
+     "uncertainty_printed": "0.013",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "Planck 2018 VI, base-LCDM, TT,TE,EE+lowE+lensing",
+     "side_used": "minus",
+     "z": "-5.5385",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.kids2021.s8",
+     "measured_printed": "0.759",
+     "uncertainty_printed": "+0.024 −0.021",
+     "uncertainty_label": "asymmetric, level not stated",
+     "unit": null,
+     "source": "A&A 645 (2021)",
+     "side_used": "plus",
+     "z": "+0.0417",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    },
+    {
+     "ref": "record:pgi.desy3.s8_3x2pt",
+     "measured_printed": "0.776",
+     "uncertainty_printed": "+0.017 −0.017",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "Phys. Rev. D 105, 023520 (2022)",
+     "side_used": "minus",
+     "z": "-0.9412",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.016",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "sum m_nu",
+   "value_text": "\"0.089\"",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/_data/predictions/predictions.json#L362",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:413",
+     "measured_printed": "< 0.12 eV",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "eV",
+     "source": "planck-2018 / sum m_nu / planck_plus_bao",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.017",
+   "theory": "Panta Rhei / Category tau (TauLib)",
+   "candidate": "Panta-Rhei-Research/site",
+   "quantity": "theta_23 (deg)",
+   "value_text": "47.2°",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Panta-Rhei-Research/site/blob/fbff46141371afd5e499dc2a35fe418e36ac1dde/predictions/pmns-16.md#L14",
+   "classification": "not_testable",
+   "disagreeing_measurements": false,
+   "comparisons": []
+  },
+  {
+   "id": "ext.SNSFT__Substrate-Neutral-Structural-Foundation-Theory-SNSFT.001",
+   "theory": "SNSFT \"Sovereign Anchor\"",
+   "candidate": "SNSFT/Substrate-Neutral-Structural-Foundation-Theory-SNSFT",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.035999084",
+   "genuineness": "input",
+   "flags": [],
+   "permalink": "https://github.com/SNSFT/Substrate-Neutral-Structural-Foundation-Theory-SNSFT/blob/da1ac1bee028be5db13d87bdf1963e42fdaa3ee1/README.md#L164",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-4.4286",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.SergeyMatershov__sigma-omega4-theory.001",
+   "theory": "Sigma-Omega4 (SU(26))",
+   "candidate": "SergeyMatershov/sigma-omega4-theory",
+   "quantity": "Omega_tot h^2 (symbol ambiguous)",
+   "value_text": "0.1193",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/SergeyMatershov/sigma-omega4-theory/blob/8bf0180d04df9da81ff15ca72e148c402b392535/README.md#L17",
+   "classification": "not_testable",
+   "disagreeing_measurements": false,
+   "comparisons": []
+  },
+  {
+   "id": "ext.Trinity-S-AI-DNA__trinity.001",
+   "theory": "Trinity \"Sacred Formula\"",
+   "candidate": "Trinity-S-AI-DNA/trinity",
+   "quantity": "m_p/m_e",
+   "value_text": "1836.15",
+   "genuineness": "output_claimed",
+   "flags": [
+    "print_formula_mismatch: the stated closed form 6π⁵ evaluates to 1836.118..., not the printed 1836.15"
+   ],
+   "permalink": "https://github.com/Trinity-S-AI-DNA/trinity/blob/a6a43c2355f46b03b694ec7f0a9b9beb15e10d85/README.md#L334",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:269",
+     "measured_printed": "1836.152 673 426",
+     "uncertainty_printed": "0.000 000 032",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / proton-electron mass ratio / codata_2022",
+     "side_used": "minus",
+     "z": "-83544.5625",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.Trinity-S-AI-DNA__trinity.002",
+   "theory": "Trinity \"Sacred Formula\"",
+   "candidate": "Trinity-S-AI-DNA/trinity",
+   "quantity": "alpha_s(M_Z)",
+   "value_text": "0.1181",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Trinity-S-AI-DNA/trinity/blob/a6a43c2355f46b03b694ec7f0a9b9beb15e10d85/README.md#L335",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.alpha_s_mz",
+     "measured_printed": "0.1180",
+     "uncertainty_printed": "0.0009",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.1111",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.Trinity-S-AI-DNA__trinity.003",
+   "theory": "Trinity \"Sacred Formula\"",
+   "candidate": "Trinity-S-AI-DNA/trinity",
+   "quantity": "sin^2 theta_W",
+   "value_text": "0.231",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Trinity-S-AI-DNA/trinity/blob/a6a43c2355f46b03b694ec7f0a9b9beb15e10d85/README.md#L336",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-3.6667",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.Trinity-S-AI-DNA__trinity.004",
+   "theory": "Trinity \"Sacred Formula\"",
+   "candidate": "Trinity-S-AI-DNA/trinity",
+   "quantity": "J (CKM Jarlskog)",
+   "value_text": "3.04×10⁻⁵",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/Trinity-S-AI-DNA/trinity/blob/a6a43c2355f46b03b694ec7f0a9b9beb15e10d85/README.md#L337",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.ckm.jarlskog",
+     "measured_printed": "3.16 e-5",
+     "uncertainty_printed": "+0.13 e-5 −0.11 e-5",
+     "uncertainty_label": "asymmetric standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-1.0909",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.amermansourai-a11y__QACavity.001",
+   "theory": "Quantized Action Cavity Ansatz",
+   "candidate": "amermansourai-a11y/QACavity",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.036856471595...",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/amermansourai-a11y/QACavity/blob/5a9823a0500c299eb24b14162d2e081af65e707a/README.md#L24",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+40823.5521",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.001",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "m_H (tree level)",
+   "value_text": "124.98344 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L41",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:371",
+     "measured_printed": "125.13 ±0.11/−0.11 GeV",
+     "uncertainty_printed": "+0.11 −0.11 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / H / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-1.3324",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.002",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "sum m_nu",
+   "value_text": "0.0614785 eV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L41",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:413",
+     "measured_printed": "< 0.12 eV",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "eV",
+     "source": "planck-2018 / sum m_nu / planck_plus_bao",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.003",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "Omega_Lambda",
+   "value_text": "0.685044",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L103",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:407",
+     "measured_printed": "0.6847 ± 0.0073",
+     "uncertainty_printed": "± 0.0073",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / Ω_Λ / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.0471",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.004",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "T_CMB",
+   "value_text": "2.725474 K",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L103",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:415",
+     "measured_printed": "2.72548 ± 0.00057 K",
+     "uncertainty_printed": "± 0.00057 K",
+     "uncertainty_label": "1sigma",
+     "unit": "K",
+     "source": "fixsen-2009 / T_CMB / fixsen_2009",
+     "side_used": "minus",
+     "z": "-0.0105",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.005",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "sigma_8",
+   "value_text": "0.81233",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L103",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:406",
+     "measured_printed": "0.8111 ± 0.0060",
+     "uncertainty_printed": "± 0.006",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / σ8 / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.2050",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.006",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "S_8",
+   "value_text": "0.83226",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L103",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.planck2018.s_8",
+     "measured_printed": "0.832",
+     "uncertainty_printed": "0.013",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "Planck 2018 VI, base-LCDM, TT,TE,EE+lowE+lensing",
+     "side_used": "plus",
+     "z": "+0.0200",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    },
+    {
+     "ref": "record:pgi.kids2021.s8",
+     "measured_printed": "0.759",
+     "uncertainty_printed": "+0.024 −0.021",
+     "uncertainty_label": "asymmetric, level not stated",
+     "unit": null,
+     "source": "A&A 645 (2021)",
+     "side_used": "plus",
+     "z": "+3.0525",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desy3.s8_3x2pt",
+     "measured_printed": "0.776",
+     "uncertainty_printed": "+0.017 −0.017",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "Phys. Rev. D 105, 023520 (2022)",
+     "side_used": "plus",
+     "z": "+3.3094",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.007",
+   "theory": "Coarse-graining genesis",
+   "candidate": "bookwormseagull1980/coarse-graining-genesis",
+   "quantity": "r",
+   "value_text": "0.0253303",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/bookwormseagull1980/coarse-graining-genesis/blob/0927aecd0e93b5c7f12193d49cb965d9058987a9/README.md#L103",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:414",
+     "measured_printed": "< 0.06",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "1",
+     "source": "planck-2018 / r_0.002 / planck_bao_bicep_keck",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.brandonmccraryresearch-cloud__Final-Intrinsic-Resonance-Holography.001",
+   "theory": "Intrinsic Resonance Holography v25",
+   "candidate": "brandonmccraryresearch-cloud/Final-Intrinsic-Resonance-Holography",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.036",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/brandonmccraryresearch-cloud/Final-Intrinsic-Resonance-Holography/blob/a7b25aeb8d5a7a4069b4611b58612c1f69a44845/README.md#L188",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+39.1905",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.dawnfield-institute__dawn-field-theory.001",
+   "theory": "Dawn Field Theory",
+   "candidate": "dawnfield-institute/dawn-field-theory",
+   "quantity": "sin^2 theta_W",
+   "value_text": "3/13",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/dawnfield-institute/dawn-field-theory/blob/96cca740fbb1c0958502efde362396be00d375be/README.md#L60",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-7.5128",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.eldmani__cpt-theory.001",
+   "theory": "CPT theory (Koide, Z3)",
+   "candidate": "eldmani/cpt-theory",
+   "quantity": "sin^2 theta_W",
+   "value_text": "≈ 0.207",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/eldmani/cpt-theory/blob/fd60a0350baaf12702112d770f98a12fa4479618/README.md#L91",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-403.6667",
+     "z_nearest": "+395.3333",
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.001",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_mu",
+   "value_text": "105.6584 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L41",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:212",
+     "measured_printed": "105.658 3755",
+     "uncertainty_printed": "0.000 0023",
+     "uncertainty_label": "1sigma",
+     "unit": "MeV",
+     "source": "codata-2022 / muon mass energy equivalent in MeV / codata_2022",
+     "side_used": "plus",
+     "z": "+10.6522",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.002",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_tau",
+   "value_text": "1776.909 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L42",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.m_tau",
+     "measured_printed": "1776.93",
+     "uncertainty_printed": "0.09",
+     "uncertainty_label": "standard uncertainty",
+     "unit": "MeV",
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-0.2333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.003",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_u(2 GeV)",
+   "value_text": "2.158 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L43",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:365",
+     "measured_printed": "2.16 ± 0.07 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.07 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_u(2 GeV) / msbar_2GeV",
+     "side_used": "minus",
+     "z": "-0.0286",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.004",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_d(2 GeV)",
+   "value_text": "4.713 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L44",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:366",
+     "measured_printed": "4.70 ± 0.07 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.07 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_d(2 GeV) / msbar_2GeV",
+     "side_used": "plus",
+     "z": "+0.1857",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.005",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_s(2 GeV)",
+   "value_text": "93.8 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L45",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:367",
+     "measured_printed": "92.9 ± 0.7 MeV, CL = 90%",
+     "uncertainty_printed": "± 0.7 MeV, CL = 90%",
+     "uncertainty_label": "90pct",
+     "unit": "MeV",
+     "source": "pdg-2026 / m_s(2 GeV) / msbar_2GeV",
+     "side_used": "plus",
+     "z": "+1.2857",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.006",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_c(m_c)",
+   "value_text": "1273.8 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L46",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:368",
+     "measured_printed": "1.273 ±0.005/−0.005 GeV",
+     "uncertainty_printed": "+0.005 −0.005 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / c / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+0.1600",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.007",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_b(m_b)",
+   "value_text": "4193.8 MeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L47",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:369",
+     "measured_printed": "4.186 ±0.006/−0.006 GeV",
+     "uncertainty_printed": "+0.006 −0.006 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / b / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+1.3000",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.008",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_t",
+   "value_text": "172.51 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L48",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:370",
+     "measured_printed": "172.6 ±0.27/−0.27 GeV",
+     "uncertainty_printed": "+0.27 −0.27 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / t / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-0.3333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.009",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.035999050",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L108",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-6.0476",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.010",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "sin^2 theta_12",
+   "value_text": "0.30783",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L110",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:375",
+     "measured_printed": "0.3088 +0.0067 −0.0066",
+     "uncertainty_printed": "+0.0067 −0.0066",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_12 / with_SK_NO",
+     "side_used": "minus",
+     "z": "-0.1470",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.011",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "sin^2 theta_23",
+   "value_text": "0.56139",
+   "genuineness": "output_claimed",
+   "flags": [
+    "compared_to_superseded_edition: the repo compares to the NuFIT 6.0 IC19 without-SK snapshot"
+   ],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L110",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "measurement:379",
+     "measured_printed": "0.470 +0.017 −0.014",
+     "uncertainty_printed": "+0.017 −0.014",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_23 / with_SK_NO",
+     "side_used": "plus",
+     "z": "+5.3759",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.pdg2026.nu.sin2_theta23_no",
+     "measured_printed": "0.533",
+     "uncertainty_printed": "0.018",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+1.5772",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.012",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "sin^2 theta_13",
+   "value_text": "0.02190",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L110",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:383",
+     "measured_printed": "0.02248 +0.00055 −0.00059",
+     "uncertainty_printed": "+0.00055 −0.00059",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_13 / with_SK_NO",
+     "side_used": "minus",
+     "z": "-0.9831",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.013",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "delta_CP (deg)",
+   "value_text": "275.74°",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L110",
+   "classification": "tension_2to3sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:387",
+     "measured_printed": "212 +26 −36 deg",
+     "uncertainty_printed": "+26.0 −36.0",
+     "uncertainty_label": "1sigma",
+     "unit": "deg",
+     "source": "nufit-6.1 / delta_cp / with_SK_NO",
+     "side_used": "plus",
+     "z": "+2.4515",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.014",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "alpha_s(M_Z)",
+   "value_text": "0.1187",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L113",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.alpha_s_mz",
+     "measured_printed": "0.1180",
+     "uncertainty_printed": "0.0009",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.7778",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.015",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "sin^2 theta_W (MSbar)",
+   "value_text": "0.231285",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L114",
+   "classification": "verified_2sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+1.0833",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "verified_2sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.016",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_W",
+   "value_text": "80.356 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L115",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:372",
+     "measured_printed": "80.362 ±0.008/−0.008 GeV",
+     "uncertainty_printed": "+0.008 −0.008 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / W / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-0.7500",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.017",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "m_Z",
+   "value_text": "91.189 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L116",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:373",
+     "measured_printed": "91.1879 ±0.002/−0.002 GeV",
+     "uncertainty_printed": "+0.002 −0.002 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / Z / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+0.5500",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.kuwrom__one-field.018",
+   "theory": "One Field (interference closure)",
+   "candidate": "kuwrom/one-field",
+   "quantity": "G",
+   "value_text": "6.673936×10⁻¹¹",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/kuwrom/one-field/blob/fe3f41331c51dea3190e3fba750152b5456edbff/README.md#L117",
+   "classification": "tension_2to3sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:253",
+     "measured_printed": "6.674 30 e-11",
+     "uncertainty_printed": "0.000 15 e-11",
+     "uncertainty_label": "1sigma",
+     "unit": "m^3 kg^-1 s^-2",
+     "source": "codata-2022 / Newtonian constant of gravitation / codata_2022",
+     "side_used": "minus",
+     "z": "-2.4267",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "tension_2to3sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.lambdamikel__heim-mass-formula-reconsidered.001",
+   "theory": "Heim mass formula (1989) reference implementation",
+   "candidate": "lambdamikel/heim-mass-formula-reconsidered",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.036 01",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/lambdamikel/heim-mass-formula-reconsidered/blob/887848bf39902f4c40bf82693da422f9faa2e479/README.md#L1365",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+515.3810",
+     "z_nearest": "+277.2857",
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.literature__shaposhnikov-wetterich-2010.001",
+   "theory": "Asymptotic safety of gravity and the Higgs boson mass",
+   "candidate": "lit:shaposhnikov-wetterich-2010",
+   "quantity": "m_H",
+   "value_text": "126 GeV",
+   "genuineness": "output_claimed",
+   "flags": [
+    "own_theory_band: the paper prints 'a few GeV' theory uncertainty; it is not combined with the measurement"
+   ],
+   "permalink": "https://arxiv.org/abs/0912.0208",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:371",
+     "measured_printed": "125.13 ±0.11/−0.11 GeV",
+     "uncertainty_printed": "+0.11 −0.11 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / H / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+7.9091",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.literature__wyler-1969.001",
+   "theory": "Wyler's alpha formula",
+   "candidate": "lit:wyler-1969",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.03608245",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://arxiv.org/pdf/1004.0820v4",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+3965.3810",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.mickzaw-ctrl__spin10-toe.001",
+   "theory": "Spin(10) TOE engine",
+   "candidate": "mickzaw-ctrl/spin10-toe",
+   "quantity": "n_s",
+   "value_text": "0.9667",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/mickzaw-ctrl/spin10-toe/blob/53ecbfd65436d51e6aa8c684612caef2951b7860/README.md#L46",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:404",
+     "measured_printed": "0.9649 ± 0.0042",
+     "uncertainty_printed": "± 0.0042",
+     "uncertainty_label": "68pct",
+     "unit": "1",
+     "source": "planck-2018 / n_s / ttteee_lowE_lensing",
+     "side_used": "plus",
+     "z": "+0.4286",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.mickzaw-ctrl__spin10-toe.002",
+   "theory": "Spin(10) TOE engine",
+   "candidate": "mickzaw-ctrl/spin10-toe",
+   "quantity": "r",
+   "value_text": "0.0125",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/mickzaw-ctrl/spin10-toe/blob/53ecbfd65436d51e6aa8c684612caef2951b7860/README.md#L46",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:414",
+     "measured_printed": "< 0.06",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "1",
+     "source": "planck-2018 / r_0.002 / planck_bao_bicep_keck",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.oldrich-research__gravitational-constant-relation.001",
+   "theory": "alpha_G = (4/3) alpha^21 exp(-5 alpha/2)",
+   "candidate": "oldrich-research/gravitational-constant-relation",
+   "quantity": "G",
+   "value_text": "6.674312278 × 10⁻¹¹",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/oldrich-research/gravitational-constant-relation/blob/1506583491b6440c60d5f2976582f76c6f595eb9/README.md#L39",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:253",
+     "measured_printed": "6.674 30 e-11",
+     "uncertainty_printed": "0.000 15 e-11",
+     "uncertainty_label": "1sigma",
+     "unit": "m^3 kg^-1 s^-2",
+     "source": "codata-2022 / Newtonian constant of gravitation / codata_2022",
+     "side_used": "plus",
+     "z": "+0.0819",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.oldrich-research__gravitational-constant-relation.002",
+   "theory": "alpha_G = (4/3) alpha^21 exp(-5 alpha/2)",
+   "candidate": "oldrich-research/gravitational-constant-relation",
+   "quantity": "sum m_nu",
+   "value_text": "87.76–89.02 meV",
+   "genuineness": "conditional",
+   "flags": [],
+   "permalink": "https://github.com/oldrich-research/gravitational-constant-relation/blob/1506583491b6440c60d5f2976582f76c6f595eb9/README.md#L67",
+   "classification": "within_upper_limit",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:413",
+     "measured_printed": "< 0.12 eV",
+     "uncertainty_printed": "95% upper limit",
+     "uncertainty_label": "95pct",
+     "unit": "eV",
+     "source": "planck-2018 / sum m_nu / planck_plus_bao",
+     "side_used": null,
+     "z": null,
+     "z_nearest": null,
+     "raw_class": "within_upper_limit",
+     "classification": "within_upper_limit"
+    }
+   ]
+  },
+  {
+   "id": "ext.pajuhaan__AlphaEmergent.001",
+   "theory": "Alpha Emergent",
+   "candidate": "pajuhaan/AlphaEmergent",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.03599917",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/pajuhaan/AlphaEmergent/blob/1a95c88a3daac5d7f577714524a0d2ca09dc1ee0/README.md#L19",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-0.3333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.project-89__coherence-lattice-alpha.001",
+   "theory": "Coherence Lattice alpha",
+   "candidate": "project-89/coherence-lattice-alpha",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.035999",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/project-89/coherence-lattice-alpha/blob/20e50e08fda5b50181cb8c565a41a1e8d950a436/README.md#L83",
+   "classification": "not_testable_print_precision",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-8.4286",
+     "z_nearest": "+0.0000",
+     "raw_class": "not_testable_print_precision",
+     "classification": "not_testable_print_precision"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.001",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "alpha_s(M_Z)",
+   "value_text": "0.1179",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L114",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.alpha_s_mz",
+     "measured_printed": "0.1180",
+     "uncertainty_printed": "0.0009",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-0.1111",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.002",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "sin^2 theta_W",
+   "value_text": "0.23122",
+   "genuineness": "output_claimed",
+   "flags": [
+    "equals_measured_center: printed value equals the PDG 2026 center to all printed digits; audit needed"
+   ],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L114",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "+0.0000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.003",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "m_t",
+   "value_text": "172.69 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L115",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:370",
+     "measured_printed": "172.6 ±0.27/−0.27 GeV",
+     "uncertainty_printed": "+0.27 −0.27 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / t / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+0.3333",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.004",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "m_b",
+   "value_text": "4.18 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L115",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:369",
+     "measured_printed": "4.186 ±0.006/−0.006 GeV",
+     "uncertainty_printed": "+0.006 −0.006 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / b / pdg_mc_2026",
+     "side_used": "minus",
+     "z": "-1.0000",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.005",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "J (CKM Jarlskog)",
+   "value_text": "3.08 × 10⁻⁵",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L115",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.ckm.jarlskog",
+     "measured_printed": "3.16 e-5",
+     "uncertainty_printed": "+0.13 e-5 −0.11 e-5",
+     "uncertainty_label": "asymmetric standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-0.7273",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.sys1own__shbt-precision.006",
+   "theory": "Static Holographic Boundary Theory",
+   "candidate": "sys1own/shbt-precision",
+   "quantity": "m_H",
+   "value_text": "125.238 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/sys1own/shbt-precision/blob/d6515adeccd6fb536745192dbe1f90c0c9f9b808/README.md#L116",
+   "classification": "verified_1sigma",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:371",
+     "measured_printed": "125.13 ±0.11/−0.11 GeV",
+     "uncertainty_printed": "+0.11 −0.11 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / H / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+0.9818",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.001",
+   "theory": "Unity Equilibrium Theory",
+   "candidate": "unityequilibrium/UnityEquilibriumTheory",
+   "quantity": "w_a",
+   "value_text": "−0.12",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/unityequilibrium/UnityEquilibriumTheory/blob/08da43e3d58c2bfaa90e2565cca8bb74c4b42c2a/README.md#L189",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+     "measured_printed": "-0.86",
+     "uncertainty_printed": "+0.23 −0.20",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "plus",
+     "z": "+3.2174",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.wa",
+     "measured_printed": "-0.62",
+     "uncertainty_printed": "+0.22 −0.19",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "plus",
+     "z": "+2.2727",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.wa",
+     "measured_printed": "-1.09",
+     "uncertainty_printed": "+0.31 −0.27",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "plus",
+     "z": "+3.1290",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.wa",
+     "measured_printed": "-1.75",
+     "uncertainty_printed": "0.58",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "plus",
+     "z": "+2.8103",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.002",
+   "theory": "Unity Equilibrium Theory",
+   "candidate": "unityequilibrium/UnityEquilibriumTheory",
+   "quantity": "w_0",
+   "value_text": "−0.90",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/unityequilibrium/UnityEquilibriumTheory/blob/08da43e3d58c2bfaa90e2565cca8bb74c4b42c2a/README.md#L189",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+     "measured_printed": "-0.752",
+     "uncertainty_printed": "0.057",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "minus",
+     "z": "-2.5965",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.w0",
+     "measured_printed": "-0.838",
+     "uncertainty_printed": "0.055",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "minus",
+     "z": "-1.1273",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.w0",
+     "measured_printed": "-0.667",
+     "uncertainty_printed": "0.088",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "minus",
+     "z": "-2.6477",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.w0",
+     "measured_printed": "-0.42",
+     "uncertainty_printed": "0.21",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "minus",
+     "z": "-2.2857",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.003",
+   "theory": "Unity Equilibrium Theory",
+   "candidate": "unityequilibrium/UnityEquilibriumTheory",
+   "quantity": "w_a",
+   "value_text": "−0.05",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/unityequilibrium/UnityEquilibriumTheory/blob/08da43e3d58c2bfaa90e2565cca8bb74c4b42c2a/README.md#L190",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+     "measured_printed": "-0.86",
+     "uncertainty_printed": "+0.23 −0.20",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "plus",
+     "z": "+3.5217",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.wa",
+     "measured_printed": "-0.62",
+     "uncertainty_printed": "+0.22 −0.19",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "plus",
+     "z": "+2.5909",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.wa",
+     "measured_printed": "-1.09",
+     "uncertainty_printed": "+0.31 −0.27",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "plus",
+     "z": "+3.3548",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.wa",
+     "measured_printed": "-1.75",
+     "uncertainty_printed": "0.58",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "plus",
+     "z": "+2.9310",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.004",
+   "theory": "Unity Equilibrium Theory",
+   "candidate": "unityequilibrium/UnityEquilibriumTheory",
+   "quantity": "w_0",
+   "value_text": "−0.97",
+   "genuineness": "fit",
+   "flags": [],
+   "permalink": "https://github.com/unityequilibrium/UnityEquilibriumTheory/blob/08da43e3d58c2bfaa90e2565cca8bb74c4b42c2a/README.md#L190",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+     "measured_printed": "-0.752",
+     "uncertainty_printed": "0.057",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+DESY5",
+     "side_used": "minus",
+     "z": "-3.8246",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_pantheonplus.w0",
+     "measured_printed": "-0.838",
+     "uncertainty_printed": "0.055",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Pantheon+",
+     "side_used": "minus",
+     "z": "-2.4000",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb_union3.w0",
+     "measured_printed": "-0.667",
+     "uncertainty_printed": "0.088",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB+Union3",
+     "side_used": "minus",
+     "z": "-3.4432",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.desi_dr2.cmb.w0",
+     "measured_printed": "-0.42",
+     "uncertainty_printed": "0.21",
+     "uncertainty_label": "68% interval",
+     "unit": null,
+     "source": "DESI DR2 BAO, DESI+CMB",
+     "side_used": "minus",
+     "z": "-2.6190",
+     "z_nearest": null,
+     "raw_class": "tension_2to3sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.wangyi-fudan__alpha.001",
+   "theory": "Fine Structure Constant Equation",
+   "candidate": "wangyi-fudan/alpha",
+   "quantity": "1/alpha(0)",
+   "value_text": "137.03599920611",
+   "genuineness": "input",
+   "flags": [],
+   "permalink": "https://github.com/wangyi-fudan/alpha/blob/fe63247ab98bf90ecb5876ddff6dcec0ffc1ada3/README.md#L3",
+   "classification": "not_testable_circular",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "plus",
+     "z": "+1.3862",
+     "z_nearest": null,
+     "raw_class": "verified_2sigma",
+     "classification": "not_testable_circular"
+    }
+   ]
+  },
+  {
+   "id": "ext.wilcompute__W33-Theory.001",
+   "theory": "W33 Theory",
+   "candidate": "wilcompute/W33-Theory",
+   "quantity": "sin^2 theta_23",
+   "value_text": "7/13",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/wilcompute/W33-Theory/blob/823dfdcc075ad015e3403baf25709909a55c694b/README.md#L207",
+   "classification": "falsified",
+   "disagreeing_measurements": true,
+   "comparisons": [
+    {
+     "ref": "measurement:379",
+     "measured_printed": "0.470 +0.017 −0.014",
+     "uncertainty_printed": "+0.017 −0.014",
+     "uncertainty_label": "1sigma",
+     "unit": "1",
+     "source": "nufit-6.1 / sin2_23 / with_SK_NO",
+     "side_used": "plus",
+     "z": "+4.0271",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    },
+    {
+     "ref": "record:pgi.pdg2026.nu.sin2_theta23_no",
+     "measured_printed": "0.533",
+     "uncertainty_printed": "0.018",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "plus",
+     "z": "+0.3034",
+     "z_nearest": null,
+     "raw_class": "verified_1sigma",
+     "classification": "verified_1sigma"
+    }
+   ]
+  },
+  {
+   "id": "ext.wilcompute__W33-Theory.002",
+   "theory": "W33 Theory",
+   "candidate": "wilcompute/W33-Theory",
+   "quantity": "m_t",
+   "value_text": "173.948 GeV",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/wilcompute/W33-Theory/blob/823dfdcc075ad015e3403baf25709909a55c694b/README.md#L208",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:370",
+     "measured_printed": "172.6 ±0.27/−0.27 GeV",
+     "uncertainty_printed": "+0.27 −0.27 GeV",
+     "uncertainty_label": "pdg_mc",
+     "unit": "GeV",
+     "source": "pdg-2026-mc / t / pdg_mc_2026",
+     "side_used": "plus",
+     "z": "+4.9926",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.wilcompute__W33-Theory.003",
+   "theory": "W33 Theory",
+   "candidate": "wilcompute/W33-Theory",
+   "quantity": "sin^2 theta_W (MSbar)",
+   "value_text": "0.230769",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/wilcompute/W33-Theory/blob/823dfdcc075ad015e3403baf25709909a55c694b/README.md#L209",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "record:pgi.pdg2026.sin2_theta_w",
+     "measured_printed": "0.231 22",
+     "uncertainty_printed": "0.000 06",
+     "uncertainty_label": "standard uncertainty",
+     "unit": null,
+     "source": "PDG 2026 Review of Particle Physics",
+     "side_used": "minus",
+     "z": "-7.5167",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  },
+  {
+   "id": "ext.wilcompute__W33-Theory.004",
+   "theory": "W33 Theory",
+   "candidate": "wilcompute/W33-Theory",
+   "quantity": "1/alpha(0)",
+   "value_text": "137",
+   "genuineness": "output_claimed",
+   "flags": [],
+   "permalink": "https://github.com/wilcompute/W33-Theory/blob/823dfdcc075ad015e3403baf25709909a55c694b/README.md#L210",
+   "classification": "falsified",
+   "disagreeing_measurements": false,
+   "comparisons": [
+    {
+     "ref": "measurement:158",
+     "measured_printed": "137.035 999 177",
+     "uncertainty_printed": "0.000 000 021",
+     "uncertainty_label": "1sigma",
+     "unit": null,
+     "source": "codata-2022 / inverse fine-structure constant / codata_2022",
+     "side_used": "minus",
+     "z": "-1.7142e+06",
+     "z_nearest": null,
+     "raw_class": "falsified",
+     "classification": "falsified"
+    }
+   ]
+  }
+ ]
+}

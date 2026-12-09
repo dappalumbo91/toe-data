@@ -193,6 +193,10 @@ The blue curve on the galaxy disk is a frozen lognormal Φ(g_bar), with its numb
 
 `dial_log.md` is the recurring record of tries, results, and the boundary that closes each one. Read it before fitting another galaxy function or rescoring a leaf.
 
+## Outside theories (report-only)
+
+`data/external_theories/` holds 121 numeric predictions stated by 23 public GitHub theory-of-everything/unification repos and two papers, with the printed text, a short quote, a commit-pinned permalink, the license and the input/fit/circular flag; no z and no code is stored. `python -m toedata.external` scores them live against the current measurements and writes `reports/external_theories.md` and `.json`. The rule (approved by Damian on 2026-12-09): fitted, circular or formula-searched predictions cannot count as verified, but a miss beyond 3σ still counts as falsified. Details, side choice and rounding are in `docs/EXTERNAL_THEORIES.md`.
+
 ## FSOT refinement candidates (report-only)
 
 `python -m fsot_refine` writes `reports/fsot_refine.md` and `.json`: published pieces (exact CKM parametrisation, NuFIT's Δm²3ℓ definition, BBN η dependence, W/Z width scheme) added one at a time to the pinned engine's output and scored against the active dial rows. Every candidate is a proposal awaiting Damian's review; nothing there changes the engine, `lean_more.py`, a freeze, a rule, a gate, a tolerance or a stored prediction.

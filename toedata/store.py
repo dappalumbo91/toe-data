@@ -16,6 +16,7 @@ CONFLICTS = DATA / "conflicts"
 REFERENCES = DATA / "references"
 PREDICTIONS = DATA / "predictions"
 SOURCES = DATA / "sources"
+EXTERNAL = DATA / "external_theories"
 
 RECORD_KEYS = (
     "id", "repo", "observable", "name", "symbol", "value_text", "value_exact", "value_exact_status",
@@ -35,6 +36,15 @@ PREDICTION_KEYS = ("id", "repo", "name", "value_text", "value_exact", "value_exa
                    "compares_to", "notes", "origin", "extra")
 # Where measured values come from (datasets, APIs, literature) as a repo's citation registry lists them.
 SOURCE_KEYS = ("id", "repo", "kind", "title", "url", "publisher", "family", "auth", "used_by", "notes", "origin")
+
+# Predictions stated by outside theories (public repos, papers), one row per stated number.
+# Printed text, a short quote and a pinned permalink only: no code, no z, no classification.
+# toedata.external scores them live against the current measurements (approved by Damian, 2026-12-09).
+EXTERNAL_KEYS = ("id", "theory", "candidate", "url", "license", "author_as_shown", "paper", "quantity", "value_text",
+                 "value_reading", "value_reading_basis", "value_exact", "value_exact_status", "unit_conversion", "quote",
+                 "permalink", "genuineness", "genuineness_basis", "flags", "compares_to", "redistribution", "retrieved",
+                 "origin")
+GENUINENESS = ("output_claimed", "conditional", "selected_relation", "fit", "input")
 
 
 def read_jsonl(path: Path) -> list[dict]:
@@ -117,10 +127,14 @@ def bulk_files(kind: str = "predictions") -> list[tuple[Path, dict]]:
     return list(_walk({"predictions": PREDICTIONS}[kind], bulk=True))
 
 
+def external_theories() -> list[dict]:
+    return [r for _, r in _walk(EXTERNAL)]
+
+
 def sources() -> list[dict]:
     return [r for _, r in _walk(SOURCES)]
 
 
 def files(kind: str) -> list[tuple[Path, dict]]:
     return list(_walk({"records": RECORDS, "rules": RULES, "conflicts": CONFLICTS, "references": REFERENCES,
-                       "predictions": PREDICTIONS, "sources": SOURCES}[kind]))
+                       "predictions": PREDICTIONS, "sources": SOURCES, "external_theories": EXTERNAL}[kind]))

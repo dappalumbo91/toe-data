@@ -103,6 +103,13 @@ def build(db_path: Path) -> sqlite3.Connection:
             out.append(row)
         out.sort(key=lambda x: x["id"])
         _insert(conn, table, out)
+    ext = _plain(store.external_theories())
+    _insert(conn, "external_theory", ext)
+    _insert(conn, "external_theory_match", [
+        {"theory_row": r["id"], "ord": i, "ref": ref,
+         "measurement_id": int(ref.split(":", 1)[1]) if ref.startswith("measurement:") else None,
+         "record_id": ref.split(":", 1)[1] if ref.startswith("record:") else None}
+        for r in sorted(store.external_theories(), key=lambda x: x["id"]) for i, ref in enumerate(r["compares_to"])])
     from . import labels
     _insert(conn, "table_label", labels.table_labels())
     bad = conn.execute("PRAGMA foreign_key_check").fetchall()
