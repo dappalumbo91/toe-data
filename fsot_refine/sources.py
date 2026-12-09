@@ -79,4 +79,22 @@ SOURCES = {
         "printed": None,
         "summary": "(paraphrase, not a print) the running of the mixing angles depends on the absolute neutrino masses and on the scale the boundary condition is set at; not used numerically here",
     },
+    "planck2018-vi-table1": {
+        "short": "Planck 2018 VI, Table 1",
+        "cite": "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', A&A 641, A6 (2020), arXiv:1807.06209v4, Table 1 and eq. (22)",
+        "url": "https://arxiv.org/pdf/1807.06209v4",
+        "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+        "doi": "10.1051/0004-6361/201833910",
+        "printed": "Table 1, Plik best fit: Ωb h² 0.022383, Ωc h² 0.12011, Ωm h² 0.14314; Plik marginalized: Ωm h² 0.1430 ± 0.0011 (also eq. 22). "
+                   "'Note that Ωm includes the contribution from one neutrino with a mass of 0.06 eV.'",
+        "wb_bf": 0.022383, "wc_bf": 0.12011, "wm_bf": 0.14314, "wm": 0.1430, "wm_unc": 0.0011,
+    },
+    "desi-dr2-table5": {
+        "short": "DESI DR2 Results II, Table V",
+        "cite": "DESI Collaboration, 'DESI DR2 Results II', Phys. Rev. D 112, 083515 (2025), arXiv:2503.14738v3, Table V (w_a column), CC BY 4.0",
+        "url": "https://arxiv.org/pdf/2503.14738v3",
+        "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+        "doi": None,
+        "printed": "marginalized posterior means and 68% credible intervals, or 68% upper limits (Table V caption); rows in vendor/desi-dr2/desi_dr2_table5_wa.tsv",
+    },
 }

@@ -109,7 +109,7 @@ def dh_from_fsot_eta(seeds, meas, side_z):
     F = SOURCES["fields2020-sensitivities"]
     P = SOURCES["pdg2026-bbn-eq24.5-24.6"]
     h = seeds["H0"] / 100.0
-    omega_b = seeds["Omega_m"] * h * h - seeds["omega_c"]
+    omega_b = seeds["Omega_m"] * h * h - seeds["omega_c"] - omega_nu()
     eta10 = omega_b * P["eta10"] / P["omega_b"]
     tau = meas[("tau_n", "pdg_2026_bbn_input")]["value_real"]
     dh = F["dh_ref"] * (eta10 / F["eta10_ref"]) ** F["a_eta"] * (tau / F["tau_ref"]) ** F["a_tau"]
@@ -120,10 +120,10 @@ def dh_from_fsot_eta(seeds, meas, side_z):
         "miss": ["D_H"],
         "fsot_now": "D/H = 1/(π⁴e⁶) = %.5e, a pure number with no baryon density, neutron lifetime or N_eff in it." % seeds["D_H"],
         "missing_piece": "Mainstream D/H is a BBN output that falls as η^−1.6. FSOT has no η leaf, but its Ω_m, H0 and ω_c leaves imply "
-                         "ω_b = Ω_m h² − ω_c (neutrino term omitted: it needs the absolute neutrino mass, which no source prints). "
+                         "ω_b = Ω_m h² − ω_c − ω_ν, with ω_ν the 0.06 eV neutrino Planck's Ω_m includes (ω_ν from Planck's printed best-fit column). "
                          "η10 uses PDG's printed pair (24.5)/(24.6); D/H uses Fields et al.'s printed sensitivities around their "
                          "printed reference point, with τn from toe-data #423 (PDG 2026) and Nν = 3.",
-        "sources": ["fields2020-sensitivities", "pdg2026-bbn-eq24.5-24.6"],
+        "sources": ["fields2020-sensitivities", "pdg2026-bbn-eq24.5-24.6", "planck2018-vi-table1"],
         "new": {("D_H", "pdg_2026_recommended"): dh},
         "notes": [f"implied ω_b = {omega_b:.5f} vs Planck {om['value_text']} (toe-data #399): z = {side_z(omega_b, om['value_real'], om['unc_plus'], om['unc_minus']):+.1f}",
                   f"implied η10 = {eta10:.3f}; the sensitivities are log-derivatives at η10 = 6.129, so this is an extrapolation",
@@ -131,7 +131,6 @@ def dh_from_fsot_eta(seeds, meas, side_z):
     }
 
 
-ALL = [ckm_exact, dm2_convention, pmns_inverted, wz_width_scheme, dh_from_fsot_eta]
 
 
 STOPPED = [
@@ -162,15 +161,95 @@ STOPPED = [
      "why_stopped": "None exists in mainstream physics: the 6.3σ separation between the two dial rows is the open Hubble tension "
                     "(failure h0-dial-bars). One number cannot sit inside both bars, and a value chosen to minimise the two z² "
                     "would be a fit, not a derivation. Branch stopped; see the non-dial rows below."},
-    {"id": "w_a", "miss": "w_a",
-     "fsot_now": "Lean freeze: w_a computed −1.020856, measured −1.018, sigma_equivalent 1.0 (data/contested_observables_closure.json).",
-     "considered": "Scoring w_a against a toe-data measurement.",
-     "why_stopped": "toe-data holds no w_a measurement, and the freeze's sigma_equivalent 1.0 is a stored number, not a z computed "
-                    "from a printed uncertainty. Without a sourced DESI w_a record (value, uncertainty, data combination) there is "
-                    "nothing to refine against. Needs a ledger row first."},
     {"id": "m_H", "miss": "m_H",
      "fsot_now": "m_H = (θ_S+e³)/C⁷/1000·(1+(POOF·SUCTION)²).",
      "considered": "Scheme or loop corrections between a predicted and a measured Higgs mass.",
      "why_stopped": "m_H is measured directly as a resonance mass and is an input of the SM, not a loop-corrected output; there is no "
                     "established correction to add. The m_H z (+0.84) is left as is."},
 ]
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Cosmology vs D/H (approved for investigation by Damian Dec 9, 2026, 2:42 PM EST). All proposals.
+# ---------------------------------------------------------------------------------------------------------------
+
+def omega_nu() -> float:
+    """ω_ν of Planck's base model: Ωm h² − Ωb h² − Ωc h² in Planck 2018 VI Table 1's Plik best-fit column (one 0.06 eV ν)."""
+    P = SOURCES["planck2018-vi-table1"]
+    return P["wm_bf"] - P["wb_bf"] - P["wc_bf"]
+
+
+def omega_b_from_dh(dh: float, tau: float) -> tuple[float, float]:
+    """Invert Fields et al.'s printed power law D/H ∝ η^−1.597 τn^0.409 around their printed point, then η → ω_b with
+    PDG 2026's printed pair (24.5)/(24.6). Nν = 3. Returns (eta10, omega_b)."""
+    F = SOURCES["fields2020-sensitivities"]
+    P = SOURCES["pdg2026-bbn-eq24.5-24.6"]
+    eta10 = F["eta10_ref"] * (dh / F["dh_ref"] / (tau / F["tau_ref"]) ** F["a_tau"]) ** (1.0 / F["a_eta"])
+    return eta10, eta10 * P["omega_b"] / P["eta10"]
+
+
+def _closure(seeds, meas):
+    tau = meas[("tau_n", "pdg_2026_bbn_input")]["value_real"]
+    eta10, wb = omega_b_from_dh(seeds["D_H"], tau)
+    return eta10, wb, omega_nu()
+
+
+_COSMO_SOURCES = ["planck2018-vi-table1", "fields2020-sensitivities", "pdg2026-bbn-eq24.5-24.6"]
+_COSMO_NOW = ("FSOT's leaves Ω_m = C_eff·C_factor·ln π, ω_c = (1−S_chem)·φ·A_in and H0 = 100·(1+S_cosm·A_bleed/A_in) are "
+              "independent closed forms; D/H = 1/(π⁴e⁶) is a fourth. Planck's definitions tie them: Ω_m h² = ω_b + ω_c + ω_ν.")
+
+
+def cosmo_h0_closure(seeds, meas, side_z):
+    """Keep Ω_m, ω_c and the D/H-implied ω_b; derive h from Planck's definition h² = (ω_b + ω_c + ω_ν)/Ω_m."""
+    eta10, wb, wn = _closure(seeds, meas)
+    h0 = 100.0 * math.sqrt((wb + seeds["omega_c"] + wn) / seeds["Omega_m"])
+    return {
+        "id": "cosmo-h0-closure",
+        "title": "Cosmology closure A: derive H0 from FSOT's Ω_m, ω_c and the ω_b its D/H implies",
+        "miss": ["H0"],
+        "fsot_now": _COSMO_NOW,
+        "missing_piece": "Planck's definition Ω_m h² = ω_b + ω_c + ω_ν, with ω_ν for Planck's 0.06 eV neutrino and ω_b from FSOT's own "
+                         "D/H through standard BBN. H0 becomes an output of the other leaves instead of a separate closed form.",
+        "sources": _COSMO_SOURCES,
+        "new": {("H0", "planck_2018_lcdm"): h0, ("H0", "h0dn_2026_local"): h0},
+        "notes": [f"η10 from FSOT D/H = {eta10:.4f}; ω_b = {wb:.5f}; ω_ν = {wn:.6f}; H0 = {h0:.4f}"],
+    }
+
+
+def cosmo_omega_m_closure(seeds, meas, side_z):
+    """Keep H0, ω_c and the D/H-implied ω_b; derive Ω_m = (ω_b + ω_c + ω_ν)/h²."""
+    eta10, wb, wn = _closure(seeds, meas)
+    h = seeds["H0"] / 100.0
+    om = (wb + seeds["omega_c"] + wn) / (h * h)
+    return {
+        "id": "cosmo-omega-m-closure",
+        "title": "Cosmology closure B: derive Ω_m from FSOT's H0, ω_c and the ω_b its D/H implies",
+        "miss": ["Omega_m"],
+        "fsot_now": _COSMO_NOW,
+        "missing_piece": "The same definition solved for Ω_m. Ω_Λ is left as its own leaf (a flat-universe 1 − Ω_m would be a second change).",
+        "sources": _COSMO_SOURCES,
+        "new": {("Omega_m", "ttteee_lowE_lensing"): om},
+        "notes": [f"ω_b = {wb:.5f}; Ω_m = {om:.5f}"],
+    }
+
+
+def cosmo_omega_c_closure(seeds, meas, side_z):
+    """Keep H0, Ω_m and the D/H-implied ω_b; derive ω_c = Ω_m h² − ω_b − ω_ν."""
+    eta10, wb, wn = _closure(seeds, meas)
+    h = seeds["H0"] / 100.0
+    wc = seeds["Omega_m"] * h * h - wb - wn
+    return {
+        "id": "cosmo-omega-c-closure",
+        "title": "Cosmology closure C: derive ω_c from FSOT's H0, Ω_m and the ω_b its D/H implies",
+        "miss": ["omega_c"],
+        "fsot_now": _COSMO_NOW,
+        "missing_piece": "The same definition solved for ω_c.",
+        "sources": _COSMO_SOURCES,
+        "new": {("omega_c", "ttteee_lowE_lensing"): wc},
+        "notes": [f"ω_b = {wb:.5f}; ω_c = {wc:.5f}"],
+    }
+
+
+ALL = [ckm_exact, pmns_inverted, wz_width_scheme, dh_from_fsot_eta, cosmo_h0_closure, cosmo_omega_m_closure, cosmo_omega_c_closure]
+
+ADOPTED = [dm2_convention]

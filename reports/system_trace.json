@@ -1,5 +1,5 @@
 {
- "head": "0cc506b",
+ "head": "b60a381",
  "sources": {
   "ledger_source_rows": 28,
   "source_registry": 1750,
@@ -45,7 +45,7 @@
    "dataset": 13,
    "checklist": 22,
    "theory_run": 1,
-   "prediction": 32,
+   "prediction": 33,
    "sparc_galaxy": 175,
    "sparc_point": 3391,
    "sparc_baryon": 3391,
@@ -64,7 +64,7 @@
    "hypothesis": 11,
    "dial_target": 16,
    "math_rule": 14,
-   "math_check": 90
+   "math_check": 91
   },
   "measurement_by_source": {
    "sparc": 3391,
@@ -104,7 +104,7 @@
   "solution": 83,
   "failure": 39,
   "closure_check": 17,
-  "math_check": 90
+  "math_check": 91
  },
  "rules_verify": {
   "engine_present": true,
@@ -113,9 +113,9 @@
   "error": null
  },
  "predictions": {
-  "ledger_prediction_rows": 32,
+  "ledger_prediction_rows": 33,
   "v_score_bars": {
-   "inside": 31,
+   "inside": 32,
    "outside": 1
   },
   "store": {

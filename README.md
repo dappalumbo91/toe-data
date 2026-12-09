@@ -83,7 +83,7 @@ Useful views: `v_hypothesis`, `v_dial_target`, `v_dial_card`, `v_anchor`, `v_ten
 
 The same engine and the same SHA-256, on one `theory_run`. A number is stored only when `|z| ≤ 1`. When two leaves for one observable are inside, the closer one is stored and the sibling is named in the hypothesis note.
 
-Inside, besides the three anchors: the electron, proton, muon, and tau masses; Newtonian G; the W, Z, Higgs, and top masses; N_eff, Y_p, D/H, Ω_Λ, Ω_m, ω_c, σ8, and τ_re; |Vus|, |Vub|, |Vcs|, |Vcb|, |Vtd|, |Vts|, and |Vtb|; sin²θ12, sin²θ13, Δm²21, and δ_CP. The proton mass in MeV is the catalog ratio times the electron leaf, on the existing nucleon hypothesis. Y_p and D/H sit on the cosmological hypothesis because the incumbent deuterium and helium rows are already inside and cannot host a hypothesis. h, c, and the caesium frequency in the mass and G leaves are the SI unit choices. Six in the proton ratio is the whole number the catalog names.
+Inside, besides the three anchors: the electron, proton, muon, and tau masses; Newtonian G; the W, Z, Higgs, and top masses; N_eff, Y_p, Ω_Λ, Ω_m, ω_c, σ8, and τ_re; |Vus|, |Vcd|, |Vub|, |Vcs|, |Vcb|, |Vtd|, |Vts|, and |Vtb|; sin²θ12, sin²θ13, Δm²21, Δm²3ℓ, and δ_CP. D/H is stored and flagged outside (z ≈ +1.26 against PDG 2026; Damian, Dec 9, 2026). The proton mass in MeV is the catalog ratio times the electron leaf, on the existing nucleon hypothesis. Y_p and D/H sit on the cosmological hypothesis because the incumbent deuterium and helium rows are already inside and cannot host a hypothesis. h, c, and the caesium frequency in the mass and G leaves are the SI unit choices. Six in the proton ratio is the whole number the catalog names.
 
 Ω_m is z ≈ +0.004 and τ_re is z ≈ −0.0005. The engine lists those Planck centers beside the formulas. That is not a held-out confirmation.
 
@@ -91,9 +91,8 @@ Outside, and stored only as hypothesis notes:
 
 - The Hubble seed `100*(1+S_cosm*A_bleed/A_in)` is 68.445. It is z ≈ +2.01 above Planck 2018 and z ≈ −6.24 below the local ladder. The two bars were not averaged. The SH0ES ladder check reads measured objects and is not an H0 derivation.
 - |Vud| = √(1−λ²) is z ≈ +2.04. The leaf tracks the hub's global-fit magnitude. The ledger dial is the direct superallowed value 0.97367 ± 0.00032.
-- |Vcd| reuses |Vus|'s λ and is z ≈ +1.04 on the tighter direct bar.
 - sin²θ23 = ψ_con·e/π is z ≈ +4.53, the other octant.
-- The atmospheric leaf matches the hub's Δm²32 and is z ≈ −3.63 against this ledger's larger Δm²3ℓ. Those are not the same splitting.
+- Δm²3ℓ moved inside: the atmospheric leaf is read as Δm²32 (as the hub already reads it) and the engine's own Δm²21 is added, giving Δm²31 = NuFIT's Δm²3ℓ for normal ordering; z ≈ +0.40 against NuFIT 6.1 (was −3.35). Approved by Damian on 2026-12-09; the reading was chosen after the data were seen. See `docs/PREDICTION_MAPPING.md`.
 
 Galaxy law 13 multiplies a measured rotation speed by about 0.025% and was not installed. SPARC stays open. No lithium leaf is stored. The older Fluid Spacetime Unification writeup was not loaded. The live expressions are this pin.
 
@@ -130,7 +129,7 @@ ORDER BY id;
 
 ## Have versus the spec
 
-This build has 71 dial bars, an empty `v_missing`, `v_tension` limited to H0, and 31 prediction rows. H0, |Vud|, |Vcd|, sin²θ23, and Δm²3ℓ are outside and are not among them. That is the filled dial. It is a different fact from an archive that was registered and not copied, and from a paper body that was not opened.
+This build has 71 dial bars, an empty `v_missing`, `v_tension` limited to H0, and 33 prediction rows. H0, |Vud|, and sin²θ23 are outside and are not among them; D/H is among them, flagged outside. That is the filled dial. It is a different fact from an archive that was registered and not copied, and from a paper body that was not opened.
 
 The checklist is 12 loaded, 9 partial, and 1 registered. Registered or partial, and still not the archive the spec names: Planck maps, DESI spectra, lensing maps, GWOSC strain, the energy-dependent cross-section series, the Eöt-Wash contour, and lunar normal points. The Pantheon+ STAT+SYS covariance file is now stored and hashed. It is not a refit of w₀.
 
@@ -197,3 +196,5 @@ The blue curve on the galaxy disk is a frozen lognormal Φ(g_bar), with its numb
 ## FSOT refinement candidates (report-only)
 
 `python -m fsot_refine` writes `reports/fsot_refine.md` and `.json`: published pieces (exact CKM parametrisation, NuFIT's Δm²3ℓ definition, BBN η dependence, W/Z width scheme) added one at a time to the pinned engine's output and scored against the active dial rows. Every candidate is a proposal awaiting Damian's review; nothing there changes the engine, `lean_more.py`, a freeze, a rule, a gate, a tolerance or a stored prediction.
+
+Prediction-mapping choices (for example the Δm²3ℓ leaf read as Δm²32 + Δm²21, approved by Damian on 2026-12-09) are recorded in `docs/PREDICTION_MAPPING.md`. DESI DR2 Table V w_a rows are transcribed in `vendor/desi-dr2/` and scored in `reports/fsot_refine.md`; they enter the ledger once their label-mapping row is approved (`tools/ledger_desi_wa.py`).

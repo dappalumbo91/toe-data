@@ -56,6 +56,7 @@ def build():
         "m_W": pred[("m_W", "pdg_mc_2026")], "m_Z": pred[("m_Z", "pdg_mc_2026")],
         "H0": pred[("H0", "planck_2018_lcdm")], "Omega_m": pred[("Omega_m", "ttteee_lowE_lensing")],
         "omega_c": pred[("omega_c", "ttteee_lowE_lensing")], "D_H": pred[("D_H", "pdg_2026_recommended")],
+        "w_a_engine": float(-(F.GAMMA * F.E * F.PHI / F.PI)),
     }
     total0 = sum(z * z for z in base.values())
 
@@ -103,22 +104,86 @@ def build():
                         "z": R.side_z(seeds["H0"], m["value_real"], m["unc_plus"], m["unc_minus"])})
 
     good = [c["id"] for c in out if c["verdict"].startswith("improves")]
+    adopted = []
+    for fn in C.ADOPTED:
+        a = fn(seeds, meas, R.side_z)
+        for key, val in a["new"].items():
+            m = meas[key]
+            raw = seeds["dm2_31_abs"]
+            adopted.append({"id": a["id"], "title": a["title"], "leaf": key[0], "variant": key[1], "measured": m["value_text"],
+                            "engine_value": raw, "z_engine_value": R.side_z(raw, m["value_real"], m["unc_plus"], m["unc_minus"]),
+                            "stored_value": val, "z_stored": base[key], "notes": a["notes"],
+                            "approved": "Approved by Damian Dec 9, 2026 (2:42 PM EST); look-elsewhere caveat: the reading was chosen after the data were seen"})
+    cosmo = _cosmo(seeds, meas)
+    wa = _wa(seeds)
     return {
         "title": "FSOT refinement candidates (report-only)",
-        "status": "Every candidate is a proposal awaiting Damian's review. Nothing here changes the engine, lean_more.py, a freeze, "
-                  "a rule, a gate, a tolerance or a stored prediction.",
+        "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, "
+                  "a freeze, a rule, a gate, a tolerance or a stored prediction. The one adopted item (the Δm²32 reading) was applied "
+                  "separately with Damian's approval and is listed under Adopted.",
         "engine_sha256": sha,
         "scored_leaves": len(base),
         "sum_z2_baseline": total0,
         "baseline": [{"observable_id": k[0], "variant": k[1], "predicted": pred[k], "z": z, "bar": R.bar(z)} for k, z in base.items()],
         "candidates": out,
         "combined_improving": {"ids": good, "sum_z2_after": _combined(out, base, good)},
+        "adopted": adopted,
+        "cosmology_dh_diagnosis": cosmo,
+        "w_a": wa,
         "stopped": C.STOPPED,
         "vud_row1_floor": floor,
         "h0_non_dial_rows": nondial,
         "sources": SOURCES,
         "unified_form": UNIFIED,
     }
+
+
+def _cosmo(seeds, meas):
+    P = SOURCES["planck2018-vi-table1"]
+    h = seeds["H0"] / 100.0
+    wn = C.omega_nu()
+    wm = seeds["Omega_m"] * h * h
+    ob = meas[("omega_b", "ttteee_lowE_lensing")]
+    h_pl = meas[("H0", "planck_2018_lcdm")]["value_real"] / 100.0
+    tau = meas[("tau_n", "pdg_2026_bbn_input")]["value_real"]
+    eta10, wb_dh = C.omega_b_from_dh(seeds["D_H"], tau)
+    z = lambda v, m: R.side_z(v, m["value_real"], m["unc_plus"], m["unc_minus"])
+    return {
+        "omega_nu_planck_base": wn,
+        "fsot_Omega_m_h2": wm, "z_Omega_m_h2_vs_planck": (wm - P["wm"]) / P["wm_unc"],
+        "omega_b_from_Omega_m_h2_minus_omega_c_no_nu": wm - seeds["omega_c"],
+        "omega_b_from_Omega_m_h2_minus_omega_c_minus_nu": wm - seeds["omega_c"] - wn,
+        "z_omega_b_cosmo": z(wm - seeds["omega_c"] - wn, ob),
+        "omega_b_if_h_were_planck": seeds["Omega_m"] * h_pl * h_pl - seeds["omega_c"] - wn,
+        "z_omega_b_if_h_were_planck": z(seeds["Omega_m"] * h_pl * h_pl - seeds["omega_c"] - wn, ob),
+        "eta10_from_fsot_dh": eta10, "omega_b_from_fsot_dh": wb_dh, "z_omega_b_from_dh": z(wb_dh, ob),
+        "share_of_h": 2 * (h / h_pl - 1),
+    }
+
+
+def _wa(seeds):
+    import csv
+    path = ROOT / "vendor" / "desi-dr2" / "desi_dr2_table5_wa.tsv"
+    fsot = {"engine (pinned AEB2AD, -gamma*e*phi/pi)": seeds["w_a_engine"],
+            "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -1.020856}
+    rows = []
+    for r in csv.DictReader(path.open(encoding="utf-8"), delimiter="\t"):
+        t = r["wa_printed"].replace("−", "-")
+        if r["kind"] == "upper68":
+            lim = float(t.lstrip("<").strip())
+            res = {k: ("below the 68% upper limit" if v < lim else "above the 68% upper limit") for k, v in fsot.items()}
+        else:
+            if "±" in t:
+                c, u = t.split("±"); up = dn = float(u)
+            else:
+                c, rest = t.split("+", 1); u1, u2 = rest.split("-"); up, dn = float(u1), float(u2)
+            res = {k: R.side_z(v, float(c), up, dn) for k, v in fsot.items()}
+        rows.append({"model": r["model"], "dataset": r["dataset"], "printed": r["wa_printed"], "kind": r["kind"], "z": res})
+    return {"fsot_values": fsot, "rows": rows,
+            "stored_freeze": "The Lean freeze stores sigma_equivalent 1.0 for w_a against 'measured -1.018' (reference DESI_DR2); "
+                             "-1.018 is not a value printed in DESI DR2 Table V. The freeze and its gate are not changed.",
+            "ledger_status": "Ledger: the rows are not in data/ledger yet, because the source label (68pct and 68% upper limit) needs a label-mapping row for desi-dr2, "
+                             "which needs Damian's approval; see tools/ledger_desi_wa.py"}
 
 
 def _combined(out, base, ids):
@@ -131,14 +196,11 @@ def _combined(out, base, ids):
 
 
 UNIFIED = (
-    "No single physical correction emerged. The candidates that lower the total are both definition maps: they evaluate the "
-    "measured quantity's exact published definition (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 with "
-    "Δm²31 = Δm²32 + Δm²21) on FSOT's existing seeds instead of a truncated or differently labelled stand-in. That can be "
-    "written as one layer, prediction = O_measured(FSOT seeds), where O is the observable's printed definition, and it adds "
-    "no parameter. It is bookkeeping, not new physics, and it does not touch the real misses: H0 (an open tension), "
-    "sin²θ23 (octant; running needs an unprinted absolute mass), D/H (FSOT's own cosmology leaves imply a baryon density "
-    "far from Planck's, so the mainstream BBN chain makes D/H worse), V_ud (bounded by the row-1 theorem) and w_a (no "
-    "toe-data measurement)."
+    "No single physical correction emerged. What works is a definition map: evaluate the measured quantity's exact published "
+    "definition on FSOT's existing seeds (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 = Δm²32 + Δm²21, now "
+    "adopted; Planck's Ω_m h² = ω_b + ω_c + ω_ν for the cosmology leaves). Written as one layer, prediction = O_measured(FSOT "
+    "seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology it exposes that FSOT's H0, Ω_m and "
+    "ω_c cannot all be independent leaves; it does not resolve H0 (an open tension), sin²θ23 (octant), or V_ud (row-1 theorem)."
 )
 
 
@@ -197,6 +259,34 @@ def render_md(d):
           "| row | measured | z |", "|---|---|---:|"]
     for n in d["h0_non_dial_rows"]:
         L.append(f"| #{n['measurement_id']} {n['variant']} | {n['measured']} | {_fmt(n['z'], 3)} |")
+    L += ["", "## Adopted (approved by Damian)", ""]
+    for a in d["adopted"]:
+        L += [f"- **{a['id']}**: {a['title']}. {a['approved']}. Engine value {a['engine_value']:.6e} eV² scored z = "
+              f"{a['z_engine_value']:+.4f}; stored leaf {a['stored_value']:.6e} eV² scores z = {a['z_stored']:+.4f} against {a['measured']}. "
+              "It is now on lean_more.py's inside list as stored prediction 33; the engine is unchanged and still names the "
+              "expression dm2_31_abs (see docs/PREDICTION_MAPPING.md)."]
+    c = d["cosmology_dh_diagnosis"]
+    L += ["", "## Cosmology vs D/H: diagnosis", "",
+          f"- Planck's base Ω_m includes one 0.06 eV neutrino. From Planck 2018 VI Table 1's best-fit column, ω_ν = Ωm h² − Ωb h² − Ωc h² = {c['omega_nu_planck_base']:.6f}.",
+          f"- FSOT: Ω_m h² = Ω_m × (H0/100)² = {c['fsot_Omega_m_h2']:.5f}, against Planck's printed 0.1430 ± 0.0011: z = {c['z_Omega_m_h2_vs_planck']:+.2f}.",
+          f"- Implied ω_b = Ω_m h² − ω_c − ω_ν = {c['omega_b_from_Omega_m_h2_minus_omega_c_minus_nu']:.5f} (without ω_ν {c['omega_b_from_Omega_m_h2_minus_omega_c_no_nu']:.5f}); "
+          f"against Planck ω_b 0.02237 ± 0.00015 (toe-data #399): z = {c['z_omega_b_cosmo']:+.1f}.",
+          f"- With the same Ω_m and ω_c but Planck's h (67.36), ω_b would be {c['omega_b_if_h_were_planck']:.5f} (z = {c['z_omega_b_if_h_were_planck']:+.1f}).",
+          f"- FSOT's D/H through standard BBN (Fields et al. sensitivities, τn = 878.4 s from toe-data #423, PDG's η→ω_b pair) gives η10 = {c['eta10_from_fsot_dh']:.3f}, "
+          f"ω_b = {c['omega_b_from_fsot_dh']:.5f}: z = {c['z_omega_b_from_dh']:+.2f} against Planck. FSOT's D/H agrees with Planck's baryon density.",
+          f"- Diagnosis: a genuine inconsistency among the leaves, driven by H0, not a relabel and not a neutrino or radiation bookkeeping slip "
+          f"(ω_ν moves ω_b by only {c['omega_nu_planck_base']:.5f}; radiation is not part of Ω_m in Planck's definition). FSOT's Ω_m and ω_c each match Planck's "
+          f"values, but Planck's Ω_m is ω_m/h² at Planck's h. FSOT's H0 is {100*c['share_of_h']/2:.2f}% above Planck's, so Ω_m h² comes out "
+          f"{100*c['share_of_h']:.1f}% high and the whole excess lands on ω_b, the smallest term. Three leaves (Ω_m, ω_c, H0) are matched to "
+          "Planck's ΛCDM numbers separately, but only two of them are independent under Planck's definitions.",
+          "- Candidate fixes are the three closures above (A, B, C): each derives one of H0, Ω_m, ω_c from the other two plus the "
+          "D/H-implied ω_b, with no new parameter. None is adopted."]
+    w = d["w_a"]
+    L += ["", "## w_a against DESI DR2 Table V", "", f"FSOT values: " + "; ".join(f"{k} = {v:.6f}" for k, v in w["fsot_values"].items()) + ".",
+          "", f"{w['stored_freeze']} {w['ledger_status']}.", "", "| model | data | printed w_a | " + " | ".join(["z (engine)", "z (freeze closure)"]) + " |", "|---|---|---|---:|---:|"]
+    for r in w["rows"]:
+        vals = [(f"{v:+.2f}" if isinstance(v, float) else v) for v in r["z"].values()]
+        L.append(f"| {r['model']} | {r['dataset']} | {r['printed']} | {vals[0]} | {vals[1]} |")
     L += ["", "## Unified form?", "", d["unified_form"], "", "## Baseline (pinned engine, active dial rows)", "",
           "| leaf | variant | predicted | z | bar |", "|---|---|---:|---:|---|"]
     for b in d["baseline"]:

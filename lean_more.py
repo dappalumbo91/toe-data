@@ -57,13 +57,17 @@ EXPECTED_Z = {
     "sin2_13": -0.8147,
     "dm2_21": -0.1233,
     "delta_cp": -0.4194,
+    # Delta m^2_3l: the engine's atmospheric splitting (named dm2_31_abs in the engine) is read as Delta m^2_32,
+    # so the leaf is Delta m^2_31 = Delta m^2_32 + the engine's own Delta m^2_21 (NuFIT 6.0 Table 1 caption:
+    # "Delta m^2_3l = Delta m^2_31 > 0 for NO"). Approved by Damian Dec 9, 2026 (2:42 PM EST). Look-elsewhere
+    # caveat: this reading was chosen after the data were seen. See docs/PREDICTION_MAPPING.md.
+    "dm2_3l": 0.3955,
 }
 EXPECTED_OUTSIDE = {
     ("H0", "planck_2018_lcdm"): 2.0093,
     ("H0", "h0dn_2026_local"): -6.2407,
     ("Vud", "pdg_2026_magnitude"): 2.0444,
     ("sin2_23", "with_SK_NO"): 4.5262,
-    ("dm2_3l", "with_SK_NO"): -3.3470,
     ("D_H", "pdg_2026_recommended"): 1.2649,
 }
 
@@ -257,6 +261,9 @@ def bundle(conn: sqlite3.Connection) -> dict:
         ("dm2_21", "with_SK_NO", float(dm["dm2_21"]),
          "(POOF*G_Catalan*P_new)^3",
          "flavor"),
+        ("dm2_3l", "with_SK_NO", float(dm["dm2_31_abs"]) + float(dm["dm2_21"]),
+         "(G_Catalan*SUCTION)^3*(1+(POOF*SUCTION)^2) + (POOF*G_Catalan*P_new)^3",
+         "flavor"),
         ("delta_cp", "with_SK_NO", float(math.degrees(seed_pmns_delta_rad())),
          "degrees(2*e*psi_con)",
          "flavor"),
@@ -266,8 +273,6 @@ def bundle(conn: sqlite3.Connection) -> dict:
         ("H0", "h0dn_2026_local", float(seed_h0_global()), "100*(1+S_cosm*A_bleed/A_in)"),
         ("Vud", "pdg_2026_magnitude", float(mags["V_ud"]), "sqrt(1-lambda^2)"),
         ("sin2_23", "with_SK_NO", float(pmns["sin2_theta_23"]), "psi_con*e/pi"),
-        ("dm2_3l", "with_SK_NO", float(dm["dm2_31_abs"]),
-         "(G_Catalan*SUCTION)^3*(1+(POOF*SUCTION)^2)"),
         ("D_H", "pdg_2026_recommended", float(1 / (F.PI**4 * F.E**6)), "1/(pi^4*e^6)"),
     ]
 
@@ -311,7 +316,7 @@ def bundle(conn: sqlite3.Connection) -> dict:
         )
 
     h0 = {row["variant"]: row for row in gaps if row["observable_id"] == "H0"}
-    flavor_misses = [row for row in gaps if row["observable_id"] != "H0"]
+    miss_z = {row["observable_id"]: row["z"] for row in gaps if row["observable_id"] != "H0"}
     hypotheses = [
         {
             "key": "G",
@@ -372,15 +377,14 @@ def bundle(conn: sqlite3.Connection) -> dict:
             "name": "FSOT-2.1-Lean flavor magnitudes",
             "failure_id": "flavor-angles",
             "assumption_dropped": "The mixing magnitudes and the neutrino splittings are fit.",
-            "assumption_used": "lambda=POOF*(1+eta_eff), A=e/(pi*A_bleed), rho_bar=gamma*e/pi^2, eta_bar=G_Catalan^2*K. The magnitudes are the Wolfenstein expansion of those four. The neutrino pieces are 2*POOF, 2*eta_eff*POOF^2, (POOF*G_Catalan*P_new)^3, and degrees(2*e*psi_con).",
+            "assumption_used": "lambda=POOF*(1+eta_eff), A=e/(pi*A_bleed), rho_bar=gamma*e/pi^2, eta_bar=G_Catalan^2*K. The magnitudes are the Wolfenstein expansion of those four. The neutrino pieces are 2*POOF, 2*eta_eff*POOF^2, (POOF*G_Catalan*P_new)^3, degrees(2*e*psi_con), and Delta m^2_31 = (G_Catalan*SUCTION)^3*(1+(POOF*SUCTION)^2) + (POOF*G_Catalan*P_new)^3, the first term read as Delta m^2_32 (approved by Damian Dec 9, 2026; the reading was chosen after the data were seen).",
             "expression": "lambda=POOF*(1+eta_eff); A=e/(pi*A_bleed); rho_bar=gamma*e/pi^2; eta_bar=G_Catalan^2*K",
             "notes": (
                 "Stored only where |z|<=1 on the ledger dial. "
-                f"|Vud|=sqrt(1-lambda^2) is z={flavor_misses[0]['z']:+.4f} on the direct magnitude. "
-                f"|Vcd| uses the same lambda as |Vus| and is z={flavor_misses[1]['z']:+.4f}. "
-                f"sin^2 theta_23=psi_con*e/pi is z={flavor_misses[2]['z']:+.4f}, the other octant. "
-                f"The atmospheric splitting is z={flavor_misses[3]['z']:+.4f} against this ledger's Delta m^2_3l. "
-                "Those four are not predictions. This row does not clear flavor-angles."
+                f"|Vud|=sqrt(1-lambda^2) is z={miss_z['Vud']:+.4f} on the direct magnitude. "
+                f"sin^2 theta_23=psi_con*e/pi is z={miss_z['sin2_23']:+.4f}, the other octant. "
+                "Those two are not predictions. Delta m^2_3l is stored as Delta m^2_32 + Delta m^2_21 (approved by "
+                "Damian Dec 9, 2026, chosen after the data were seen). This row does not clear flavor-angles."
             ),
         },
         {

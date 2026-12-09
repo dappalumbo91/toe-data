@@ -137,3 +137,12 @@ with the note "re-pinned to NuFIT 6.1, approved by Damian Dec 9, 2026":
 | sin2_23 (outside list) | +4.5262 | +4.5262 | outside, unchanged (6.1 prints the same 0.470 +0.017 -0.014) |
 
 No leaf crossed the bar, so the inside and outside lists, the stored predictions, the rules and the tolerances are unchanged.
+
+## Δm²3ℓ read as Δm²32, approved by Damian Dec 9, 2026 (2:42 PM EST)
+The engine's atmospheric splitting (engine name `dm2_31_abs`) is read as Δm²32, and the leaf scored against NuFIT's Δm²3ℓ
+(= Δm²31 for normal ordering, NuFIT 6.0 Table 1 caption) is Δm²32 + the engine's own Δm²21 = 2.5193063e-3 eV².
+z moved from −3.3470 (outside) to +0.3955, so `dm2_3l` left `EXPECTED_OUTSIDE` and joined `EXPECTED_Z` (0.3955), and the
+engine output is stored as prediction 33 (tools/ledger_dm2_32.py). The gap-leaf inside count is now 29. The gap-leaf rule text
+in rules.py and math_rule.jsonl was updated to name the current outside leaves (H0, |Vud|, sin²θ23; D/H stored and flagged).
+No tolerance, gate, freeze or engine file changed. Look-elsewhere caveat: the reading was chosen after the data were seen.
+See docs/PREDICTION_MAPPING.md.

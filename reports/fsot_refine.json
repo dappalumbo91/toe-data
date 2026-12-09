@@ -1,9 +1,9 @@
 {
  "title": "FSOT refinement candidates (report-only)",
- "status": "Every candidate is a proposal awaiting Damian's review. Nothing here changes the engine, lean_more.py, a freeze, a rule, a gate, a tolerance or a stored prediction.",
+ "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, a freeze, a rule, a gate, a tolerance or a stored prediction. The one adopted item (the Δm²32 reading) was applied separately with Damian's approval and is listed under Adopted.",
  "engine_sha256": "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170",
  "scored_leaves": 34,
- "sum_z2_baseline": 88.43679282031633,
+ "sum_z2_baseline": 77.39069323026034,
  "baseline": [
   {
    "observable_id": "m_e",
@@ -195,6 +195,13 @@
    "bar": "inside"
   },
   {
+   "observable_id": "dm2_3l",
+   "variant": "with_SK_NO",
+   "predicted": 0.0025193062921417906,
+   "z": 0.3955377210376374,
+   "bar": "inside"
+  },
+  {
    "observable_id": "delta_cp",
    "variant": "with_SK_NO",
    "predicted": 196.9005935694508,
@@ -227,13 +234,6 @@
    "variant": "with_SK_NO",
    "predicted": 0.5469460932484744,
    "z": 4.526240779322027,
-   "bar": "outside"
-  },
-  {
-   "observable_id": "dm2_3l",
-   "variant": "with_SK_NO",
-   "predicted": 0.002444059579688145,
-   "z": -3.347021015592767,
    "bar": "outside"
   },
   {
@@ -373,50 +373,11 @@
      "bar_after": "inside"
     }
    ],
-   "sum_z2_before": 88.43679282031633,
-   "sum_z2_after": 88.34653627596191,
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 77.30043668590592,
    "delta_sum_z2": -0.09025654435441766,
    "inside_broken": [],
    "outside_to_inside": [],
-   "verdict": "improves the total without breaking an inside leaf"
-  },
-  {
-   "id": "dm2-3l-definition",
-   "title": "Δm²3ℓ: read FSOT's atmospheric splitting as Δm²32 and add FSOT's own Δm²21",
-   "miss": [
-    "dm2_3l"
-   ],
-   "fsot_now": "Δm²_atm = (G_Catalan·SUCTION)³·(1+(POOF·SUCTION)²) = 2.444060e-03 eV², labelled dm2_31_abs in the engine and compared directly with NuFIT Δm²3ℓ (NO), which NuFIT defines as Δm²31.",
-   "missing_piece": "NuFIT's printed definition Δm²3ℓ ≡ Δm²31 (NO) and the identity Δm²31 = Δm²32 + Δm²21. If the engine's atmospheric expression is read as Δm²32 (the engine labels it dm2_31_abs; nothing printed fixes which splitting the expression is), then Δm²31 = Δm²32(FSOT) + Δm²21(FSOT). This is a re-labelling of an engine quantity, not new physics; it is a choice Damian has to make.",
-   "sources": [
-    "nufit60-dm2-3l-definition"
-   ],
-   "notes": [
-    "Δm²31 = 2.444060e-03 + 7.524671e-05 = 2.519306e-03 eV²",
-    "risk: choosing the label after seeing the data is a look-elsewhere choice; the engine docstring names it Δm²_31"
-   ],
-   "status": "proposal awaiting Damian's review",
-   "leaves": [
-    {
-     "observable_id": "dm2_3l",
-     "variant": "with_SK_NO",
-     "measurement_id": 395,
-     "measured": "+2.511 +0.021 −0.020 × 10^-3 eV^2",
-     "before": 0.002444059579688145,
-     "after": 0.0025193062921417906,
-     "z_before": -3.347021015592767,
-     "z_after": 0.3955377210376374,
-     "bar_before": "outside",
-     "bar_after": "inside"
-    }
-   ],
-   "sum_z2_before": 88.43679282031633,
-   "sum_z2_after": 77.39069323026034,
-   "delta_sum_z2": -11.046099590055988,
-   "inside_broken": [],
-   "outside_to_inside": [
-    "dm2_3l"
-   ],
    "verdict": "improves the total without breaking an inside leaf"
   },
   {
@@ -501,20 +462,21 @@
      "variant": "with_SK_IO",
      "measurement_id": 396,
      "measured": "−2.483 ± 0.020 × 10^-3 eV^2",
-     "before": 0.002444059579688145,
+     "before": 0.0025193062921417906,
      "after": -0.002444059579688145,
-     "z_before": -3.347021015592767,
+     "z_before": 0.3955377210376374,
      "z_after": 1.9470210155927545,
-     "bar_before": "outside",
+     "bar_before": "inside",
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 88.43679282031633,
+   "sum_z2_before": 77.39069323026034,
    "sum_z2_after": 70.47440015199979,
-   "delta_sum_z2": -17.96239266831654,
+   "delta_sum_z2": -6.916293078260551,
    "inside_broken": [
     "sin2_13",
-    "delta_cp"
+    "delta_cp",
+    "dm2_3l"
    ],
    "outside_to_inside": [
     "sin2_23"
@@ -564,8 +526,8 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 88.43679282031633,
-   "sum_z2_after": 387.10026062968535,
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 376.0541610396294,
    "delta_sum_z2": 298.663467809369,
    "inside_broken": [
     "m_W",
@@ -581,14 +543,15 @@
     "D_H"
    ],
    "fsot_now": "D/H = 1/(π⁴e⁶) = 2.54468e-05, a pure number with no baryon density, neutron lifetime or N_eff in it.",
-   "missing_piece": "Mainstream D/H is a BBN output that falls as η^−1.6. FSOT has no η leaf, but its Ω_m, H0 and ω_c leaves imply ω_b = Ω_m h² − ω_c (neutrino term omitted: it needs the absolute neutrino mass, which no source prints). η10 uses PDG's printed pair (24.5)/(24.6); D/H uses Fields et al.'s printed sensitivities around their printed reference point, with τn from toe-data #423 (PDG 2026) and Nν = 3.",
+   "missing_piece": "Mainstream D/H is a BBN output that falls as η^−1.6. FSOT has no η leaf, but its Ω_m, H0 and ω_c leaves imply ω_b = Ω_m h² − ω_c − ω_ν, with ω_ν the 0.06 eV neutrino Planck's Ω_m includes (ω_ν from Planck's printed best-fit column). η10 uses PDG's printed pair (24.5)/(24.6); D/H uses Fields et al.'s printed sensitivities around their printed reference point, with τn from toe-data #423 (PDG 2026) and Nν = 3.",
    "sources": [
     "fields2020-sensitivities",
-    "pdg2026-bbn-eq24.5-24.6"
+    "pdg2026-bbn-eq24.5-24.6",
+    "planck2018-vi-table1"
    ],
    "notes": [
-    "implied ω_b = 0.02714 vs Planck 0.02237 ± 0.00015 (toe-data #399): z = +31.8",
-    "implied η10 = 7.433; the sensitivities are log-derivatives at η10 = 6.129, so this is an extrapolation",
+    "implied ω_b = 0.02649 vs Planck 0.02237 ± 0.00015 (toe-data #399): z = +27.5",
+    "implied η10 = 7.256; the sensitivities are log-derivatives at η10 = 6.129, so this is an extrapolation",
     "this is an internal-consistency finding: FSOT's cosmology leaves and its D/H leaf do not agree through standard BBN"
    ],
    "status": "proposal awaiting Damian's review",
@@ -599,27 +562,380 @@
      "measurement_id": 419,
      "measured": "(25.08 ± 0.29) × 10^-6",
      "before": 2.5446825859417006e-05,
-     "after": 1.8794849319018035e-05,
+     "after": 1.9533281756823762e-05,
      "z_before": 1.2649167566103645,
-     "z_after": -21.672933382696435,
+     "z_after": -19.126614631642205,
      "bar_before": "outside",
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 88.43679282031633,
-   "sum_z2_after": 556.5528198299602,
-   "delta_sum_z2": 468.11602700964386,
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 441.61806609645635,
+   "delta_sum_z2": 364.227372866196,
    "inside_broken": [],
    "outside_to_inside": [],
    "verdict": "rejected: raises the total"
+  },
+  {
+   "id": "cosmo-h0-closure",
+   "title": "Cosmology closure A: derive H0 from FSOT's Ω_m, ω_c and the ω_b its D/H implies",
+   "miss": [
+    "H0"
+   ],
+   "fsot_now": "FSOT's leaves Ω_m = C_eff·C_factor·ln π, ω_c = (1−S_chem)·φ·A_in and H0 = 100·(1+S_cosm·A_bleed/A_in) are independent closed forms; D/H = 1/(π⁴e⁶) is a fourth. Planck's definitions tie them: Ω_m h² = ω_b + ω_c + ω_ν.",
+   "missing_piece": "Planck's definition Ω_m h² = ω_b + ω_c + ω_ν, with ω_ν for Planck's 0.06 eV neutrino and ω_b from FSOT's own D/H through standard BBN. H0 becomes an output of the other leaves instead of a separate closed form.",
+   "sources": [
+    "planck2018-vi-table1",
+    "fields2020-sensitivities",
+    "pdg2026-bbn-eq24.5-24.6"
+   ],
+   "notes": [
+    "η10 from FSOT D/H = 6.1488; ω_b = 0.02245; ω_ν = 0.000647; H0 = 67.5019"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "H0",
+     "variant": "planck_2018_lcdm",
+     "measurement_id": 408,
+     "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 67.50189624216297,
+     "z_before": 2.0092510441234563,
+     "z_after": 0.26277081882031755,
+     "bar_before": "outside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "H0",
+     "variant": "h0dn_2026_local",
+     "measurement_id": 409,
+     "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+     "before": 68.44499556382667,
+     "after": 67.50189624216297,
+     "z_before": -6.240746217497943,
+     "z_after": -7.4050663677000355,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 89.31074653399995,
+   "delta_sum_z2": 11.920053303739607,
+   "inside_broken": [],
+   "outside_to_inside": [
+    "H0"
+   ],
+   "verdict": "rejected: raises the total"
+  },
+  {
+   "id": "cosmo-omega-m-closure",
+   "title": "Cosmology closure B: derive Ω_m from FSOT's H0, ω_c and the ω_b its D/H implies",
+   "miss": [
+    "Omega_m"
+   ],
+   "fsot_now": "FSOT's leaves Ω_m = C_eff·C_factor·ln π, ω_c = (1−S_chem)·φ·A_in and H0 = 100·(1+S_cosm·A_bleed/A_in) are independent closed forms; D/H = 1/(π⁴e⁶) is a fourth. Planck's definitions tie them: Ω_m h² = ω_b + ω_c + ω_ν.",
+   "missing_piece": "The same definition solved for Ω_m. Ω_Λ is left as its own leaf (a flat-universe 1 − Ω_m would be a second change).",
+   "sources": [
+    "planck2018-vi-table1",
+    "fields2020-sensitivities",
+    "pdg2026-bbn-eq24.5-24.6"
+   ],
+   "notes": [
+    "ω_b = 0.02245; Ω_m = 0.30670"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "Omega_m",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 405,
+     "measured": "0.3153 ± 0.0073",
+     "before": 0.31532918824500666,
+     "after": 0.3066992539623519,
+     "z_before": 0.003998389726936905,
+     "z_after": -1.1781843887189176,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 78.7787956969609,
+   "delta_sum_z2": 1.388102466700559,
+   "inside_broken": [
+    "Omega_m"
+   ],
+   "outside_to_inside": [],
+   "verdict": "rejected: breaks an inside leaf"
+  },
+  {
+   "id": "cosmo-omega-c-closure",
+   "title": "Cosmology closure C: derive ω_c from FSOT's H0, Ω_m and the ω_b its D/H implies",
+   "miss": [
+    "omega_c"
+   ],
+   "fsot_now": "FSOT's leaves Ω_m = C_eff·C_factor·ln π, ω_c = (1−S_chem)·φ·A_in and H0 = 100·(1+S_cosm·A_bleed/A_in) are independent closed forms; D/H = 1/(π⁴e⁶) is a fourth. Planck's definitions tie them: Ω_m h² = ω_b + ω_c + ω_ν.",
+   "missing_piece": "The same definition solved for ω_c.",
+   "sources": [
+    "planck2018-vi-table1",
+    "fields2020-sensitivities",
+    "pdg2026-bbn-eq24.5-24.6"
+   ],
+   "notes": [
+    "ω_b = 0.02245; ω_c = 0.12463"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "omega_c",
+     "variant": "ttteee_lowE_lensing",
+     "measurement_id": 400,
+     "measured": "0.1200 ± 0.0012",
+     "before": 0.12058582009653829,
+     "after": 0.12462870044132203,
+     "z_before": 0.48818341378191005,
+     "z_after": 3.857250367768362,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 77.39069323026034,
+   "sum_z2_after": 92.03075058441775,
+   "delta_sum_z2": 14.640057354157406,
+   "inside_broken": [
+    "omega_c"
+   ],
+   "outside_to_inside": [],
+   "verdict": "rejected: breaks an inside leaf"
   }
  ],
  "combined_improving": {
   "ids": [
-   "ckm-exact",
-   "dm2-3l-definition"
+   "ckm-exact"
   ],
   "sum_z2_after": 77.30043668590592
+ },
+ "adopted": [
+  {
+   "id": "dm2-3l-definition",
+   "title": "Δm²3ℓ: read FSOT's atmospheric splitting as Δm²32 and add FSOT's own Δm²21",
+   "leaf": "dm2_3l",
+   "variant": "with_SK_NO",
+   "measured": "+2.511 +0.021 −0.020 × 10^-3 eV^2",
+   "engine_value": 0.002444059579688145,
+   "z_engine_value": -3.347021015592767,
+   "stored_value": 0.0025193062921417906,
+   "z_stored": 0.3955377210376374,
+   "notes": [
+    "Δm²31 = 2.444060e-03 + 7.524671e-05 = 2.519306e-03 eV²",
+    "risk: choosing the label after seeing the data is a look-elsewhere choice; the engine docstring names it Δm²_31"
+   ],
+   "approved": "Approved by Damian Dec 9, 2026 (2:42 PM EST); look-elsewhere caveat: the reading was chosen after the data were seen"
+  }
+ ],
+ "cosmology_dh_diagnosis": {
+  "omega_nu_planck_base": 0.0006469999999999948,
+  "fsot_Omega_m_h2": 0.14772281404907547,
+  "z_Omega_m_h2_vs_planck": 4.29346731734135,
+  "omega_b_from_Omega_m_h2_minus_omega_c_no_nu": 0.027136993952537186,
+  "omega_b_from_Omega_m_h2_minus_omega_c_minus_nu": 0.02648999395253719,
+  "z_omega_b_cosmo": 27.46662635024794,
+  "omega_b_if_h_were_planck": 0.021843687177018747,
+  "z_omega_b_if_h_were_planck": -3.5087521532083574,
+  "eta10_from_fsot_dh": 6.14877851205582,
+  "omega_b_from_fsot_dh": 0.02244711360775345,
+  "z_omega_b_from_dh": 0.514090718356323,
+  "share_of_h": 0.03221483265518588
+ },
+ "w_a": {
+  "fsot_values": {
+   "engine (pinned AEB2AD, -gamma*e*phi/pi)": -0.808109771581081,
+   "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -1.020856
+  },
+  "rows": [
+   {
+    "model": "w0waCDM",
+    "dataset": "CMB",
+    "printed": "< −0.504",
+    "kind": "upper68",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": "below the 68% upper limit",
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": "below the 68% upper limit"
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI",
+    "printed": "< −1.34",
+    "kind": "upper68",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": "above the 68% upper limit",
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": "above the 68% upper limit"
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+Pantheon+",
+    "printed": "−0.17 ± 0.46",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": -1.3871951556110456,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -1.8496869565217389
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+Union3",
+    "printed": "−0.99 ± 0.57",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.3191056638928404,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -0.054133333333333325
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+DESY5",
+    "printed": "−0.72 ± 0.47",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": -0.18746759910868302,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -0.6401191489361703
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+(θ∗, ωb, ωbc)CMB",
+    "printed": "−1.72 ± 0.64",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 1.424828481904561,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 1.0924125
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+CMB (no lensing)",
+    "printed": "−1.70 ± 0.60",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 1.4864837140315317,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 1.1319066666666666
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+CMB",
+    "printed": "−1.75 ± 0.58",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 1.6239486696877916,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 1.257144827586207
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+CMB+Pantheon+",
+    "printed": "−0.62 +0.22 −0.19",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": -0.9900514293741105,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -2.1097684210526313
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+CMB+Union3",
+    "printed": "−1.09 +0.31 −0.27",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.9093233174803842,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 0.2230451612903229
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+CMB+DESY5",
+    "printed": "−0.86 +0.23 −0.20",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.22560968877790866,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -0.80428
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+DESY3 (3×2pt)+Pantheon+",
+    "printed": "−0.46 +0.33 −0.29",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": -1.2003785226933827,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -1.9339862068965519
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+DESY3 (3×2pt)+Union3",
+    "printed": "−1.09 +0.48 −0.39",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.5872713092060815,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 0.1440500000000002
+    }
+   },
+   {
+    "model": "w0waCDM",
+    "dataset": "DESI+DESY3 (3×2pt)+DESY5",
+    "printed": "−0.82 +0.38 −0.32",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.03129007478662883,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -0.6276750000000001
+    }
+   },
+   {
+    "model": "w0waCDM+ΩK",
+    "dataset": "DESI",
+    "printed": "< −1.43",
+    "kind": "upper68",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": "above the 68% upper limit",
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": "above the 68% upper limit"
+    }
+   },
+   {
+    "model": "w0waCDM+ΩK",
+    "dataset": "DESI+CMB+Pantheon+",
+    "printed": "−0.54 ± 0.22",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": -1.2186807799140043,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -2.1857090909090906
+    }
+   },
+   {
+    "model": "w0waCDM+ΩK",
+    "dataset": "DESI+CMB+Union3",
+    "printed": "−1.03 +0.33 −0.29",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.6723946315724819,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": 0.02770909090909103
+    }
+   },
+   {
+    "model": "w0waCDM+ΩK",
+    "dataset": "DESI+CMB+DESY5",
+    "printed": "−0.81 ± 0.24",
+    "kind": "two_sided",
+    "z": {
+     "engine (pinned AEB2AD, -gamma*e*phi/pi)": 0.007875951745496084,
+     "Lean freeze closure (data/contested_observables_closure.json computed, FSOT-2.1-Lean@981ca9f)": -0.8785666666666664
+    }
+   }
+  ],
+  "stored_freeze": "The Lean freeze stores sigma_equivalent 1.0 for w_a against 'measured -1.018' (reference DESI_DR2); -1.018 is not a value printed in DESI DR2 Table V. The freeze and its gate are not changed.",
+  "ledger_status": "Ledger: the rows are not in data/ledger yet, because the source label (68pct and 68% upper limit) needs a label-mapping row for desi-dr2, which needs Damian's approval; see tools/ledger_desi_wa.py"
  },
  "stopped": [
   {
@@ -656,13 +972,6 @@
    "fsot_now": "H0 = 100·(1 + S_cosm·A_bleed/A_in) = one number scored against both Planck and H0DN.",
    "considered": "A published correction mapping an early-universe H0 to the local distance-ladder value.",
    "why_stopped": "None exists in mainstream physics: the 6.3σ separation between the two dial rows is the open Hubble tension (failure h0-dial-bars). One number cannot sit inside both bars, and a value chosen to minimise the two z² would be a fit, not a derivation. Branch stopped; see the non-dial rows below."
-  },
-  {
-   "id": "w_a",
-   "miss": "w_a",
-   "fsot_now": "Lean freeze: w_a computed −1.020856, measured −1.018, sigma_equivalent 1.0 (data/contested_observables_closure.json).",
-   "considered": "Scoring w_a against a toe-data measurement.",
-   "why_stopped": "toe-data holds no w_a measurement, and the freeze's sigma_equivalent 1.0 is a stored number, not a z computed from a printed uncertainty. Without a sourced DESI w_a record (value, uncertainty, data combination) there is nothing to refine against. Needs a ledger row first."
   },
   {
    "id": "m_H",
@@ -774,7 +1083,28 @@
    "doi": "10.1016/j.nuclphysb.2003.09.050",
    "printed": null,
    "summary": "(paraphrase, not a print) the running of the mixing angles depends on the absolute neutrino masses and on the scale the boundary condition is set at; not used numerically here"
+  },
+  "planck2018-vi-table1": {
+   "short": "Planck 2018 VI, Table 1",
+   "cite": "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', A&A 641, A6 (2020), arXiv:1807.06209v4, Table 1 and eq. (22)",
+   "url": "https://arxiv.org/pdf/1807.06209v4",
+   "sha256": "8e172730faf07c9f4ff3fdcc7043f76ed67df6f76066d47df30d693025b6ce77",
+   "doi": "10.1051/0004-6361/201833910",
+   "printed": "Table 1, Plik best fit: Ωb h² 0.022383, Ωc h² 0.12011, Ωm h² 0.14314; Plik marginalized: Ωm h² 0.1430 ± 0.0011 (also eq. 22). 'Note that Ωm includes the contribution from one neutrino with a mass of 0.06 eV.'",
+   "wb_bf": 0.022383,
+   "wc_bf": 0.12011,
+   "wm_bf": 0.14314,
+   "wm": 0.143,
+   "wm_unc": 0.0011
+  },
+  "desi-dr2-table5": {
+   "short": "DESI DR2 Results II, Table V",
+   "cite": "DESI Collaboration, 'DESI DR2 Results II', Phys. Rev. D 112, 083515 (2025), arXiv:2503.14738v3, Table V (w_a column), CC BY 4.0",
+   "url": "https://arxiv.org/pdf/2503.14738v3",
+   "sha256": "1e82f26e4cc3901b16168cd147f252bfa804f9c3caad3f4f7e3532640d237841",
+   "doi": null,
+   "printed": "marginalized posterior means and 68% credible intervals, or 68% upper limits (Table V caption); rows in vendor/desi-dr2/desi_dr2_table5_wa.tsv"
   }
  },
- "unified_form": "No single physical correction emerged. The candidates that lower the total are both definition maps: they evaluate the measured quantity's exact published definition (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 with Δm²31 = Δm²32 + Δm²21) on FSOT's existing seeds instead of a truncated or differently labelled stand-in. That can be written as one layer, prediction = O_measured(FSOT seeds), where O is the observable's printed definition, and it adds no parameter. It is bookkeeping, not new physics, and it does not touch the real misses: H0 (an open tension), sin²θ23 (octant; running needs an unprinted absolute mass), D/H (FSOT's own cosmology leaves imply a baryon density far from Planck's, so the mainstream BBN chain makes D/H worse), V_ud (bounded by the row-1 theorem) and w_a (no toe-data measurement)."
+ "unified_form": "No single physical correction emerged. What works is a definition map: evaluate the measured quantity's exact published definition on FSOT's existing seeds (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 = Δm²32 + Δm²21, now adopted; Planck's Ω_m h² = ω_b + ω_c + ω_ν for the cosmology leaves). Written as one layer, prediction = O_measured(FSOT seeds), it adds no parameter. It is bookkeeping, not new physics. Applied to cosmology it exposes that FSOT's H0, Ω_m and ω_c cannot all be independent leaves; it does not resolve H0 (an open tension), sin²θ23 (octant), or V_ud (row-1 theorem)."
 }

@@ -1,0 +1,19 @@
+model	dataset	wa_printed	kind
+w0waCDM	CMB	< −0.504	upper68
+w0waCDM	DESI	< −1.34	upper68
+w0waCDM	DESI+Pantheon+	−0.17 ± 0.46	two_sided
+w0waCDM	DESI+Union3	−0.99 ± 0.57	two_sided
+w0waCDM	DESI+DESY5	−0.72 ± 0.47	two_sided
+w0waCDM	DESI+(θ∗, ωb, ωbc)CMB	−1.72 ± 0.64	two_sided
+w0waCDM	DESI+CMB (no lensing)	−1.70 ± 0.60	two_sided
+w0waCDM	DESI+CMB	−1.75 ± 0.58	two_sided
+w0waCDM	DESI+CMB+Pantheon+	−0.62 +0.22 −0.19	two_sided
+w0waCDM	DESI+CMB+Union3	−1.09 +0.31 −0.27	two_sided
+w0waCDM	DESI+CMB+DESY5	−0.86 +0.23 −0.20	two_sided
+w0waCDM	DESI+DESY3 (3×2pt)+Pantheon+	−0.46 +0.33 −0.29	two_sided
+w0waCDM	DESI+DESY3 (3×2pt)+Union3	−1.09 +0.48 −0.39	two_sided
+w0waCDM	DESI+DESY3 (3×2pt)+DESY5	−0.82 +0.38 −0.32	two_sided
+w0waCDM+ΩK	DESI	< −1.43	upper68
+w0waCDM+ΩK	DESI+CMB+Pantheon+	−0.54 ± 0.22	two_sided
+w0waCDM+ΩK	DESI+CMB+Union3	−1.03 +0.33 −0.29	two_sided
+w0waCDM+ΩK	DESI+CMB+DESY5	−0.81 ± 0.24	two_sided

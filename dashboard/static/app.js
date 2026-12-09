@@ -24,13 +24,14 @@ const state = {
   flyText: "",
 };
 
+// The outside leaves of lean_more.py. V_cd moved inside (Damian, Dec 9, 2026); Delta m^2_3l moved inside under the
+// Delta m^2_32 reading (Damian, Dec 9, 2026); D/H is stored and flagged outside.
 const WALK = [
   ["H0", "planck_2018_lcdm"],
   ["H0", "h0dn_2026_local"],
   ["Vud", "pdg_2026_magnitude"],
-  ["Vcd", "pdg_2026_magnitude"],
   ["sin2_23", "with_SK_NO"],
-  ["dm2_3l", "with_SK_NO"],
+  ["D_H", "pdg_2026_recommended"],
 ];
 
 const view = document.getElementById("view");

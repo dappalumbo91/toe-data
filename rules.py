@@ -96,7 +96,7 @@ RULES: tuple[tuple[int, str, str, str], ...] = (
         14,
         "gap-leaf",
         "Replay of the later inside leaves",
-        "Later hub leaves are stored only when |z| <= 1 on one use_for_dial measurement. The closer of two inside leaves is the one stored. A miss stays a hypothesis note. The stored values must equal a fresh replay of the pinned engine. H0, |Vud|, |Vcd|, sin^2 theta_23, and Delta m^2_3l are outside and are not predictions. This replay does not clear a not_derived row. The hub's confirmed held-out count stays 0.",
+        "Later hub leaves are stored only when |z| <= 1 on one use_for_dial measurement. The closer of two inside leaves is the one stored. A miss stays a hypothesis note. The stored values must equal a fresh replay of the pinned engine. H0, |Vud|, and sin^2 theta_23 are outside and are not predictions. D/H is stored and flagged outside (Damian, Dec 9, 2026). Delta m^2_3l is the engine's atmospheric splitting read as Delta m^2_32 plus the engine's Delta m^2_21 (Damian, Dec 9, 2026; the reading was chosen after the data were seen). This replay does not clear a not_derived row. The hub's confirmed held-out count stays 0.",
     ),
 )
 
