@@ -47,6 +47,8 @@ PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.
 
 Records imported from procedural-generated-intelligence already carry PGI labels, so their mapped label is the same label. Records with no label wording in their source (most FSOT-2.1-Cpp rows, whose files give sigma columns only; all SolCascade and FSOT-2.1-Lean rows) stay unmapped.
 
+**Li-7 lower bound (approved by Damian, 2026-12-09, 3:33 PM EST).** Ledger row #5555 (`Li7_H`, variant `pdg_2026_lower_bound`, `limit_kind = lower`) stores PDG 2026 review 24 eq. (24.4) as a lower bound, per the review's own text: "Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement." Its source label is `1sigma` from `pdg-2026`, so row 6 (no `when` condition) already maps it to `standard uncertainty`; no new mapping row was needed, and a second pdg-2026/1sigma row with `when: {limit: true}` would make two rows match. The two-sided row #422 is kept.
+
 ## Proposal as reviewed (unchanged text below)
 
 

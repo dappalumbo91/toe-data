@@ -168,3 +168,22 @@ SOURCES = {
                  ["superallowed, PDG 2018 (quoted in the text)", 0.97420, 0.00021]],
     },
 }
+
+CORRECTION_LIGHT_SOURCES = {
+    "tdcosmo-2025": {"short": "TDCOSMO 2025", "cite": "TDCOSMO Collaboration (S. Birrer et al.), 'TDCOSMO 2025: Cosmological constraints from strong lensing time delays', arXiv:2506.03023 (A&A, 2025)",
+                     "url": "https://arxiv.org/pdf/2506.03023", "sha256": "e94a728864f3afe9cc7672b97918ff366863a55df183ba116c3ceff526a7f5c7", "doi": "10.48550/arXiv.2506.03023"},
+    "h0licow-xiii-2020": {"short": "H0LiCOW XIII", "cite": "K. C. Wong et al., 'H0LiCOW XIII. A 2.4% measurement of H0 from lensed quasars', MNRAS 498, 1420 (2020), arXiv:1907.04869",
+                          "url": "https://arxiv.org/pdf/1907.04869", "sha256": "879f65dc8d29b1dd11b46ed7f15f8fbffb498d4d8695826876a64396660f4623", "doi": "10.1093/mnras/stz3094"},
+    "mcp-2020": {"short": "Megamaser Cosmology Project XIII", "cite": "D. W. Pesce et al., 'The Megamaser Cosmology Project. XIII. Combined Hubble Constant Constraints', ApJL 891, L1 (2020), arXiv:2001.09213",
+                 "url": "https://arxiv.org/pdf/2001.09213", "sha256": "c9f2d2b626fee60d77928856d217a2cbe546f06c69cd9e7ac804f4ab652e731a", "doi": "10.3847/2041-8213/ab75f0"},
+    "gw170817-h0-2017": {"short": "GW170817 standard siren", "cite": "B. P. Abbott et al. (LIGO, Virgo, 1M2H, DES, DLT40, LCO, VINROUGE, MASTER), 'A gravitational-wave standard siren measurement of the Hubble constant', Nature 551, 85 (2017), arXiv:1710.05835",
+                         "url": "https://arxiv.org/pdf/1710.05835", "sha256": "092484465d79492675bdc69e7dbcc9ea1511cfb8b1e4eddf18dc78f9b31c92ed", "doi": "10.1038/nature24471"},
+    "gwtc3-cosmo-2023": {"short": "GWTC-3 cosmology", "cite": "R. Abbott et al. (LIGO, Virgo, KAGRA), 'Constraints on the cosmic expansion history from GWTC-3', ApJ 949, 76 (2023), arXiv:2111.03604",
+                         "url": "https://arxiv.org/pdf/2111.03604", "sha256": "0ec97718466f7de040acbafc7796528a536597f20de3474c6dc787db92df1f86", "doi": "10.3847/1538-4357/ac74bb"},
+    "howk-2012": {"short": "Howk et al. 2012", "cite": "J. C. Howk, N. Lehner, B. D. Fields, G. J. Mathews, 'Observation of interstellar lithium in the low-metallicity Small Magellanic Cloud', Nature 489, 121 (2012), arXiv:1207.3081",
+                  "url": "https://arxiv.org/pdf/1207.3081", "sha256": "c8c9ac6a497eadab3393fd081a1c9ad01024b142937d37b5a797c5c2fae68762", "doi": "10.1038/nature11407"},
+    "molaro-2024": {"short": "Molaro et al. 2024", "cite": "P. Molaro et al., 'Extragalactic 85Rb/87Rb and 6Li/7Li ratios in the Small Magellanic Cloud', A&A (2024), arXiv:2407.10818",
+                    "url": "https://arxiv.org/pdf/2407.10818", "sha256": "c0dc4257f0d8265ea06be63cbd90221004513eaf7c416aff55f4d02aa54ae017", "doi": "10.48550/arXiv.2407.10818"},
+    "h0dn-2026-tdcosmo-quote": {"short": "H0DN 2026, Sec. 4", "cite": "H0DN Collaboration, A&A 708, A166 (2026), arXiv:2510.23823, Sec. 4: 'We also find great agreement with the recent TDCOSMO results ... H0 = 71.6+3.9−3.3 ... compatible at ∼0.5σ'",
+                                "url": "https://arxiv.org/pdf/2510.23823", "sha256": "5fcd0469c8c396abd4a1b25630bd467dcb067b1b19345f0ffa5f463c4b7c7feb", "doi": "10.1051/0004-6361/202557993"},
+}

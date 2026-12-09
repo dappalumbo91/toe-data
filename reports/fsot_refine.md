@@ -350,7 +350,7 @@ FSOT's |V_ud| is inside 1σ of both neutron-decay determinations PDG 2026 prints
 
 Status: report-only; no candidate mechanism emerged from FSOT's structure without a new parameter, so nothing is scored into the total. Runs: PRyMordial commit `725d8a8db3ad` (A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), arXiv:2307.07061); base: FSOT eta leaf Poof^11/(pi*gamma) = 6.139749535425554e-10, N_eff 3.045134 (DeltaNeff 0.0007456832), tau_n 878.4 s, PRIMAT key rates, full network. Two print lines added after the verbose 'YBe7 =' print in PRyM/PRyM_main.py (YLi6 and YHe3 at the end of BBN) so Li-6 and the 7Be share can be read; no physics changed. Rate shifts: p_<reaction> = shift of the key rate in units of its own tabulated log-normal sigma (rate = median * expsigma^p), NP_nuclear_flag True.
 
-Measured: Li-7/H (1.45 ± 0.25) × 10^-10, D/H (25.08 ± 0.29) × 10^-6, Y_p 0.245 ± 0.003. PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.' toe-data stores it two-sided (#422); a lower-limit variant row would need Damian's approval.
+Measured: Li-7/H (1.45 ± 0.25) × 10^-10, D/H (25.08 ± 0.29) × 10^-6, Y_p 0.245 ± 0.003. PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.' toe-data stores it two-sided (#422) and, approved by Damian on Dec 9, 2026, also as a lower bound (#5555; see the lower-bound section).
 
 ### How the miss behaves
 
@@ -422,6 +422,66 @@ No class yields a parameter-free mechanism from FSOT's structure; nothing is sco
 ### Black holes and lithium
 
 Damian's black-hole/expansion hypothesis acts when black holes exist, long after BBN (t ≈ 1-1000 s). It cannot change η, the BBN expansion rate or the nuclear rates, so it does not reach lithium. If any extra energy did speed up expansion during BBN, Li-7 falls only 9.1% per unit of N_eff; matching the measured Li would need ΔN_eff ≈ +15, which drives Y_p to about 0.44 (z ≈ +66, linear extrapolation). The connection is structural only: Li-7, H0 and V_ud are each a theory-clean early value against a late measurement that leans on an environment-dependent correction. That shared shape is a lead, not evidence; it is not forced into a mechanism here.
+
+## Li-7 as a lower bound (approved by Damian, 2026-12-09)
+
+New ledger row #5555 (variant pdg_2026_lower_bound, limit_kind = lower, printed (1.45 ± 0.25) × 10^-10) sits beside the two-sided row #422, which is kept. PDG 2026 review 24, eq. (24.4): "Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement." Label: label-mapping row 6 (pdg-2026, 1sigma, no condition) already maps it to 'standard uncertainty'; no new mapping row needed. Scoring is one-sided: at or above 1.45 × 10⁻¹⁰ is consistent (z = 0); below scores against the printed 0.25 × 10⁻¹⁰.
+
+| prediction | Li-7/H | z (two-sided #422) | z (lower bound #5555) | total z² if added, two-sided | total z² if added, lower bound |
+|---|---:|---:|---:|---:|---:|
+| FSOT η, PRIMAT rates | 5.497e-10 | +16.19 | +0.00 | 339.44 | 77.39 |
+| FSOT η, NACRE II rates | 5.203e-10 | +15.01 | +0.00 | 302.73 | 77.39 |
+| Planck η (mainstream reference) | 5.467e-10 | +16.07 | +0.00 | 335.53 | 77.39 |
+
+Total z² now: 77.3907. The engine's total z² (34 scored leaves) has no Li-7 leaf: FSOT stores no Li prediction (its Li-7 comes from the η leaf run through standard BBN), and the residual replay selects only rows with limit_kind IS NULL. The total is therefore 77.3907 under either treatment. The 'if added' columns show what each row would contribute if a Li-7 leaf were scored; whether to add one, and with which row, is Damian's decision and is not made here.
+
+## Correction-light measurements and the shared-shape test (Dec 9, 2026)
+
+Status: report-only; staged rows await mapping approval. None of these rows is in the ledger: each new source needs a source row and a label-mapping row that Damian has not approved (proposed rows below). Values are as printed; z uses the printed uncertainty on the prediction's side.
+
+| observable | route | printed | source label | FSOT | z | correction-light? |
+|---|---|---|---|---:|---:|---|
+| H0 | lensing time delays (no distance ladder; uses Pantheon+ for Ω_m shape only) | H0 = 71.6+3.9−3.3 km s−1 Mpc−1 | 68pct (abstract; table note: 'Reported values are medians, with errors corresponding to the 16th and 84th percentiles') | 68.445 | -0.96 | yes (staged; tdcosmo-2025) |
+| H0 | lensing time delays, flat ΛCDM, six lenses (superseded in method by TDCOSMO 2025, which relaxes the mass-profile assumption) | H0 = 73.3+1.7−1.8 km s−1 Mpc−1 | 68pct (abstract; 'constraints given are medians and 16th and 84th percentiles') | 68.445 | -2.70 | yes (staged; h0licow-xiii-2020) |
+| H0 | megamaser geometric distances, no peculiar-velocity corrections in the fiducial value (also a node in the H0DN network) | H0 = 73.9 ± 3.0 km s−1 Mpc−1 | 68pct (abstract and Sec. 3; 'we quote the posterior median and 1σ confidence interval (i.e., 16th to 84th percentile)') | 68.445 | -1.82 | yes (staged; mcp-2020) |
+| H0 | bright standard siren (one event) | H0 = 70.0+12.0−8.0 km s−1 Mpc−1 | 68.3pct_credible (main text: 'The maximum a posteriori value and minimal 68.3% credible interval') | 68.445 | -0.19 | yes (staged; gw170817-h0-2017) |
+| H0 | spectral + bright sirens | H0 = 68+12−8 km s−1 Mpc−1 (68% credible interval) | 68pct_credible (abstract (BBH mass-spectrum sirens combined with GW170817; not independent of the GW170817 row)) | 68.445 | +0.04 | yes (staged; gwtc3-cosmo-2023) |
+| H0 | dark sirens (galaxy catalog) | H0 = 68+8−6 km s−1 Mpc−1 | 68pct_credible (abstract (GLADE+ dark sirens with GW170817, fixed BBH population; the abstract's 68% credible label is printed with the preceding value)) | 68.445 | +0.06 | yes (staged; gwtc3-cosmo-2023) |
+| Vud | neutron decay (no nuclear-structure corrections δ_NS, δ_C) | \|Vud^n,PDG\| = 0.97441(28)τn(82)λ(13)ΔR(88)TOT | TOT (PDG 2026 review 67, eq. (67.7); the TOT component as printed, components not combined) | 0.974324 | -0.10 | yes (staged; pdg-2026) |
+| Vud | neutron decay (no nuclear-structure corrections) | \|Vud^n,best\| = 0.97413(20)τn(35)λ(13)ΔR(42)TOT | TOT (PDG 2026 review 67, eq. (67.8); single best τn and λ) | 0.974324 | +0.46 | yes (staged; pdg-2026) |
+| Li7_H | SMC interstellar gas, no stellar depletion; needs ionization/dust corrections; [Fe/H] ≈ −0.6, so it includes post-BBN Li | (7Li/H)SMC = (4.8 ± 1.8) × 10−10 [A(7Li)SMC = 2.68 ± 0.16] | 1sigma (main text; Fig. 2 caption: '(All uncertainties are 1σ.)') | 5.497e-10 | +0.39 | yes (staged; howk-2012) |
+| A_Li7 | same SMC sightline (Sk 143), ESPRESSO, [Zn/H] = −1.28 ± 0.09, Li/K scaling; no stellar depletion | A(7Li)SK143 = 2.16 (±0.12) [abstract: A(7Li) ≈ 2.2] | unlabeled (eq. (4); no level printed) | 2.74013 | +4.83 | yes (staged; molaro-2024) |
+| H0 | Cepheid/TRGB/SN-Ia ladder network (H0DN) | #409 73.50 ± 0.81 km s^-1 Mpc^-1 | ledger | 68.445 | -6.24 | no (ledger dial row) |
+| Vud | superallowed 0+→0+ average (needs δ_NS, δ_C) | #356 0.97367 ± 0.00032 | ledger | 0.974324 | +2.04 | no (ledger dial row) |
+| Li7_H | Spite-plateau stars (stellar atmosphere models; depletion unknown) | #422 (1.45 ± 0.25) × 10^-10 | ledger | 5.497e-10 | +16.19 | no (ledger dial row) |
+
+FSOT's Li-7 is the η leaf through standard BBN (PRyMordial, PRIMAT rates); on the A(Li) scale it is 2.740. The H0DN paper also quotes the TDCOSMO 2025 value and calls it compatible at about 0.5σ.
+
+| observable | correction-dependent z | correction-light z values | all closer by z | all closer by central value |
+|---|---:|---|---|---|
+| H0 | -6.24 | tdcosmo2025 -0.96, h0licow2020 -2.70, mcp2020 -1.82, gw170817 -0.19, gwtc3_spectral_plus_170817 +0.04, gwtc3_galaxy_catalog +0.06 | yes | no |
+| Vud | +2.04 | vud_n_pdg -0.10, vud_n_best +0.46 | yes | yes |
+| Li7_H | +16.19 | howk2012 +0.39, molaro2024 +4.83 | yes | no |
+
+- H0: every correction-light route has a smaller |z| than the H0DN ladder row (z −6.24), but mostly because its error bars are 4–15× wider. By central value, H0LiCOW (73.3) and the masers (73.9) sit as far from FSOT's 68.445 as the ladder's 73.50 or farther; TDCOSMO 2025 (71.6) is closer (3.2 vs 5.1 km/s/Mpc) but still above FSOT; only the siren results (70.0, 68, 68) sit near FSOT, and they are ±6–12 wide. So the H0 part of the pattern is not established.
+- V_ud: both neutron-decay values (0.97441, 0.97413) sit closer to FSOT's 0.974324 than the superallowed average (0.97367) by central value and by z (−0.10 and +0.46 against +2.04). This is the one case that fits the pattern; the neutron values carry 1.3–2.8× the superallowed row's printed uncertainty.
+- Li: the two correction-light interstellar values disagree with each other. Howk 2012 (2.68 ± 0.16) sits on FSOT's 2.74 (z +0.39); Molaro 2024, on the same SMC sightline with ESPRESSO and a lower metallicity, finds 2.16 (±0.12), equal to the stellar plateau and 4.8σ below FSOT. Molaro's own conclusion is that stellar depletion is probably not the solution. Split result.
+- Overall: FSOT does not consistently sit closer to correction-light measurements across H0, V_ud and Li. One of three fits (V_ud); H0 fits only by precision, not by central value; Li is split by the two correction-light measurements themselves.
+
+### Mapping rows awaiting Damian's approval (not added)
+
+| row | source | source label | proposed mapped label | basis |
+|---|---|---|---|---|
+| 34 | tdcosmo-2025 | 68pct | 68% interval | PROPOSED: medians with 16th and 84th percentiles as printed |
+| 35 | h0licow-xiii-2020 | 68pct | 68% interval | PROPOSED: medians with 16th and 84th percentiles as printed |
+| 36 | mcp-2020 | 68pct | 68% interval | PROPOSED: posterior median and 1σ confidence interval (16th to 84th percentile) as printed |
+| 37 | gw170817-h0-2017 | 68.3pct_credible | 68.3% credible interval | PROPOSED: maximum a posteriori and minimal 68.3% credible interval as printed |
+| 38 | gwtc3-cosmo-2023 | 68pct_credible | 68% interval | PROPOSED: '68% credible interval' as printed |
+| 39 | howk-2012 | 1sigma | standard uncertainty | PROPOSED: '(All uncertainties are 1σ.)' as printed |
+| 40 | molaro-2024 | unlabeled | uncertainty as printed, level not stated | PROPOSED: eq. (4) prints (±0.12) with no level |
+| 41 | pdg-2026 | TOT | standard uncertainty | PROPOSED: PDG review 67 labels the total 'TOT'; PDG errors are standard (1σ) uncertainties |
+
+Source rows also needed in data/ledger/source.jsonl: tdcosmo-2025, h0licow-xiii-2020, mcp-2020, gw170817-h0-2017, gwtc3-cosmo-2023, howk-2012, molaro-2024. The two neutron-decay V_ud rows use the existing pdg-2026 source but the new label TOT.
 
 
 ## w_a against DESI DR2 Table V

@@ -62,6 +62,29 @@ class FsotRefine(unittest.TestCase):
         js = json.loads((ROOT / "vendor/bbn-prymordial/li_grid.json").read_text(encoding="utf-8"))
         self.assertEqual(js["commit"], "725d8a8db3ad5ea2630580d825c9d0d69ed76533")
 
+    def test_li_lower_bound_and_correction_light(self):
+        cl = self.d["correction_light"]
+        lb = cl["li_bound"]
+        self.assertEqual(lb["row_lower_bound"]["limit_kind"], "lower")
+        self.assertEqual(lb["row_lower_bound"]["printed"], lb["row_two_sided"]["printed"])
+        self.assertEqual(lb["row_lower_bound"]["label_pgi"], "standard uncertainty")
+        base = next(r for r in lb["rows"] if r["config"] == "base")
+        self.assertEqual(base["z_lower_bound"], 0.0)
+        self.assertGreater(base["z_two_sided"], 10)
+        self.assertAlmostEqual(lb["total_z2_baseline"], self.d["sum_z2_baseline"])
+        from toedata import labels
+        rows = [json.loads(l) for l in (ROOT / "data/label_mapping.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+        have = {r["row"] for r in rows}
+        for m in cl["proposed_mapping_rows"]:
+            self.assertTrue(m["decision"].startswith("PROPOSED"))
+            self.assertNotIn(m["row"], have)
+            self.assertIn(m["pgi_label"], labels.ALLOWED_LABELS)
+        from fsot_refine.sources import CORRECTION_LIGHT_SOURCES as CS
+        for x in cl["staged"]:
+            if x["source"] != "pdg-2026":
+                self.assertIn(x["source"], CS)
+                self.assertEqual(len(CS[x["source"]]["sha256"]), 64)
+
 
 if __name__ == "__main__":
     unittest.main()

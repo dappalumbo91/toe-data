@@ -1586,7 +1586,7 @@
    "Li7_H": "(1.45 ± 0.25) × 10^-10",
    "D_H": "(25.08 ± 0.29) × 10^-6",
    "Y_p": "0.245 ± 0.003",
-   "pdg_note": "PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.' toe-data stores it two-sided (#422); a lower-limit variant row would need Damian's approval."
+   "pdg_note": "PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.' toe-data stores it two-sided (#422) and, approved by Damian on Dec 9, 2026, also as a lower bound (#5555; see the lower-bound section)."
   },
   "rows": [
    {
@@ -2165,6 +2165,448 @@
    ]
   },
   "black_hole_link": "Damian's black-hole/expansion hypothesis acts when black holes exist, long after BBN (t ≈ 1-1000 s). It cannot change η, the BBN expansion rate or the nuclear rates, so it does not reach lithium. If any extra energy did speed up expansion during BBN, Li-7 falls only 9.1% per unit of N_eff; matching the measured Li would need ΔN_eff ≈ +15, which drives Y_p to about 0.44 (z ≈ +66, linear extrapolation). The connection is structural only: Li-7, H0 and V_ud are each a theory-clean early value against a late measurement that leans on an environment-dependent correction. That shared shape is a lead, not evidence; it is not forced into a mechanism here."
+ },
+ "correction_light": {
+  "status": "report-only; staged rows await mapping approval",
+  "li_bound": {
+   "row_two_sided": {
+    "id": 422,
+    "printed": "(1.45 ± 0.25) × 10^-10",
+    "limit_kind": null,
+    "use_for_dial": 1
+   },
+   "row_lower_bound": {
+    "id": 5555,
+    "printed": "(1.45 ± 0.25) × 10^-10",
+    "limit_kind": "lower",
+    "use_for_dial": 0,
+    "label_pgi": "standard uncertainty",
+    "quote": "Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound rather than a direct measurement.",
+    "mapping": "label-mapping row 6 (pdg-2026, 1sigma, no condition) already maps it to 'standard uncertainty'; no new mapping row needed"
+   },
+   "rows": [
+    {
+     "config": "base",
+     "label": "FSOT η, PRIMAT rates",
+     "Li7_H": 5.4970027742307e-10,
+     "z_two_sided": 16.188011096922796,
+     "z_lower_bound": 0.0,
+     "total_if_added_two_sided": 339.44239650435594,
+     "total_if_added_lower_bound": 77.39069323026034
+    },
+    {
+     "config": "nacreii",
+     "label": "FSOT η, NACRE II rates",
+     "Li7_H": 5.202808114981172e-10,
+     "z_two_sided": 15.011232459924688,
+     "z_lower_bound": 0.0,
+     "total_if_added_two_sided": 302.72779319615694,
+     "total_if_added_lower_bound": 77.39069323026034
+    },
+    {
+     "config": "planck_eta",
+     "label": "Planck η (mainstream reference)",
+     "Li7_H": 5.466696203843223e-10,
+     "z_two_sided": 16.06678481537289,
+     "z_lower_bound": 0.0,
+     "total_if_added_two_sided": 335.53226753375725,
+     "total_if_added_lower_bound": 77.39069323026034
+    }
+   ],
+   "total_z2_baseline": 77.39069323026034,
+   "total_definition_note": "The engine's total z² (34 scored leaves) has no Li-7 leaf: FSOT stores no Li prediction (its Li-7 comes from the η leaf run through standard BBN), and the residual replay selects only rows with limit_kind IS NULL. The total is therefore 77.3907 under either treatment. The 'if added' columns show what each row would contribute if a Li-7 leaf were scored; whether to add one, and with which row, is Damian's decision and is not made here."
+  },
+  "staged": [
+   {
+    "key": "tdcosmo2025",
+    "observable": "H0",
+    "printed": "H0 = 71.6+3.9−3.3 km s−1 Mpc−1",
+    "center": 71.6,
+    "plus": 3.9,
+    "minus": 3.3,
+    "source": "tdcosmo-2025",
+    "label": "68pct",
+    "where": "abstract; table note: 'Reported values are medians, with errors corresponding to the 16th and 84th percentiles'",
+    "route": "lensing time delays (no distance ladder; uses Pantheon+ for Ω_m shape only)",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": -0.9560619503555542,
+    "abs_delta": 3.1550044361733285
+   },
+   {
+    "key": "h0licow2020",
+    "observable": "H0",
+    "printed": "H0 = 73.3+1.7−1.8 km s−1 Mpc−1",
+    "center": 73.3,
+    "plus": 1.7,
+    "minus": 1.8,
+    "source": "h0licow-xiii-2020",
+    "label": "68pct",
+    "where": "abstract; 'constraints given are medians and 16th and 84th percentiles'",
+    "route": "lensing time delays, flat ΛCDM, six lenses (superseded in method by TDCOSMO 2025, which relaxes the mass-profile assumption)",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": -2.697224686762962,
+    "abs_delta": 4.855004436173331
+   },
+   {
+    "key": "mcp2020",
+    "observable": "H0",
+    "printed": "H0 = 73.9 ± 3.0 km s−1 Mpc−1",
+    "center": 73.9,
+    "plus": 3.0,
+    "minus": 3.0,
+    "source": "mcp-2020",
+    "label": "68pct",
+    "where": "abstract and Sec. 3; 'we quote the posterior median and 1σ confidence interval (i.e., 16th to 84th percentile)'",
+    "route": "megamaser geometric distances, no peculiar-velocity corrections in the fiducial value (also a node in the H0DN network)",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": -1.81833481205778,
+    "abs_delta": 5.45500443617334
+   },
+   {
+    "key": "gw170817",
+    "observable": "H0",
+    "printed": "H0 = 70.0+12.0−8.0 km s−1 Mpc−1",
+    "center": 70.0,
+    "plus": 12.0,
+    "minus": 8.0,
+    "source": "gw170817-h0-2017",
+    "label": "68.3pct_credible",
+    "where": "main text: 'The maximum a posteriori value and minimal 68.3% credible interval'",
+    "route": "bright standard siren (one event)",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": -0.19437555452166677,
+    "abs_delta": 1.5550044361733342
+   },
+   {
+    "key": "gwtc3_spectral_plus_170817",
+    "observable": "H0",
+    "printed": "H0 = 68+12−8 km s−1 Mpc−1 (68% credible interval)",
+    "center": 68.0,
+    "plus": 12.0,
+    "minus": 8.0,
+    "source": "gwtc3-cosmo-2023",
+    "label": "68pct_credible",
+    "where": "abstract (BBH mass-spectrum sirens combined with GW170817; not independent of the GW170817 row)",
+    "route": "spectral + bright sirens",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": 0.037082963652222155,
+    "abs_delta": 0.44499556382666583
+   },
+   {
+    "key": "gwtc3_galaxy_catalog",
+    "observable": "H0",
+    "printed": "H0 = 68+8−6 km s−1 Mpc−1",
+    "center": 68.0,
+    "plus": 8.0,
+    "minus": 6.0,
+    "source": "gwtc3-cosmo-2023",
+    "label": "68pct_credible",
+    "where": "abstract (GLADE+ dark sirens with GW170817, fixed BBH population; the abstract's 68% credible label is printed with the preceding value)",
+    "route": "dark sirens (galaxy catalog)",
+    "light": true,
+    "fsot": 68.44499556382667,
+    "z": 0.05562444547833323,
+    "abs_delta": 0.44499556382666583
+   },
+   {
+    "key": "vud_n_pdg",
+    "observable": "Vud",
+    "printed": "|Vud^n,PDG| = 0.97441(28)τn(82)λ(13)ΔR(88)TOT",
+    "center": 0.97441,
+    "plus": 0.00088,
+    "minus": 0.00088,
+    "source": "pdg-2026",
+    "label": "TOT",
+    "where": "PDG 2026 review 67, eq. (67.7); the TOT component as printed, components not combined",
+    "route": "neutron decay (no nuclear-structure corrections δ_NS, δ_C)",
+    "light": true,
+    "fsot": 0.9743242196875099,
+    "z": -0.09747762782962399,
+    "abs_delta": 8.578031249006912e-05
+   },
+   {
+    "key": "vud_n_best",
+    "observable": "Vud",
+    "printed": "|Vud^n,best| = 0.97413(20)τn(35)λ(13)ΔR(42)TOT",
+    "center": 0.97413,
+    "plus": 0.00042,
+    "minus": 0.00042,
+    "source": "pdg-2026",
+    "label": "TOT",
+    "where": "PDG 2026 review 67, eq. (67.8); single best τn and λ",
+    "route": "neutron decay (no nuclear-structure corrections)",
+    "light": true,
+    "fsot": 0.9743242196875099,
+    "z": 0.462427827404471,
+    "abs_delta": 0.00019421968750987784
+   },
+   {
+    "key": "howk2012",
+    "observable": "Li7_H",
+    "printed": "(7Li/H)SMC = (4.8 ± 1.8) × 10−10 [A(7Li)SMC = 2.68 ± 0.16]",
+    "center": 4.8e-10,
+    "plus": 1.8e-10,
+    "minus": 1.8e-10,
+    "source": "howk-2012",
+    "label": "1sigma",
+    "where": "main text; Fig. 2 caption: '(All uncertainties are 1σ.)'",
+    "route": "SMC interstellar gas, no stellar depletion; needs ionization/dust corrections; [Fe/H] ≈ −0.6, so it includes post-BBN Li",
+    "light": true,
+    "fsot": 5.4970027742307e-10,
+    "z": 0.3872237634614997,
+    "abs_delta": 6.970027742306995e-11
+   },
+   {
+    "key": "molaro2024",
+    "observable": "A_Li7",
+    "printed": "A(7Li)SK143 = 2.16 (±0.12) [abstract: A(7Li) ≈ 2.2]",
+    "center": 2.16,
+    "plus": 0.12,
+    "minus": 0.12,
+    "source": "molaro-2024",
+    "label": "unlabeled",
+    "where": "eq. (4); no level printed",
+    "route": "same SMC sightline (Sk 143), ESPRESSO, [Zn/H] = −1.28 ± 0.09, Li/K scaling; no stellar depletion",
+    "light": true,
+    "fsot": 2.740125956145789,
+    "z": 4.8343829678815755,
+    "abs_delta": 0.580125956145789
+   }
+  ],
+  "dependent": [
+   {
+    "observable": "H0",
+    "variant": "h0dn_2026_local",
+    "id": 409,
+    "printed": "73.50 ± 0.81 km s^-1 Mpc^-1",
+    "route": "Cepheid/TRGB/SN-Ia ladder network (H0DN)",
+    "fsot": 68.44499556382667,
+    "z": -6.240746217497943,
+    "abs_delta": 5.055004436173334,
+    "center": 73.5
+   },
+   {
+    "observable": "Vud",
+    "variant": "pdg_2026_magnitude",
+    "id": 356,
+    "printed": "0.97367 ± 0.00032",
+    "route": "superallowed 0+→0+ average (needs δ_NS, δ_C)",
+    "fsot": 0.9743242196875099,
+    "z": 2.044436523468418,
+    "abs_delta": 0.0006542196875098938,
+    "center": 0.97367
+   },
+   {
+    "observable": "Li7_H",
+    "variant": "pdg_2026_recommended",
+    "id": 422,
+    "printed": "(1.45 ± 0.25) × 10^-10",
+    "route": "Spite-plateau stars (stellar atmosphere models; depletion unknown)",
+    "fsot": 5.4970027742307e-10,
+    "z": 16.188011096922796,
+    "abs_delta": 4.0470027742306993e-10,
+    "center": 1.45e-10
+   }
+  ],
+  "shared_shape_test": {
+   "H0": {
+    "dependent_z": -6.240746217497943,
+    "light": [
+     {
+      "key": "tdcosmo2025",
+      "z": -0.9560619503555542,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "h0licow2020",
+      "z": -2.697224686762962,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "mcp2020",
+      "z": -1.81833481205778,
+      "closer_by_z": true,
+      "closer_by_center": false
+     },
+     {
+      "key": "gw170817",
+      "z": -0.19437555452166677,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "gwtc3_spectral_plus_170817",
+      "z": 0.037082963652222155,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "gwtc3_galaxy_catalog",
+      "z": 0.05562444547833323,
+      "closer_by_z": true,
+      "closer_by_center": true
+     }
+    ],
+    "all_closer_by_z": true,
+    "all_closer_by_center": false
+   },
+   "Vud": {
+    "dependent_z": 2.044436523468418,
+    "light": [
+     {
+      "key": "vud_n_pdg",
+      "z": -0.09747762782962399,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "vud_n_best",
+      "z": 0.462427827404471,
+      "closer_by_z": true,
+      "closer_by_center": true
+     }
+    ],
+    "all_closer_by_z": true,
+    "all_closer_by_center": true
+   },
+   "Li7_H": {
+    "dependent_z": 16.188011096922796,
+    "light": [
+     {
+      "key": "howk2012",
+      "z": 0.3872237634614997,
+      "closer_by_z": true,
+      "closer_by_center": true
+     },
+     {
+      "key": "molaro2024",
+      "z": 4.8343829678815755,
+      "closer_by_z": true,
+      "closer_by_center": false
+     }
+    ],
+    "all_closer_by_z": true,
+    "all_closer_by_center": false
+   },
+   "reading": [
+    "H0: every correction-light route has a smaller |z| than the H0DN ladder row (z −6.24), but mostly because its error bars are 4–15× wider. By central value, H0LiCOW (73.3) and the masers (73.9) sit as far from FSOT's 68.445 as the ladder's 73.50 or farther; TDCOSMO 2025 (71.6) is closer (3.2 vs 5.1 km/s/Mpc) but still above FSOT; only the siren results (70.0, 68, 68) sit near FSOT, and they are ±6–12 wide. So the H0 part of the pattern is not established.",
+    "V_ud: both neutron-decay values (0.97441, 0.97413) sit closer to FSOT's 0.974324 than the superallowed average (0.97367) by central value and by z (−0.10 and +0.46 against +2.04). This is the one case that fits the pattern; the neutron values carry 1.3–2.8× the superallowed row's printed uncertainty.",
+    "Li: the two correction-light interstellar values disagree with each other. Howk 2012 (2.68 ± 0.16) sits on FSOT's 2.74 (z +0.39); Molaro 2024, on the same SMC sightline with ESPRESSO and a lower metallicity, finds 2.16 (±0.12), equal to the stellar plateau and 4.8σ below FSOT. Molaro's own conclusion is that stellar depletion is probably not the solution. Split result.",
+    "Overall: FSOT does not consistently sit closer to correction-light measurements across H0, V_ud and Li. One of three fits (V_ud); H0 fits only by precision, not by central value; Li is split by the two correction-light measurements themselves."
+   ]
+  },
+  "proposed_mapping_rows": [
+   {
+    "row": 34,
+    "scope": "measurement",
+    "source_ids": [
+     "tdcosmo-2025"
+    ],
+    "label": "68pct",
+    "when": {},
+    "pgi_label": "68% interval",
+    "decision": "PROPOSED: medians with 16th and 84th percentiles as printed"
+   },
+   {
+    "row": 35,
+    "scope": "measurement",
+    "source_ids": [
+     "h0licow-xiii-2020"
+    ],
+    "label": "68pct",
+    "when": {},
+    "pgi_label": "68% interval",
+    "decision": "PROPOSED: medians with 16th and 84th percentiles as printed"
+   },
+   {
+    "row": 36,
+    "scope": "measurement",
+    "source_ids": [
+     "mcp-2020"
+    ],
+    "label": "68pct",
+    "when": {},
+    "pgi_label": "68% interval",
+    "decision": "PROPOSED: posterior median and 1σ confidence interval (16th to 84th percentile) as printed"
+   },
+   {
+    "row": 37,
+    "scope": "measurement",
+    "source_ids": [
+     "gw170817-h0-2017"
+    ],
+    "label": "68.3pct_credible",
+    "when": {},
+    "pgi_label": "68.3% credible interval",
+    "decision": "PROPOSED: maximum a posteriori and minimal 68.3% credible interval as printed"
+   },
+   {
+    "row": 38,
+    "scope": "measurement",
+    "source_ids": [
+     "gwtc3-cosmo-2023"
+    ],
+    "label": "68pct_credible",
+    "when": {},
+    "pgi_label": "68% interval",
+    "decision": "PROPOSED: '68% credible interval' as printed"
+   },
+   {
+    "row": 39,
+    "scope": "measurement",
+    "source_ids": [
+     "howk-2012"
+    ],
+    "label": "1sigma",
+    "when": {},
+    "pgi_label": "standard uncertainty",
+    "decision": "PROPOSED: '(All uncertainties are 1σ.)' as printed"
+   },
+   {
+    "row": 40,
+    "scope": "measurement",
+    "source_ids": [
+     "molaro-2024"
+    ],
+    "label": "unlabeled",
+    "when": {},
+    "pgi_label": "uncertainty as printed, level not stated",
+    "decision": "PROPOSED: eq. (4) prints (±0.12) with no level"
+   },
+   {
+    "row": 41,
+    "scope": "measurement",
+    "source_ids": [
+     "pdg-2026"
+    ],
+    "label": "TOT",
+    "when": {},
+    "pgi_label": "standard uncertainty",
+    "decision": "PROPOSED: PDG review 67 labels the total 'TOT'; PDG errors are standard (1σ) uncertainties"
+   }
+  ],
+  "new_source_rows_needed": [
+   "tdcosmo-2025",
+   "h0licow-xiii-2020",
+   "mcp-2020",
+   "gw170817-h0-2017",
+   "gwtc3-cosmo-2023",
+   "howk-2012",
+   "molaro-2024"
+  ],
+  "fsot_values": {
+   "H0": 68.44499556382667,
+   "Vud": 0.9743242196875099,
+   "Li7_H": 5.4970027742307e-10,
+   "A_Li7": 2.740125956145789
+  }
  },
  "stopped": [
   {

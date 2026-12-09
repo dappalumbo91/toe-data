@@ -153,6 +153,6 @@ def build(meas, seeds):
             "grid_meta": {k: g[k] for k in ("code", "commit", "paper", "local_patch", "base", "rate_shift_convention")},
             "measured": {"Li7_H": mli["value_text"], "D_H": mdh["value_text"], "Y_p": myp["value_text"],
                          "pdg_note": "PDG 2026 eq. (24.4) text: 'Strictly speaking, the inferred primordial 7Li abundance should be regarded as a lower bound "
-                                     "rather than a direct measurement.' toe-data stores it two-sided (#%d); a lower-limit variant row would need Damian's approval." % mli["id"]},
+                                     "rather than a direct measurement.' toe-data stores it two-sided (#%d) and, approved by Damian on Dec 9, 2026, also as a lower bound (#5555; see the lower-bound section)." % mli["id"]},
             "rows": rows, "sensitivities": sens, "per_rate_1sigma": per_rate, "rate_sigma_frac": rate_sigma, "single_knob_needs": need,
             "shared_misses": shared, "literature": LIT, "gap_predictions": pred, "black_hole_link": bh}

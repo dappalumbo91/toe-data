@@ -127,6 +127,8 @@ def build():
     weak = _weak_spots(seeds, meas)
     from fsot_refine import lithium as LI
     lith = LI.build(meas, dict(seeds, z_DH_leaf=base[("D_H", "pdg_2026_recommended")]))
+    from fsot_refine import correction_light as CL
+    cl = CL.build(ROOT / "toe.sqlite", meas, seeds, lith["rows"], base, total0)
     return {
         "title": "FSOT refinement candidates (report-only)",
         "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, "
@@ -143,6 +145,7 @@ def build():
         "w_a": wa,
         "weak_spots": weak,
         "lithium_pattern": lith,
+        "correction_light": cl,
         "stopped": C.STOPPED,
         "vud_row1_floor": floor,
         "h0_non_dial_rows": nondial,
@@ -473,6 +476,36 @@ def render_md(d):
     L += [f"- {t}" for t in gp["statements"]]
     L += [f"- Depletion needed if FSOT's η is right: ×{gp['depletion_factor_needed_vs_PDG']:.2f} ({gp['depletion_dex']:.2f} dex) against PDG's plateau value.", "",
           "### Black holes and lithium", "", li["black_hole_link"], ""]
+    cl = d["correction_light"]
+    lb = cl["li_bound"]
+    L += ["## Li-7 as a lower bound (approved by Damian, 2026-12-09)", "",
+          f"New ledger row #{lb['row_lower_bound']['id']} (variant pdg_2026_lower_bound, limit_kind = lower, printed {lb['row_lower_bound']['printed']}) sits beside the "
+          f"two-sided row #{lb['row_two_sided']['id']}, which is kept. PDG 2026 review 24, eq. (24.4): \"{lb['row_lower_bound']['quote']}\" "
+          f"Label: {lb['row_lower_bound']['mapping']}. Scoring is one-sided: at or above 1.45 × 10⁻¹⁰ is consistent (z = 0); below scores against the printed 0.25 × 10⁻¹⁰.", "",
+          "| prediction | Li-7/H | z (two-sided #422) | z (lower bound #5555) | total z² if added, two-sided | total z² if added, lower bound |", "|---|---:|---:|---:|---:|---:|"]
+    for r in lb["rows"]:
+        L.append(f"| {r['label']} | {r['Li7_H']:.3e} | {r['z_two_sided']:+.2f} | {r['z_lower_bound']:+.2f} | {r['total_if_added_two_sided']:.2f} | {r['total_if_added_lower_bound']:.2f} |")
+    L += ["", f"Total z² now: {lb['total_z2_baseline']:.4f}. {lb['total_definition_note']}", "",
+          "## Correction-light measurements and the shared-shape test (Dec 9, 2026)", "",
+          f"Status: {cl['status']}. None of these rows is in the ledger: each new source needs a source row and a label-mapping row that Damian has not approved "
+          "(proposed rows below). Values are as printed; z uses the printed uncertainty on the prediction's side.", "",
+          "| observable | route | printed | source label | FSOT | z | correction-light? |", "|---|---|---|---|---:|---:|---|"]
+    for x in cl["staged"]:
+        L.append(f"| {x['observable']} | {x['route']} | {x['printed'].replace('|', chr(92) + '|')} | {x['label']} ({x['where']}) | {x['fsot']:.6g} | {x['z']:+.2f} | yes (staged; {x['source']}) |")
+    for x in cl["dependent"]:
+        L.append(f"| {x['observable']} | {x['route']} | #{x['id']} {x['printed']} | ledger | {x['fsot']:.6g} | {x['z']:+.2f} | no (ledger dial row) |")
+    L += ["", "FSOT's Li-7 is the η leaf through standard BBN (PRyMordial, PRIMAT rates); on the A(Li) scale it is "
+          f"{cl['fsot_values']['A_Li7']:.3f}. The H0DN paper also quotes the TDCOSMO 2025 value and calls it compatible at about 0.5σ.", "",
+          "| observable | correction-dependent z | correction-light z values | all closer by z | all closer by central value |", "|---|---:|---|---|---|"]
+    for o in ("H0", "Vud", "Li7_H"):
+        t = cl["shared_shape_test"][o]
+        L.append(f"| {o} | {t['dependent_z']:+.2f} | " + ", ".join(f"{q['key']} {q['z']:+.2f}" for q in t["light"]) +
+                 f" | {'yes' if t['all_closer_by_z'] else 'no'} | {'yes' if t['all_closer_by_center'] else 'no'} |")
+    L += [""] + [f"- {t}" for t in cl["shared_shape_test"]["reading"]]
+    L += ["", "### Mapping rows awaiting Damian's approval (not added)", "", "| row | source | source label | proposed mapped label | basis |", "|---|---|---|---|---|"]
+    for m in cl["proposed_mapping_rows"]:
+        L.append(f"| {m['row']} | {', '.join(m['source_ids'])} | {m['label']} | {m['pgi_label']} | {m['decision']} |")
+    L += ["", "Source rows also needed in data/ledger/source.jsonl: " + ", ".join(cl["new_source_rows_needed"]) + ". The two neutron-decay V_ud rows use the existing pdg-2026 source but the new label TOT.", ""]
     w = d["w_a"]
     L += ["", "## w_a against DESI DR2 Table V", "", f"FSOT values: " + "; ".join(f"{k} = {v:.6f}" for k, v in w["fsot_values"].items()) + ".",
           "", f"{w['stored_freeze']} {w['ledger_status']}.", "", "| model | data | printed w_a | " + " | ".join(["z (engine)", "z (freeze closure)"]) + " |", "|---|---|---|---:|---:|"]
