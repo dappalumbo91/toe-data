@@ -1,0 +1,780 @@
+{
+ "title": "FSOT refinement candidates (report-only)",
+ "status": "Every candidate is a proposal awaiting Damian's review. Nothing here changes the engine, lean_more.py, a freeze, a rule, a gate, a tolerance or a stored prediction.",
+ "engine_sha256": "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170",
+ "scored_leaves": 34,
+ "sum_z2_baseline": 88.43679282031633,
+ "baseline": [
+  {
+   "observable_id": "m_e",
+   "variant": "codata_2022",
+   "predicted": 9.109383712448796e-31,
+   "z": -0.5182871276816661,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_p",
+   "variant": "codata_2022",
+   "predicted": 938.2720892703409,
+   "z": -0.5505488968929999,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_mu",
+   "variant": "codata_2022",
+   "predicted": 105.6583749049885,
+   "z": -0.25870065201161196,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_tau",
+   "variant": "pdg_mc_2026",
+   "predicted": 1.7770016401823334,
+   "z": 0.7960020259280122,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "G",
+   "variant": "codata_2022",
+   "predicted": 6.674308550628314e-11,
+   "z": 0.05700418876566617,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_W",
+   "variant": "pdg_mc_2026",
+   "predicted": 80.36875192416483,
+   "z": 0.84399052060391,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_Z",
+   "variant": "pdg_mc_2026",
+   "predicted": 91.1873703594484,
+   "z": -0.2648202758024354,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_H",
+   "variant": "pdg_mc_2026",
+   "predicted": 125.22183751958708,
+   "z": 0.8348865417007997,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "m_t",
+   "variant": "pdg_mc_2026",
+   "predicted": 172.56011552925088,
+   "z": -0.14772026203375946,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "N_eff",
+   "variant": "planck_plus_bao",
+   "predicted": 3.045134203496527,
+   "z": 0.3243188440972175,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Y_p",
+   "variant": "pdg_2026_recommended",
+   "predicted": 0.24478099844975698,
+   "z": -0.07300051674767143,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Omega_L",
+   "variant": "ttteee_lowE_lensing",
+   "predicted": 0.6827360381352781,
+   "z": -0.26903587187971495,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Omega_m",
+   "variant": "ttteee_lowE_lensing",
+   "predicted": 0.31532918824500666,
+   "z": 0.003998389726936905,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "omega_c",
+   "variant": "ttteee_lowE_lensing",
+   "predicted": 0.12058582009653829,
+   "z": 0.48818341378191005,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "sigma8",
+   "variant": "ttteee_lowE_lensing",
+   "predicted": 0.8083818394107467,
+   "z": -0.45302676487555626,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "tau_re",
+   "variant": "ttteee_lowE_lensing",
+   "predicted": 0.05439655350230806,
+   "z": -0.00047212297149774017,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vus",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.22514953904088916,
+   "z": 0.9876929892813571,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vcd",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.22514953904088916,
+   "z": 0.20433592767688724,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vub",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.0037419934725333314,
+   "z": -0.9250407966666777,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vcs",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.9734231272217198,
+   "z": 0.8846254443439561,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vcb",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.04189391912393464,
+   "z": 0.9183993261035708,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vtd",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.008601365578484402,
+   "z": 0.006827892422012205,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vts",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.04116968753807028,
+   "z": -0.36701384658858105,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "Vtb",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.9991224497702186,
+   "z": -0.1198979262408926,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "sin2_12",
+   "variant": "with_SK_NO",
+   "predicted": 0.3069644297889016,
+   "z": -0.27811669865127653,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "sin2_13",
+   "variant": "with_SK_NO",
+   "predicted": 0.021999319291107832,
+   "z": -0.8147130659189286,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "dm2_21",
+   "variant": "with_SK_NO",
+   "predicted": 7.524671245364577e-05,
+   "z": -0.12328754635423901,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "delta_cp",
+   "variant": "with_SK_NO",
+   "predicted": 196.9005935694508,
+   "z": -0.4194279564041447,
+   "bar": "inside"
+  },
+  {
+   "observable_id": "H0",
+   "variant": "planck_2018_lcdm",
+   "predicted": 68.44499556382667,
+   "z": 2.0092510441234563,
+   "bar": "outside"
+  },
+  {
+   "observable_id": "H0",
+   "variant": "h0dn_2026_local",
+   "predicted": 68.44499556382667,
+   "z": -6.240746217497943,
+   "bar": "outside"
+  },
+  {
+   "observable_id": "Vud",
+   "variant": "pdg_2026_magnitude",
+   "predicted": 0.9743242196875099,
+   "z": 2.044436523468418,
+   "bar": "outside"
+  },
+  {
+   "observable_id": "sin2_23",
+   "variant": "with_SK_NO",
+   "predicted": 0.5469460932484744,
+   "z": 4.526240779322027,
+   "bar": "outside"
+  },
+  {
+   "observable_id": "dm2_3l",
+   "variant": "with_SK_NO",
+   "predicted": 0.002444059579688145,
+   "z": -3.347021015592767,
+   "bar": "outside"
+  },
+  {
+   "observable_id": "D_H",
+   "variant": "pdg_2026_recommended",
+   "predicted": 2.5446825859417006e-05,
+   "z": 1.2649167566103645,
+   "bar": "outside"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "ckm-exact",
+   "title": "CKM: exact standard parametrisation instead of truncated Wolfenstein expansions",
+   "miss": [
+    "Vud",
+    "Vcs",
+    "Vcb",
+    "Vub"
+   ],
+   "fsot_now": "The engine builds |V_ij| from truncated Wolfenstein series: |V_ud| = |V_cs| = sqrt(1−λ²) (lean_more overrides |V_cs| = sqrt(1−λ²−A²λ⁴)), |V_cb| = Aλ², |V_ub| = Aλ³·sqrt(ρ²+η²) with ρ,η = ρ̄,η̄/(1−λ²/2), |V_tb| = 1−A²λ⁴/2.",
+   "missing_piece": "PDG's exact map from (λ, A, ρ̄, η̄) to the unitary matrix, eqs. (12.3)-(12.4). No new parameter: the four FSOT seeds are used as PDG defines them (λ = s12, Aλ² = s23).",
+   "sources": [
+    "pdg2026-ckm-eq12.3-12.4"
+   ],
+   "notes": [
+    "row-1 sum |Vud|²+|Vus|²+|Vub|² = 1.000000000000 (unitary by construction)"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "Vud",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 356,
+     "measured": "0.97367 ± 0.00032",
+     "before": 0.9743242196875099,
+     "after": 0.974317401731479,
+     "z_before": 2.044436523468418,
+     "z_after": 2.02313041087164,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "Vus",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 357,
+     "measured": "0.22431 ± 0.00085",
+     "before": 0.22514953904088916,
+     "after": 0.22514796352872746,
+     "z_before": 0.9876929892813571,
+     "z_after": 0.9858394455617034,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vub",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 358,
+     "measured": "(3.89 ± 0.16) × 10^-3",
+     "before": 0.0037419934725333314,
+     "after": 0.0037410161836790214,
+     "z_before": -0.9250407966666777,
+     "z_after": -0.9311488520061147,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vcd",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 359,
+     "measured": "0.2247 ± 0.0022",
+     "before": 0.22514953904088916,
+     "after": 0.2250146126782996,
+     "z_before": 0.20433592767688724,
+     "z_after": 0.14300576286345582,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vcs",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 360,
+     "measured": "0.969 ± 0.005",
+     "before": 0.9734231272217198,
+     "after": 0.9734543380070058,
+     "z_before": 0.8846254443439561,
+     "z_after": 0.8908676014011574,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vcb",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 361,
+     "measured": "(40.7 ± 1.3) × 10^-3",
+     "before": 0.04189391912393464,
+     "after": 0.04189362596597677,
+     "z_before": 0.9183993261035708,
+     "z_after": 0.918173819982129,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vtd",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 362,
+     "measured": "(8.6 ± 0.2) × 10^-3",
+     "before": 0.008601365578484402,
+     "after": 0.008603764551319998,
+     "z_before": 0.006827892422012205,
+     "z_after": 0.018822756599990928,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vts",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 363,
+     "measured": "(41.5 ± 0.9) × 10^-3",
+     "before": 0.04116968753807028,
+     "after": 0.04117094040957967,
+     "z_before": -0.36701384658858105,
+     "z_after": -0.3656217671337003,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "Vtb",
+     "variant": "pdg_2026_magnitude",
+     "measurement_id": 364,
+     "measured": "1.002 ± 0.024",
+     "before": 0.9991224497702186,
+     "after": 0.9991150729026843,
+     "z_before": -0.1198979262408926,
+     "z_after": -0.1202052957214872,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    }
+   ],
+   "sum_z2_before": 88.43679282031633,
+   "sum_z2_after": 88.34653627596191,
+   "delta_sum_z2": -0.09025654435441766,
+   "inside_broken": [],
+   "outside_to_inside": [],
+   "verdict": "improves the total without breaking an inside leaf"
+  },
+  {
+   "id": "dm2-3l-definition",
+   "title": "Δm²3ℓ: read FSOT's atmospheric splitting as Δm²32 and add FSOT's own Δm²21",
+   "miss": [
+    "dm2_3l"
+   ],
+   "fsot_now": "Δm²_atm = (G_Catalan·SUCTION)³·(1+(POOF·SUCTION)²) = 2.444060e-03 eV², labelled dm2_31_abs in the engine and compared directly with NuFIT Δm²3ℓ (NO), which NuFIT defines as Δm²31.",
+   "missing_piece": "NuFIT's printed definition Δm²3ℓ ≡ Δm²31 (NO) and the identity Δm²31 = Δm²32 + Δm²21. If the engine's atmospheric expression is read as Δm²32 (the engine labels it dm2_31_abs; nothing printed fixes which splitting the expression is), then Δm²31 = Δm²32(FSOT) + Δm²21(FSOT). This is a re-labelling of an engine quantity, not new physics; it is a choice Damian has to make.",
+   "sources": [
+    "nufit60-dm2-3l-definition"
+   ],
+   "notes": [
+    "Δm²31 = 2.444060e-03 + 7.524671e-05 = 2.519306e-03 eV²",
+    "risk: choosing the label after seeing the data is a look-elsewhere choice; the engine docstring names it Δm²_31"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "dm2_3l",
+     "variant": "with_SK_NO",
+     "measurement_id": 395,
+     "measured": "+2.511 +0.021 −0.020 × 10^-3 eV^2",
+     "before": 0.002444059579688145,
+     "after": 0.0025193062921417906,
+     "z_before": -3.347021015592767,
+     "z_after": 0.3955377210376374,
+     "bar_before": "outside",
+     "bar_after": "inside"
+    }
+   ],
+   "sum_z2_before": 88.43679282031633,
+   "sum_z2_after": 77.39069323026034,
+   "delta_sum_z2": -11.046099590055988,
+   "inside_broken": [],
+   "outside_to_inside": [
+    "dm2_3l"
+   ],
+   "verdict": "improves the total without breaking an inside leaf"
+  },
+  {
+   "id": "pmns-inverted-ordering",
+   "title": "θ23 octant: score the PMNS leaves against the inverted-ordering column (test, not a dial change)",
+   "miss": [
+    "sin2_23",
+    "dm2_3l"
+   ],
+   "fsot_now": "sin²θ23 = ψ_con·e/π = 0.5469 sits in the upper octant; NuFIT 6.1 NO (IC24 with SK) prints 0.470, IO prints 0.550.",
+   "missing_piece": "None added. The dial ordering is a scoring choice (NO is NuFIT's best fit); this only shows what the IO column would do to every PMNS leaf together, with FSOT's atmospheric splitting read as Δm²32 < 0 per NuFIT's IO definition.",
+   "sources": [
+    "nufit60-dm2-3l-definition"
+   ],
+   "notes": [
+    "dials are not changed; NO remains the scored ordering"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "sin2_12",
+     "variant": "with_SK_IO",
+     "measurement_id": 376,
+     "measured": "0.3088 +0.0067 −0.0066",
+     "before": 0.3069644297889016,
+     "after": 0.3069644297889016,
+     "z_before": -0.27811669865127653,
+     "z_after": -0.27811669865127653,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "sin2_23",
+     "variant": "with_SK_IO",
+     "measurement_id": 380,
+     "measured": "0.550 +0.013 −0.016",
+     "before": 0.5469460932484744,
+     "after": 0.5469460932484744,
+     "z_before": 4.526240779322027,
+     "z_after": -0.19086917197035091,
+     "bar_before": "outside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "sin2_13",
+     "variant": "with_SK_IO",
+     "measurement_id": 384,
+     "measured": "0.02262 +0.00057 −0.00056",
+     "before": 0.021999319291107832,
+     "after": 0.021999319291107832,
+     "z_before": -0.8147130659189286,
+     "z_after": -1.1083584087360163,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "delta_cp",
+     "variant": "with_SK_IO",
+     "measurement_id": 388,
+     "measured": "274 +22 −25 deg",
+     "before": 196.9005935694508,
+     "after": 196.9005935694508,
+     "z_before": -0.4194279564041447,
+     "z_after": -3.0839762572219684,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "dm2_21",
+     "variant": "with_SK_IO",
+     "measurement_id": 392,
+     "measured": "7.537 +0.094 −0.10 × 10^-5 eV^2",
+     "before": 7.524671245364577e-05,
+     "after": 7.524671245364577e-05,
+     "z_before": -0.12328754635423901,
+     "z_after": -0.12328754635423901,
+     "bar_before": "inside",
+     "bar_after": "inside"
+    },
+    {
+     "observable_id": "dm2_3l",
+     "variant": "with_SK_IO",
+     "measurement_id": 396,
+     "measured": "−2.483 ± 0.020 × 10^-3 eV^2",
+     "before": 0.002444059579688145,
+     "after": -0.002444059579688145,
+     "z_before": -3.347021015592767,
+     "z_after": 1.9470210155927545,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 88.43679282031633,
+   "sum_z2_after": 70.47440015199979,
+   "delta_sum_z2": -17.96239266831654,
+   "inside_broken": [
+    "sin2_13",
+    "delta_cp"
+   ],
+   "outside_to_inside": [
+    "sin2_23"
+   ],
+   "verdict": "rejected: breaks an inside leaf (test only; dial ordering unchanged)"
+  },
+  {
+   "id": "wz-width-scheme",
+   "title": "m_W, m_Z: pole-mass to running-width (Breit–Wigner) scheme",
+   "miss": [
+    "m_W"
+   ],
+   "fsot_now": "m_W = (θ_S⁻⁶ C⁻⁴ γ² + e^e) MeV, m_Z = that/√(1−(POOF+K/6)); compared with PDG's Breit–Wigner (running-width) masses.",
+   "missing_piece": "If the FSOT masses are pole (fixed-width) masses, PDG's listed masses are higher: by the printed 34 MeV for Z, and by M − M̄ from Bardin et al. with the printed Γ_W = 2.14 GeV for W.",
+   "sources": [
+    "bardin1988-width-scheme",
+    "pdg2026-w-listing",
+    "pdg2026-z-listing"
+   ],
+   "notes": [
+    "m_W shift +28.5 MeV, m_Z shift +34 MeV"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "m_W",
+     "variant": "pdg_mc_2026",
+     "measurement_id": 372,
+     "measured": "80.362 ±0.008/−0.008 GeV",
+     "before": 80.36875192416483,
+     "after": 80.39721788380733,
+     "z_before": 0.84399052060391,
+     "z_after": 4.4022354759167825,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    },
+    {
+     "observable_id": "m_Z",
+     "variant": "pdg_mc_2026",
+     "measurement_id": 373,
+     "measured": "91.1879 ±0.002/−0.002 GeV",
+     "before": 91.1873703594484,
+     "after": 91.2213703594484,
+     "z_before": -0.2648202758024354,
+     "z_after": 16.735179724200577,
+     "bar_before": "inside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 88.43679282031633,
+   "sum_z2_after": 387.10026062968535,
+   "delta_sum_z2": 298.663467809369,
+   "inside_broken": [
+    "m_W",
+    "m_Z"
+   ],
+   "outside_to_inside": [],
+   "verdict": "rejected: breaks an inside leaf"
+  },
+  {
+   "id": "dh-bbn-eta",
+   "title": "D/H: standard-BBN dependence on η, fed with the baryon density FSOT's own leaves imply",
+   "miss": [
+    "D_H"
+   ],
+   "fsot_now": "D/H = 1/(π⁴e⁶) = 2.54468e-05, a pure number with no baryon density, neutron lifetime or N_eff in it.",
+   "missing_piece": "Mainstream D/H is a BBN output that falls as η^−1.6. FSOT has no η leaf, but its Ω_m, H0 and ω_c leaves imply ω_b = Ω_m h² − ω_c (neutrino term omitted: it needs the absolute neutrino mass, which no source prints). η10 uses PDG's printed pair (24.5)/(24.6); D/H uses Fields et al.'s printed sensitivities around their printed reference point, with τn from toe-data #423 (PDG 2026) and Nν = 3.",
+   "sources": [
+    "fields2020-sensitivities",
+    "pdg2026-bbn-eq24.5-24.6"
+   ],
+   "notes": [
+    "implied ω_b = 0.02714 vs Planck 0.02237 ± 0.00015 (toe-data #399): z = +31.8",
+    "implied η10 = 7.433; the sensitivities are log-derivatives at η10 = 6.129, so this is an extrapolation",
+    "this is an internal-consistency finding: FSOT's cosmology leaves and its D/H leaf do not agree through standard BBN"
+   ],
+   "status": "proposal awaiting Damian's review",
+   "leaves": [
+    {
+     "observable_id": "D_H",
+     "variant": "pdg_2026_recommended",
+     "measurement_id": 419,
+     "measured": "(25.08 ± 0.29) × 10^-6",
+     "before": 2.5446825859417006e-05,
+     "after": 1.8794849319018035e-05,
+     "z_before": 1.2649167566103645,
+     "z_after": -21.672933382696435,
+     "bar_before": "outside",
+     "bar_after": "outside"
+    }
+   ],
+   "sum_z2_before": 88.43679282031633,
+   "sum_z2_after": 556.5528198299602,
+   "delta_sum_z2": 468.11602700964386,
+   "inside_broken": [],
+   "outside_to_inside": [],
+   "verdict": "rejected: raises the total"
+  }
+ ],
+ "combined_improving": {
+  "ids": [
+   "ckm-exact",
+   "dm2-3l-definition"
+  ],
+  "sum_z2_after": 77.30043668590592
+ },
+ "stopped": [
+  {
+   "id": "vud-radiative",
+   "miss": "Vud",
+   "fsot_now": "|V_ud| = sqrt(1−λ²) from FSOT's λ (unitary row).",
+   "considered": "Superallowed-β radiative and nuclear-structure corrections (Δ_R^V, δ_NS).",
+   "why_stopped": "Those corrections are applied when |V_ud| is extracted from ft values; they are already inside PDG's 0.97367 ± 0.00032. Adding them to a Lagrangian-level prediction would double count. Any unitary FSOT row is bounded by the toe-lean CKM theorem (no unitary matrix fits inside the ±1σ box); see the floor below."
+  },
+  {
+   "id": "theta23-running",
+   "miss": "sin2_23",
+   "fsot_now": "sin²θ23 = ψ_con·e/π.",
+   "considered": "Renormalisation-group running of θ23 from a high scale to low energy (Antusch et al. 2003).",
+   "why_stopped": "The size of the running needs the absolute neutrino mass and the scale the FSOT value would be set at. No source prints the absolute mass (toe-data #413 is only an upper bound) and FSOT states no scale. Branch stopped."
+  },
+  {
+   "id": "theta23-msw",
+   "miss": "sin2_23",
+   "fsot_now": "sin²θ23 = ψ_con·e/π.",
+   "considered": "MSW matter effects.",
+   "why_stopped": "NuFIT's fitted angles are vacuum Lagrangian parameters; matter effects are already modelled inside the fit (NuFIT 6.0 paper, JHEP 12 (2024) 216). Adding them to the prediction would double count."
+  },
+  {
+   "id": "dh-tau-n",
+   "miss": "D_H",
+   "fsot_now": "D/H = 1/(π⁴e⁶).",
+   "considered": "Neutron-lifetime correction (Fields Table II n-decay sensitivity 0.409) from τn = 879.4 s to PDG 2026's 878.4 s.",
+   "why_stopped": "FSOT's D/H has no τn in it, so there is no reference lifetime to correct from. Assigning it one would be invented. The τn piece is used only inside the dh-bbn-eta chain."
+  },
+  {
+   "id": "h0-local-vs-cmb",
+   "miss": "H0",
+   "fsot_now": "H0 = 100·(1 + S_cosm·A_bleed/A_in) = one number scored against both Planck and H0DN.",
+   "considered": "A published correction mapping an early-universe H0 to the local distance-ladder value.",
+   "why_stopped": "None exists in mainstream physics: the 6.3σ separation between the two dial rows is the open Hubble tension (failure h0-dial-bars). One number cannot sit inside both bars, and a value chosen to minimise the two z² would be a fit, not a derivation. Branch stopped; see the non-dial rows below."
+  },
+  {
+   "id": "w_a",
+   "miss": "w_a",
+   "fsot_now": "Lean freeze: w_a computed −1.020856, measured −1.018, sigma_equivalent 1.0 (data/contested_observables_closure.json).",
+   "considered": "Scoring w_a against a toe-data measurement.",
+   "why_stopped": "toe-data holds no w_a measurement, and the freeze's sigma_equivalent 1.0 is a stored number, not a z computed from a printed uncertainty. Without a sourced DESI w_a record (value, uncertainty, data combination) there is nothing to refine against. Needs a ledger row first."
+  },
+  {
+   "id": "m_H",
+   "miss": "m_H",
+   "fsot_now": "m_H = (θ_S+e³)/C⁷/1000·(1+(POOF·SUCTION)²).",
+   "considered": "Scheme or loop corrections between a predicted and a measured Higgs mass.",
+   "why_stopped": "m_H is measured directly as a resonance mass and is an input of the SM, not a loop-corrected output; there is no established correction to add. The m_H z (+0.84) is left as is."
+  }
+ ],
+ "vud_row1_floor": {
+  "what": "smallest z_Vud² + z_Vus² any exactly unitary first row can reach, with |Vub| at FSOT's value; a bound, not a candidate",
+  "min_sum_z2": 5.0171338143204816,
+  "at_Vud": 0.9742808017374797,
+  "at_Vus": 0.2253062734382367,
+  "fsot_now_sum_z2": 5.155258139567175
+ },
+ "h0_non_dial_rows": [
+  {
+   "variant": "desi_dr2_bbn_bao",
+   "measurement_id": 411,
+   "measured": "68.51 ± 0.58 km s^-1 Mpc^-1",
+   "z": -0.11207661409196429
+  },
+  {
+   "variant": "h0dn_quoted_early",
+   "measurement_id": 410,
+   "measured": "67.24 ± 0.35 km s^-1 Mpc^-1",
+   "z": 3.4428444680762027
+  },
+  {
+   "variant": "planck_2018_lensing_bao",
+   "measurement_id": 438,
+   "measured": "67.9 +1.2 −1.3 km s^-1 Mpc^-1",
+   "z": 0.45416296985555016
+  }
+ ],
+ "sources": {
+  "pdg2026-ckm-eq12.3-12.4": {
+   "short": "PDG 2026 rev. 12, eqs. 12.3-12.4",
+   "cite": "F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026), review 12 'CKM Quark-Mixing Matrix' (revised March 2026, Ceccucci, Ligeti, Sakai), eqs. (12.3) and (12.4)",
+   "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf",
+   "sha256": "c6b23ae8572345c3ab739e233ea47a25e879f8534c9021a10e9ca1bd3bb8d433",
+   "doi": null,
+   "printed": "s12 = λ, s23 = Aλ², s13 e^{iδ} = V*ub = Aλ³(ρ+iη) = Aλ³(ρ̄+iη̄)√(1−A²λ⁴) / (√(1−λ²)[1−A²λ⁴(ρ̄+iη̄)]); 'CKM matrix written in terms of λ, A, ρ̄, and η̄ is unitary to all orders in λ'"
+  },
+  "nufit60-dm2-3l-definition": {
+   "short": "NuFIT 6.0, JHEP 12 (2024) 216, Table 1 caption",
+   "cite": "I. Esteban et al., 'NuFit-6.0: updated global analysis of three-flavor neutrino oscillations', JHEP 12 (2024) 216, arXiv:2410.05380, Table 1 caption",
+   "url": "https://arxiv.org/pdf/2410.05380",
+   "sha256": "66ff020fea48d04fe703e99559d625ed3d0bacfc36cbf619b8df16652d54194f",
+   "doi": "10.1007/JHEP12(2024)216",
+   "printed": "Note that ∆m²3ℓ ≡ ∆m²31 > 0 for NO and ∆m²3ℓ ≡ ∆m²32 < 0 for IO."
+  },
+  "fields2020-sensitivities": {
+   "short": "Fields et al., JCAP 03 (2020) 010, Tables II-III",
+   "cite": "B. D. Fields, K. A. Olive, T.-H. Yeh, C. Young, 'Big-Bang Nucleosynthesis after Planck', JCAP 03 (2020) 010, arXiv:1912.01132, Table II and Table III",
+   "url": "https://arxiv.org/pdf/1912.01132",
+   "sha256": "fc8eee6da5e6cc8bc4f968cd5572f6de5f41760bdd58ae7b18588523abfcca46",
+   "doi": "10.1088/1475-7516/2020/03/010",
+   "printed": "Table II (run for η10 = 6.129), D/H column: η −1.597, Nν 0.396, n-decay 0.409. Table III 'this work': η10 6.129, Nν 3, D/H 2.559 × 10−5. Adopted τn = 879.4 ± 0.6 s.",
+   "eta10_ref": 6.129,
+   "dh_ref": 2.559e-05,
+   "a_eta": -1.597,
+   "a_nnu": 0.396,
+   "a_tau": 0.409,
+   "tau_ref": 879.4
+  },
+  "pdg2026-bbn-eq24.5-24.6": {
+   "short": "PDG 2026 rev. 24, eqs. 24.5-24.6",
+   "cite": "F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026), review 24 'Big Bang Nucleosynthesis' (revised August 2025), eqs. (24.5) and (24.6)",
+   "url": "https://pdg.lbl.gov/2026/reviews/rpp2026-rev-bbang-nucleosynthesis.pdf",
+   "sha256": "3974ac5699d7d830bf251e707945b6b838ce24bec334c5a07336e1b7a5b02ac3",
+   "doi": null,
+   "printed": "(η10)SBBN = 6.040 ± 0.118 (24.5); (Ωb h²)SBBN = 0.02205 ± 0.00043 (24.6)",
+   "eta10": 6.04,
+   "omega_b": 0.02205
+  },
+  "bardin1988-width-scheme": {
+   "short": "Bardin et al., PLB 206 (1988) 539",
+   "cite": "D. Bardin, A. Leike, T. Riemann, M. Sachwitz, 'Energy-dependent width effects in e+e−-annihilation near the Z-boson pole', Phys. Lett. B 206 (1988) 539",
+   "url": "https://doi.org/10.1016/0370-2693(88)91627-9",
+   "sha256": null,
+   "doi": "10.1016/0370-2693(88)91627-9",
+   "printed": "fixed-width (pole) mass M̄ = M / √(1 + Γ²/M²), with M, Γ the running-width Breit–Wigner parameters"
+  },
+  "pdg2026-w-listing": {
+   "short": "PDG 2026 W listing (Γ_W)",
+   "cite": "F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026), W boson listing",
+   "url": "https://pdg.lbl.gov/2026/listings/rpp2026-list-w-boson.pdf",
+   "sha256": "f1905e46980fb732a525de5a1eaa58cb6a87ff97a9dc135e3d7935912ba1d2a1",
+   "doi": null,
+   "printed": "'The W-mass listed here corresponds to the mass parameter in a Breit-Wigner distribution with mass-dependent width.' W WIDTH: 2.14 ± 0.05 OUR AVERAGE (GeV)",
+   "gamma_w": 2.14
+  },
+  "pdg2026-z-listing": {
+   "short": "PDG 2026 Z listing (34 MeV)",
+   "cite": "F. Takahashi et al. (Particle Data Group), Int. J. Mod. Phys. A 41, 2630011 (2026), Z boson listing",
+   "url": "https://pdg.lbl.gov/2026/listings/rpp2026-list-z-boson.pdf",
+   "sha256": "722e1189a0fccba45107521274c8e5988852987cf85353c7205eb2500b1deb08",
+   "doi": null,
+   "printed": "'The Z-boson mass listed here corresponds to the mass parameter in a Breit-Wigner distribution with mass dependent width. The value is 34 MeV greater than the real part of the position of the pole'",
+   "z_shift_gev": 0.034
+  },
+  "antusch2003-rg": {
+   "short": "Antusch et al., NPB 674 (2003) 401",
+   "cite": "S. Antusch, J. Kersten, M. Lindner, M. Ratz, 'Running neutrino masses, mixings and CP phases: analytical results and phenomenological consequences', Nucl. Phys. B 674 (2003) 401",
+   "url": "https://doi.org/10.1016/j.nuclphysb.2003.09.050",
+   "sha256": null,
+   "doi": "10.1016/j.nuclphysb.2003.09.050",
+   "printed": null,
+   "summary": "(paraphrase, not a print) the running of the mixing angles depends on the absolute neutrino masses and on the scale the boundary condition is set at; not used numerically here"
+  }
+ },
+ "unified_form": "No single physical correction emerged. The candidates that lower the total are both definition maps: they evaluate the measured quantity's exact published definition (PDG eqs. 12.3-12.4 for the CKM moduli; NuFIT's Δm²3ℓ ≡ Δm²31 with Δm²31 = Δm²32 + Δm²21) on FSOT's existing seeds instead of a truncated or differently labelled stand-in. That can be written as one layer, prediction = O_measured(FSOT seeds), where O is the observable's printed definition, and it adds no parameter. It is bookkeeping, not new physics, and it does not touch the real misses: H0 (an open tension), sin²θ23 (octant; running needs an unprinted absolute mass), D/H (FSOT's own cosmology leaves imply a baryon density far from Planck's, so the mainstream BBN chain makes D/H worse), V_ud (bounded by the row-1 theorem) and w_a (no toe-data measurement)."
+}

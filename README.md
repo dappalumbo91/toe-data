@@ -193,3 +193,7 @@ Missing pull draws that curve's quadrature remainder, sqrt(max(V_obs² − V_bar
 The blue curve on the galaxy disk is a frozen lognormal Φ(g_bar), with its numbers fixed on the even half of the science-sample names. The odd half is the check. That check does not put the outermost points inside the tabulated errors, and the curve is not a prediction.
 
 `dial_log.md` is the recurring record of tries, results, and the boundary that closes each one. Read it before fitting another galaxy function or rescoring a leaf.
+
+## FSOT refinement candidates (report-only)
+
+`python -m fsot_refine` writes `reports/fsot_refine.md` and `.json`: published pieces (exact CKM parametrisation, NuFIT's Δm²3ℓ definition, BBN η dependence, W/Z width scheme) added one at a time to the pinned engine's output and scored against the active dial rows. Every candidate is a proposal awaiting Damian's review; nothing there changes the engine, `lean_more.py`, a freeze, a rule, a gate, a tolerance or a stored prediction.
