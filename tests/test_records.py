@@ -8,7 +8,7 @@ from pathlib import Path
 
 from tests.helpers import ROOT, connect
 from toedata import labels, store
-from toedata.exact import as_text, parse_printed
+from toedata.exact import as_text, parse_printed, parse_single
 
 ROLES = {"measured", "definition", "bound", "measured_reference", "accepted_value", "catalog_row", "fit_coefficient",
          "standard_model_value", "review_average"}
@@ -36,7 +36,7 @@ class Records(unittest.TestCase):
 
     def test_exact_value_is_the_parse_of_the_printed_text(self):
         for r in store.records():
-            value, status = parse_printed(r["value_text"])
+            value, status = (parse_single if r["repo"] == "fsot-coffee" else parse_printed)(r["value_text"])
             if r["value_exact_status"] == "parse_mismatch":
                 continue
             self.assertEqual((r["value_exact"], r["value_exact_status"]), (as_text(value), status), r["id"])

@@ -74,3 +74,20 @@ def agrees(value: Fraction, real: float, rel: float = 1e-12) -> bool:
     if real == 0:
         return value == 0
     return abs(float(value) - real) <= rel * abs(real)
+
+
+_SINGLE = re.compile(r"[-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?")
+
+
+def parse_single(text: str | None) -> tuple[Fraction | None, str]:
+    """Strict form for spreadsheet cells: only a cell that is one plain number gets an exact value.
+
+    Ranges ("12-13"), bounds ("<0.1"), approximations ("~350"), percentages and
+    comma decimals have no single printed value, so they get status
+    "not_a_single_number" and no fraction.
+    """
+    if text is None or not str(text).strip():
+        return None, "empty"
+    if not _SINGLE.fullmatch(str(text).strip()):
+        return None, "not_a_single_number"
+    return parse_printed(text)

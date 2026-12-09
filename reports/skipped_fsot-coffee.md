@@ -1,0 +1,28 @@
+# Rows not imported from fsot-coffee@d5a3fbc:ALL_MEASUREMENTS.csv
+
+- ALL_MEASUREMENTS.csv:1288 M03-0323 cafestol presence: value cell is empty
+- ALL_MEASUREMENTS.csv:1289 M03-0324 16-O-methylcafestol presence: value cell is empty
+- ALL_MEASUREMENTS.csv:1290 M03-0325 16-O-methylkahweol presence: value cell is empty
+- ALL_MEASUREMENTS.csv:1291 M03-0326 theacrine presence: value cell is empty
+- ALL_MEASUREMENTS.csv:1445 BS-03-0149 Indonesian green coffee metabolite markers (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1685 BS-04-0030 cup acidity: slow-dried parchment controls vs wet-hulled (qualitative, measured): value cell is empty
+- ALL_MEASUREMENTS.csv:1706 BS-04-0051 chlorogenic acids: wet > semi-dry (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1707 BS-04-0052 trigonelline: wet > semi-dry (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1708 BS-04-0053 sucrose: wet < semi-dry (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1709 BS-04-0054 caffeine: no difference wet vs semi-dry (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1710 BS-04-0055 glucose and fructose: dry (natural) > wet (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1711 BS-04-0056 galactose, arabinose, mannose: same pattern as glucose/fructose (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1712 BS-04-0057 sucrose: not significantly affected by processing (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1713 BS-04-0058 germination initiated during post-harvest processing (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1716 BS-04-0061 organic acid/bioactive profile vs cup score (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1717 BS-04-0062 green-coffee volatiles lower in washed than natural (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:1718 BS-04-0063 green-coffee volatiles higher in washed than natural (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2981 BS-06-0008 nitrogenous (Maillard/Strecker) volatiles by process (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2982 BS-06-0009 furans by process (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2983 BS-06-0010 volatile phenols by process (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2984 BS-06-0011 maltol by process (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2985 BS-06-0012 alicyclic/unsaturated ketones by process (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2995 BS-06-0022 roasted-coffee volatiles differing natural vs washed (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2996 BS-06-0023 drivers of roasted-volatile differences (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2997 BS-06-0024 pyrazine fingerprint similarity Brazil vs Indonesia (qualitative): value cell is empty
+- ALL_MEASUREMENTS.csv:2998 BS-06-0025 existing Sumatra aroma-by-roast data in this folder (pointer): value cell is empty
