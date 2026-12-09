@@ -169,3 +169,41 @@ class Report(unittest.TestCase):
 
     def test_marked_report_only(self):
         self.assertIn("REPORT-ONLY", (ROOT / "reports" / "symreg_pilot.md").read_text(encoding="utf-8"))
+
+
+class Residuals(unittest.TestCase):
+    ROWS = [{"group": g, "z": float(i), "inputs": {"a": float(i % 3), "b": (None if i == 4 else 1.0)}} for i, g in
+            enumerate(["A", "A", "A", "B", "B", "C", "D", "D", "E", "F"])]
+
+    def test_folds(self):
+        from symreg import residuals as RS
+        each = RS.group_folds(self.ROWS, "each", 0)
+        self.assertEqual(len(each), 6)
+        bal = RS.group_folds(self.ROWS, "balanced", 3)
+        self.assertEqual(set().union(*bal), {"A", "B", "C", "D", "E", "F"})
+        self.assertEqual(sum(len(f) for f in bal), 6)
+
+    def test_missing_inputs_never_filled(self):
+        from symreg import residuals as RS
+        self.assertEqual(len(RS.complete(self.ROWS, ["a", "b"])), 9)
+        self.assertEqual(len(RS.complete(self.ROWS, ["a"])), 10)
+
+    def test_shuffle_keeps_residuals(self):
+        from symreg import residuals as RS
+        s = RS.shuffle_z(self.ROWS, 1)
+        self.assertEqual(sorted(r["z"] for r in s), sorted(r["z"] for r in self.ROWS))
+        self.assertEqual([r["inputs"] for r in s], [r["inputs"] for r in self.ROWS])
+
+    def test_chi2(self):
+        self.assertAlmostEqual(S.neg2loglik("chi2", [1.0, -2.0], [0.0, 0.0]), 5.0)
+
+    def test_v2_snapshot_locked(self):
+        e = C.lock_entries()["resid_v2.json"]
+        self.assertEqual(C.sha256(ROOT / "symreg" / "results" / "resid_v2_tables.json"), e["tables_sha256"])
+        cfg = C.load(ROOT / "symreg" / "configs" / "resid_v2.json")
+        self.assertRegex(cfg["origin_main_sha_at_lock"], r"^[0-9a-f]{40}$")
+
+    def test_sources_registered(self):
+        from symreg.sources import SOURCES
+        for k, s in SOURCES.items():
+            self.assertTrue(s["cite"] and s["url"] and s["printed"], k)

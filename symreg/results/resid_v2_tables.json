@@ -1,0 +1,4106 @@
+{
+ "external_all": [
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5128
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.1180",
+   "ref": "record:pgi.pdg2026.alpha_s_mz",
+   "sigma_label": "standard uncertainty",
+   "z": -0.1654
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "3477.23",
+   "ref": "measurement:325",
+   "sigma_label": "1sigma",
+   "z": -1.0
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.006",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.3088 +0.0067 −0.0066",
+   "ref": "measurement:375",
+   "sigma_label": "1sigma",
+   "z": -0.1678
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.007",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 4.4385
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.008",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.02248 +0.00055 −0.00059",
+   "ref": "measurement:383",
+   "sigma_label": "1sigma",
+   "z": -0.5128
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.009",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "212 +26 −36 deg",
+   "ref": "measurement:387",
+   "sigma_label": "1sigma",
+   "z": -0.4167
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.010",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.881 45",
+   "ref": "measurement:355",
+   "sigma_label": "1sigma",
+   "z": -3.8278
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.012",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.6847 ± 0.0073",
+   "ref": "measurement:407",
+   "sigma_label": "68pct",
+   "z": 0.198
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.013",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.9649 ± 0.0042",
+   "ref": "measurement:404",
+   "sigma_label": "68pct",
+   "z": -0.0086
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.014",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+   "ref": "measurement:408",
+   "sigma_label": "68pct",
+   "z": -0.0394
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.015",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.8111 ± 0.0060",
+   "ref": "measurement:406",
+   "sigma_label": "68pct",
+   "z": -0.2627
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.016",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 1.0
+   },
+   "measured": "0.245 ± 0.003",
+   "ref": "measurement:420",
+   "sigma_label": "1sigma",
+   "z": 0.3005
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.017",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "2.16 ± 0.07 MeV, CL = 90%",
+   "ref": "measurement:365",
+   "sigma_label": "90pct",
+   "z": 0.0035
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.018",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "4.70 ± 0.07 MeV, CL = 90%",
+   "ref": "measurement:366",
+   "sigma_label": "90pct",
+   "z": -0.3857
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.019",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "92.9 ± 0.7 MeV, CL = 90%",
+   "ref": "measurement:367",
+   "sigma_label": "90pct",
+   "z": 0.8857
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.020",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "1.273 ±0.005/−0.005 GeV",
+   "ref": "measurement:368",
+   "sigma_label": "pdg_mc",
+   "z": 1.4521
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.021",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "4.186 ±0.006/−0.006 GeV",
+   "ref": "measurement:369",
+   "sigma_label": "pdg_mc",
+   "z": -4.6667
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.022",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "172.6 ±0.27/−0.27 GeV",
+   "ref": "measurement:370",
+   "sigma_label": "pdg_mc",
+   "z": -1.3889
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.023",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "80.362 ±0.008/−0.008 GeV",
+   "ref": "measurement:372",
+   "sigma_label": "pdg_mc",
+   "z": 4.75
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.024",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "91.1879 ±0.002/−0.002 GeV",
+   "ref": "measurement:373",
+   "sigma_label": "pdg_mc",
+   "z": 6.05
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.025",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.22431 ± 0.00085",
+   "ref": "measurement:357",
+   "sigma_label": "1sigma",
+   "z": 0.2235
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.026",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(40.7 ± 1.3) × 10^-3",
+   "ref": "measurement:361",
+   "sigma_label": "1sigma",
+   "z": 1.1077
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.027",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(3.89 ± 0.16) × 10^-3",
+   "ref": "measurement:358",
+   "sigma_label": "1sigma",
+   "z": 0.3563
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.028",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(8.6 ± 0.2) × 10^-3",
+   "ref": "measurement:362",
+   "sigma_label": "1sigma",
+   "z": 0.285
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.029",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(41.5 ± 0.9) × 10^-3",
+   "ref": "measurement:363",
+   "sigma_label": "1sigma",
+   "z": 0.0444
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.030",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "1.002 ± 0.024",
+   "ref": "measurement:364",
+   "sigma_label": "1sigma",
+   "z": -0.1206
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "1776.93",
+   "ref": "record:pgi.pdg2026.m_tau",
+   "sigma_label": "standard uncertainty",
+   "z": 0.4336
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.9649 ± 0.0042",
+   "ref": "measurement:404",
+   "sigma_label": "68pct",
+   "z": 0.267
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.9649 ± 0.0042",
+   "ref": "measurement:404",
+   "sigma_label": "68pct",
+   "z": -0.014
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.7391
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -4.3509
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 0.0086
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.6847 ± 0.0073",
+   "ref": "measurement:407",
+   "sigma_label": "68pct",
+   "z": -2.4703
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.3153 ± 0.0073",
+   "ref": "measurement:405",
+   "sigma_label": "68pct",
+   "z": 2.4703
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.3153 ± 0.0073",
+   "ref": "measurement:405",
+   "sigma_label": "68pct",
+   "z": -0.3836
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.006",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.1200 ± 0.0012",
+   "ref": "measurement:400",
+   "sigma_label": "68pct",
+   "z": 0.8
+  },
+  {
+   "group": "NachoPeinador/Arithmetic-Vacuum-Alpha",
+   "id": "ext.NachoPeinador__Arithmetic-Vacuum-Alpha.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 1.381
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -0.3333
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "80.362 ±0.008/−0.008 GeV",
+   "ref": "measurement:372",
+   "sigma_label": "pdg_mc",
+   "z": 1.0
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.1180",
+   "ref": "record:pgi.pdg2026.alpha_s_mz",
+   "sigma_label": "standard uncertainty",
+   "z": 0.3333
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 0.7273
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.9649 ± 0.0042",
+   "ref": "measurement:404",
+   "sigma_label": "68pct",
+   "z": 0.0024
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.007",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "2.99 ± 0.17",
+   "ref": "measurement:412",
+   "sigma_label": "68pct",
+   "z": 0.0588
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.008",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.02237 ± 0.00015",
+   "ref": "measurement:399",
+   "sigma_label": "68pct",
+   "z": -1.8667
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.009",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.245 ± 0.003",
+   "ref": "measurement:420",
+   "sigma_label": "1sigma",
+   "z": 0.6333
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.010",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(25.08 ± 0.29) × 10^-6",
+   "ref": "measurement:419",
+   "sigma_label": "1sigma",
+   "z": 0.4138
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.011",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 1.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "(1.45 ± 0.25) × 10^-10",
+   "ref": "measurement:422",
+   "sigma_label": "1sigma",
+   "z": 0.6
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.012",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.6847 ± 0.0073",
+   "ref": "measurement:407",
+   "sigma_label": "68pct",
+   "z": 0.0274
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.013",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -3.6491
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.014",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+   "ref": "measurement:408",
+   "sigma_label": "68pct",
+   "z": -0.0185
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.015",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.832",
+   "ref": "record:pgi.planck2018.s_8",
+   "sigma_label": "68% interval",
+   "z": -5.5385
+  },
+  {
+   "group": "SNSFT/Substrate-Neutral-Structural-Foundation-Theory-SNSFT",
+   "id": "ext.SNSFT__Substrate-Neutral-Structural-Foundation-Theory-SNSFT.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 1.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -4.4286
+  },
+  {
+   "group": "Trinity-S-AI-DNA/trinity",
+   "id": "ext.Trinity-S-AI-DNA__trinity.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.1180",
+   "ref": "record:pgi.pdg2026.alpha_s_mz",
+   "sigma_label": "standard uncertainty",
+   "z": 0.1111
+  },
+  {
+   "group": "Trinity-S-AI-DNA/trinity",
+   "id": "ext.Trinity-S-AI-DNA__trinity.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -3.6667
+  },
+  {
+   "group": "Trinity-S-AI-DNA/trinity",
+   "id": "ext.Trinity-S-AI-DNA__trinity.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "3.16 e-5",
+   "ref": "record:pgi.pdg2026.ckm.jarlskog",
+   "sigma_label": "asymmetric standard uncertainty",
+   "z": -1.0909
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": -1.3324
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.6847 ± 0.0073",
+   "ref": "measurement:407",
+   "sigma_label": "68pct",
+   "z": 0.0471
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "2.72548 ± 0.00057 K",
+   "ref": "measurement:415",
+   "sigma_label": "1sigma",
+   "z": -0.0105
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.8111 ± 0.0060",
+   "ref": "measurement:406",
+   "sigma_label": "68pct",
+   "z": 0.205
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.006",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.832",
+   "ref": "record:pgi.planck2018.s_8",
+   "sigma_label": "68% interval",
+   "z": 0.02
+  },
+  {
+   "group": "dawnfield-institute/dawn-field-theory",
+   "id": "ext.dawnfield-institute__dawn-field-theory.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5128
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "1776.93",
+   "ref": "record:pgi.pdg2026.m_tau",
+   "sigma_label": "standard uncertainty",
+   "z": -0.2333
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "2.16 ± 0.07 MeV, CL = 90%",
+   "ref": "measurement:365",
+   "sigma_label": "90pct",
+   "z": -0.0286
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "4.70 ± 0.07 MeV, CL = 90%",
+   "ref": "measurement:366",
+   "sigma_label": "90pct",
+   "z": 0.1857
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "92.9 ± 0.7 MeV, CL = 90%",
+   "ref": "measurement:367",
+   "sigma_label": "90pct",
+   "z": 1.2857
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.006",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "1.273 ±0.005/−0.005 GeV",
+   "ref": "measurement:368",
+   "sigma_label": "pdg_mc",
+   "z": 0.16
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.007",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "4.186 ±0.006/−0.006 GeV",
+   "ref": "measurement:369",
+   "sigma_label": "pdg_mc",
+   "z": 1.3
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.008",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "172.6 ±0.27/−0.27 GeV",
+   "ref": "measurement:370",
+   "sigma_label": "pdg_mc",
+   "z": -0.3333
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.009",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -6.0476
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.010",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.3088 +0.0067 −0.0066",
+   "ref": "measurement:375",
+   "sigma_label": "1sigma",
+   "z": -0.147
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.011",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 5.3759
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.012",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.02248 +0.00055 −0.00059",
+   "ref": "measurement:383",
+   "sigma_label": "1sigma",
+   "z": -0.9831
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.013",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "212 +26 −36 deg",
+   "ref": "measurement:387",
+   "sigma_label": "1sigma",
+   "z": 2.4515
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.014",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.1180",
+   "ref": "record:pgi.pdg2026.alpha_s_mz",
+   "sigma_label": "standard uncertainty",
+   "z": 0.7778
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.015",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": 1.0833
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.016",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "80.362 ±0.008/−0.008 GeV",
+   "ref": "measurement:372",
+   "sigma_label": "pdg_mc",
+   "z": -0.75
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.017",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "91.1879 ±0.002/−0.002 GeV",
+   "ref": "measurement:373",
+   "sigma_label": "pdg_mc",
+   "z": 0.55
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.018",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "6.674 30 e-11",
+   "ref": "measurement:253",
+   "sigma_label": "1sigma",
+   "z": -2.4267
+  },
+  {
+   "group": "lit:shaposhnikov-wetterich-2010",
+   "id": "ext.literature__shaposhnikov-wetterich-2010.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 7.9091
+  },
+  {
+   "group": "mickzaw-ctrl/spin10-toe",
+   "id": "ext.mickzaw-ctrl__spin10-toe.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.9649 ± 0.0042",
+   "ref": "measurement:404",
+   "sigma_label": "68pct",
+   "z": 0.4286
+  },
+  {
+   "group": "oldrich-research/gravitational-constant-relation",
+   "id": "ext.oldrich-research__gravitational-constant-relation.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "6.674 30 e-11",
+   "ref": "measurement:253",
+   "sigma_label": "1sigma",
+   "z": 0.0819
+  },
+  {
+   "group": "pajuhaan/AlphaEmergent",
+   "id": "ext.pajuhaan__AlphaEmergent.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -0.3333
+  },
+  {
+   "group": "project-89/coherence-lattice-alpha",
+   "id": "ext.project-89__coherence-lattice-alpha.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -8.4286
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.1180",
+   "ref": "record:pgi.pdg2026.alpha_s_mz",
+   "sigma_label": "standard uncertainty",
+   "z": -0.1111
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": 0.0
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "172.6 ±0.27/−0.27 GeV",
+   "ref": "measurement:370",
+   "sigma_label": "pdg_mc",
+   "z": 0.3333
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "4.186 ±0.006/−0.006 GeV",
+   "ref": "measurement:369",
+   "sigma_label": "pdg_mc",
+   "z": -1.0
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.005",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "3.16 e-5",
+   "ref": "record:pgi.pdg2026.ckm.jarlskog",
+   "sigma_label": "asymmetric standard uncertainty",
+   "z": -0.7273
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.006",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 0.9818
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.2174
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -2.5965
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.5217
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.004",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 1.0,
+    "g_input": 0.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -3.8246
+  },
+  {
+   "group": "wangyi-fudan/alpha",
+   "id": "ext.wangyi-fudan__alpha.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 1.0,
+    "g_output_claimed": 0.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 1.3862
+  },
+  {
+   "group": "wilcompute/W33-Theory",
+   "id": "ext.wilcompute__W33-Theory.001",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 4.0271
+  },
+  {
+   "group": "wilcompute/W33-Theory",
+   "id": "ext.wilcompute__W33-Theory.002",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "172.6 ±0.27/−0.27 GeV",
+   "ref": "measurement:370",
+   "sigma_label": "pdg_mc",
+   "z": 4.9926
+  },
+  {
+   "group": "wilcompute/W33-Theory",
+   "id": "ext.wilcompute__W33-Theory.003",
+   "input_sources": {
+    "g_conditional": "external-theories",
+    "g_fit": "external-theories",
+    "g_input": "external-theories",
+    "g_output_claimed": "external-theories",
+    "g_selected_relation": "external-theories"
+   },
+   "inputs": {
+    "g_conditional": 0.0,
+    "g_fit": 0.0,
+    "g_input": 0.0,
+    "g_output_claimed": 1.0,
+    "g_selected_relation": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5167
+  }
+ ],
+ "external_dropped": [
+  {
+   "id": "ext.Arithmon__K7.003",
+   "reason": "|z| = 1.286e+05 > 10 (gross miss, kept as data, not regressed)",
+   "z": -128571.2701
+  },
+  {
+   "id": "ext.Arithmon__K7.005",
+   "reason": "|z| = 5.295e+04 > 10 (gross miss, kept as data, not regressed)",
+   "z": 52950.8786
+  },
+  {
+   "id": "ext.Arithmon__K7.011",
+   "reason": "|z| = 15.08 > 10 (gross miss, kept as data, not regressed)",
+   "z": 15.0774
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.002",
+   "reason": "|z| = 5.398e+06 > 10 (gross miss, kept as data, not regressed)",
+   "z": 5397700.0
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.007",
+   "reason": "|z| = 18.36 > 10 (gross miss, kept as data, not regressed)",
+   "z": -18.3636
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.008",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.MettaMazza__SFT-v3.009",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.006",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.016",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.Panta-Rhei-Research__site.017",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.SergeyMatershov__sigma-omega4-theory.001",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.Trinity-S-AI-DNA__trinity.001",
+   "reason": "|z| = 8.354e+04 > 10 (gross miss, kept as data, not regressed)",
+   "z": -83544.5625
+  },
+  {
+   "id": "ext.amermansourai-a11y__QACavity.001",
+   "reason": "|z| = 4.082e+04 > 10 (gross miss, kept as data, not regressed)",
+   "z": 40823.5521
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.002",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.007",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.brandonmccraryresearch-cloud__Final-Intrinsic-Resonance-Holography.001",
+   "reason": "|z| = 39.19 > 10 (gross miss, kept as data, not regressed)",
+   "z": 39.1905
+  },
+  {
+   "id": "ext.eldmani__cpt-theory.001",
+   "reason": "|z| = 403.7 > 10 (gross miss, kept as data, not regressed)",
+   "z": -403.6667
+  },
+  {
+   "id": "ext.kuwrom__one-field.001",
+   "reason": "|z| = 10.65 > 10 (gross miss, kept as data, not regressed)",
+   "z": 10.6522
+  },
+  {
+   "id": "ext.lambdamikel__heim-mass-formula-reconsidered.001",
+   "reason": "|z| = 515.4 > 10 (gross miss, kept as data, not regressed)",
+   "z": 515.381
+  },
+  {
+   "id": "ext.literature__wyler-1969.001",
+   "reason": "|z| = 3965 > 10 (gross miss, kept as data, not regressed)",
+   "z": 3965.381
+  },
+  {
+   "id": "ext.mickzaw-ctrl__spin10-toe.002",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.oldrich-research__gravitational-constant-relation.002",
+   "reason": "no numeric z (limit or not testable)"
+  },
+  {
+   "id": "ext.wilcompute__W33-Theory.004",
+   "reason": "|z| = 1.714e+06 > 10 (gross miss, kept as data, not regressed)",
+   "z": -1714200.0
+  }
+ ],
+ "h0_probes": [
+  {
+   "group": "CMB only",
+   "id": "#408 planck_2018_lcdm",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "planck2018-zstar"
+    ],
+    "z_lo": [
+     "planck2018-zstar"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": 1089.92,
+    "z_lo": 1089.92
+   },
+   "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": 2.0092510441234563
+  },
+  {
+   "group": "distance ladder",
+   "id": "#409 h0dn_2026_local",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "H0DN 2026 not fetched; no printed Hubble-flow redshift range in toe-data",
+    "z_lo": "H0DN 2026 not fetched; no printed Hubble-flow redshift range in toe-data"
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -6.240746217497943
+  },
+  {
+   "group": "CMB only",
+   "id": "#410 h0dn_quoted_early",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "quoted CMB value; its data set's z* is not printed in a fetched source",
+    "z_lo": "quoted CMB value; its data set's z* is not printed in a fetched source"
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "67.24 ± 0.35 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": 3.4428444680762027
+  },
+  {
+   "group": "BAO-based",
+   "id": "#411 desi_dr2_bbn_bao",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "desi-dr2-zeff"
+    ],
+    "z_lo": [
+     "desi-dr2-zeff"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": 2.33,
+    "z_lo": 0.295
+   },
+   "measured": "68.51 ± 0.58 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -0.11207661409196429
+  },
+  {
+   "group": "BAO-based",
+   "id": "#438 planck_2018_lensing_bao",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "the BAO redshifts behind this Planck column are not printed in a fetched source",
+    "z_lo": "the BAO redshifts behind this Planck column are not printed in a fetched source"
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "67.9 +1.2 −1.3 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": 0.45416296985555016
+  },
+  {
+   "group": "lensing time delay",
+   "id": "#5574 tdcosmo_2025_flat_lcdm",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "tdcosmo2025-lenses"
+    ],
+    "z_lo": [
+     "tdcosmo2025-lenses"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": 0.745,
+    "z_lo": 0.228
+   },
+   "measured": "71.6 +3.9 −3.3 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -0.9560619503555542
+  },
+  {
+   "group": "lensing time delay",
+   "id": "#5575 h0licow_xiii_2020_flat_lcdm",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "wong2020-lenses"
+    ],
+    "z_lo": [
+     "wong2020-lenses"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": 0.745,
+    "z_lo": 0.295
+   },
+   "measured": "73.3 +1.7 −1.8 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -2.697224686762962
+  },
+  {
+   "group": "masers",
+   "id": "#5576 mcp_2020_fiducial",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "Pesce et al. 2020 prints velocities, not redshifts",
+    "z_lo": "Pesce et al. 2020 prints velocities, not redshifts"
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "73.9 ± 3.0 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -1.81833481205778
+  },
+  {
+   "group": "standard sirens",
+   "id": "#5577 gw170817_bright_siren",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "Abbott et al. 2017 prints a Hubble-flow velocity, not a redshift",
+    "z_lo": "Abbott et al. 2017 prints a Hubble-flow velocity, not a redshift"
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "70.0 +12.0 −8.0 km s^-1 Mpc^-1",
+   "sigma_label": "68.3pct_credible",
+   "z": -0.19437555452166677
+  },
+  {
+   "group": "standard sirens",
+   "id": "#5578 gwtc3_spectral_with_gw170817",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "no single printed redshift range extracted from GWTC-3 cosmology",
+    "z_lo": "no single printed redshift range extracted from GWTC-3 cosmology"
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "68 +12 −8 km s^-1 Mpc^-1",
+   "sigma_label": "68pct_credible",
+   "z": 0.037082963652222155
+  },
+  {
+   "group": "standard sirens",
+   "id": "#5579 gwtc3_galaxy_catalog_gladeplus",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "no single printed redshift range extracted from GWTC-3 cosmology",
+    "z_lo": "no single printed redshift range extracted from GWTC-3 cosmology"
+   },
+   "inputs": {
+    "uses_rd": 0.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "68 +8 −6 km s^-1 Mpc^-1",
+   "sigma_label": "68pct_credible",
+   "z": 0.05562444547833323
+  },
+  {
+   "group": "BAO-based",
+   "id": "DESI DR2 eq. (20), DESI+BBN+θ*",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "desi-dr2-zeff",
+     "planck2018-zstar"
+    ],
+    "z_lo": [
+     "desi-dr2-zeff",
+     "planck2018-zstar"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": 1089.92,
+    "z_lo": 0.295
+   },
+   "measured": "68.45 ± 0.47",
+   "sigma_label": "as printed in the source (bh_expansion CONTEXT)",
+   "z": -0.010647736539014921
+  },
+  {
+   "group": "BAO-based",
+   "id": "DESI DR2 eq. (21), DESI+CMB (flat ΛCDM)",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": [
+     "desi-dr2-zeff",
+     "planck2018-zstar"
+    ],
+    "z_lo": [
+     "desi-dr2-zeff",
+     "planck2018-zstar"
+    ]
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": 1089.92,
+    "z_lo": 0.295
+   },
+   "measured": "68.17 ± 0.28",
+   "sigma_label": "as printed in the source (bh_expansion CONTEXT)",
+   "z": 0.9821270136666574
+  },
+  {
+   "group": "BAO-based",
+   "id": "Planck 2018 VI Table 2, TT,TE,EE+lowE+lensing+BAO",
+   "input_sources": {
+    "uses_rd": "config h0_uses_sound_horizon (from the class label the row's own source states)",
+    "z_hi": "the BAO redshifts behind this Planck column are not printed in a fetched source",
+    "z_lo": "the BAO redshifts behind this Planck column are not printed in a fetched source"
+   },
+   "inputs": {
+    "uses_rd": 1.0,
+    "z_hi": null,
+    "z_lo": null
+   },
+   "measured": "67.66 ± 0.42",
+   "sigma_label": "as printed in the source (bh_expansion CONTEXT)",
+   "z": 1.8690370567301648
+  }
+ ],
+ "inputs_hashes": {
+  "reports/external_theories.json": "7c17afd440073cf7951fe60a95182256e7580c3b9728954785d5fa0b1285ee1e",
+  "reports/fsot_data_map.json": "6765019ae6c01e27175bd9d3fedb8b41207331072878ec68a39c084cd02decf3"
+ },
+ "leaves36": [
+  {
+   "group": "constants",
+   "id": "m_e|codata_2022",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 16.0,
+    "dimensionless": 0.0
+   },
+   "measured": "9.109 383 7139 e-31",
+   "sigma_label": "1sigma",
+   "z": -0.5182871276816661
+  },
+  {
+   "group": "constants",
+   "id": "m_p|codata_2022",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 13.0,
+    "dimensionless": 0.0
+   },
+   "measured": "938.272 089 43",
+   "sigma_label": "1sigma",
+   "z": -0.5505488968929999
+  },
+  {
+   "group": "constants",
+   "id": "m_mu|codata_2022",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 14.0,
+    "dimensionless": 0.0
+   },
+   "measured": "105.658 3755",
+   "sigma_label": "1sigma",
+   "z": -0.25870065201161196
+  },
+  {
+   "group": "particle",
+   "id": "m_tau|pdg_mc_2026",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 6.0,
+    "dimensionless": 0.0
+   },
+   "measured": "1.77693 ±9e-05/−9e-05 GeV",
+   "sigma_label": "pdg_mc",
+   "z": 0.7960020259280122
+  },
+  {
+   "group": "constants",
+   "id": "G|codata_2022",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 13.0,
+    "dimensionless": 0.0
+   },
+   "measured": "6.674 30 e-11",
+   "sigma_label": "1sigma",
+   "z": 0.05700418876566617
+  },
+  {
+   "group": "particle",
+   "id": "m_W|pdg_mc_2026",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 8.0,
+    "dimensionless": 0.0
+   },
+   "measured": "80.362 ±0.008/−0.008 GeV",
+   "sigma_label": "pdg_mc",
+   "z": 0.84399052060391
+  },
+  {
+   "group": "particle",
+   "id": "m_Z|pdg_mc_2026",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 10.0,
+    "dimensionless": 0.0
+   },
+   "measured": "91.1879 ±0.002/−0.002 GeV",
+   "sigma_label": "pdg_mc",
+   "z": -0.2648202758024354
+  },
+  {
+   "group": "particle",
+   "id": "m_H|pdg_mc_2026",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 10.0,
+    "dimensionless": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "sigma_label": "pdg_mc",
+   "z": 0.8348865417007997
+  },
+  {
+   "group": "particle",
+   "id": "m_t|pdg_mc_2026",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 0.0
+   },
+   "measured": "172.6 ±0.27/−0.27 GeV",
+   "sigma_label": "pdg_mc",
+   "z": -0.14772026203375946
+  },
+  {
+   "group": "early",
+   "id": "N_eff|planck_plus_bao",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 1.0
+   },
+   "measured": "2.99 ± 0.17",
+   "sigma_label": "68pct",
+   "z": 0.3243188440972175
+  },
+  {
+   "group": "early",
+   "id": "Y_p|pdg_2026_recommended",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 2.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.245 ± 0.003",
+   "sigma_label": "1sigma",
+   "z": -0.07300051674767143
+  },
+  {
+   "group": "late",
+   "id": "Omega_L|ttteee_lowE_lensing",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.6847 ± 0.0073",
+   "sigma_label": "68pct",
+   "z": -0.26903587187971495
+  },
+  {
+   "group": "late",
+   "id": "Omega_m|ttteee_lowE_lensing",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.3153 ± 0.0073",
+   "sigma_label": "68pct",
+   "z": 0.003998389726936905
+  },
+  {
+   "group": "early",
+   "id": "omega_c|ttteee_lowE_lensing",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.1200 ± 0.0012",
+   "sigma_label": "68pct",
+   "z": 0.48818341378191005
+  },
+  {
+   "group": "late",
+   "id": "sigma8|ttteee_lowE_lensing",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.8111 ± 0.0060",
+   "sigma_label": "68pct",
+   "z": -0.45302676487555626
+  },
+  {
+   "group": "early",
+   "id": "tau_re|ttteee_lowE_lensing",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.0544 ± 0.0073",
+   "sigma_label": "68pct",
+   "z": -0.00047212297149774017
+  },
+  {
+   "group": "particle",
+   "id": "Vus|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.22431 ± 0.00085",
+   "sigma_label": "1sigma",
+   "z": 0.9876929892813571
+  },
+  {
+   "group": "particle",
+   "id": "Vcd|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.2247 ± 0.0022",
+   "sigma_label": "1sigma",
+   "z": 0.20433592767688724
+  },
+  {
+   "group": "particle",
+   "id": "Vub|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 7.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(3.89 ± 0.16) × 10^-3",
+   "sigma_label": "1sigma",
+   "z": -0.9250407966666777
+  },
+  {
+   "group": "particle",
+   "id": "Vcs|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 7.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.969 ± 0.005",
+   "sigma_label": "1sigma",
+   "z": 0.8846254443439561
+  },
+  {
+   "group": "particle",
+   "id": "Vcb|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(40.7 ± 1.3) × 10^-3",
+   "sigma_label": "1sigma",
+   "z": 0.9183993261035708
+  },
+  {
+   "group": "particle",
+   "id": "Vtd|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 8.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(8.6 ± 0.2) × 10^-3",
+   "sigma_label": "1sigma",
+   "z": 0.006827892422012205
+  },
+  {
+   "group": "particle",
+   "id": "Vts|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 9.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(41.5 ± 0.9) × 10^-3",
+   "sigma_label": "1sigma",
+   "z": -0.36701384658858105
+  },
+  {
+   "group": "particle",
+   "id": "Vtb|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 6.0,
+    "dimensionless": 1.0
+   },
+   "measured": "1.002 ± 0.024",
+   "sigma_label": "1sigma",
+   "z": -0.1198979262408926
+  },
+  {
+   "group": "particle",
+   "id": "sin2_12|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 2.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.3088 +0.0067 −0.0066",
+   "sigma_label": "1sigma",
+   "z": -0.27811669865127653
+  },
+  {
+   "group": "particle",
+   "id": "sin2_13|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.02248 +0.00055 −0.00059",
+   "sigma_label": "1sigma",
+   "z": -0.8147130659189286
+  },
+  {
+   "group": "particle",
+   "id": "dm2_21|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 4.0,
+    "dimensionless": 0.0
+   },
+   "measured": "7.537 +0.094 −0.10 × 10^-5 eV^2",
+   "sigma_label": "1sigma",
+   "z": -0.12328754635423901
+  },
+  {
+   "group": "particle",
+   "id": "dm2_3l|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 11.0,
+    "dimensionless": 0.0
+   },
+   "measured": "+2.511 +0.021 −0.020 × 10^-3 eV^2",
+   "sigma_label": "1sigma",
+   "z": 0.3955377210376374
+  },
+  {
+   "group": "particle",
+   "id": "delta_cp|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 0.0
+   },
+   "measured": "212 +26 −36 deg",
+   "sigma_label": "1sigma",
+   "z": -0.4194279564041447
+  },
+  {
+   "group": "late",
+   "id": "H0|planck_2018_lcdm",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 5.0,
+    "dimensionless": 0.0
+   },
+   "measured": "67.36 ± 0.54 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": 2.0092510441234563
+  },
+  {
+   "group": "late",
+   "id": "H0|h0dn_2026_local",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 5.0,
+    "dimensionless": 0.0
+   },
+   "measured": "73.50 ± 0.81 km s^-1 Mpc^-1",
+   "sigma_label": "68pct",
+   "z": -6.240746217497943
+  },
+  {
+   "group": "particle",
+   "id": "Vud|pdg_2026_magnitude",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.97367 ± 0.00032",
+   "sigma_label": "1sigma",
+   "z": 2.044436523468418
+  },
+  {
+   "group": "particle",
+   "id": "sin2_23|with_SK_NO",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 3.0,
+    "dimensionless": 1.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "sigma_label": "1sigma",
+   "z": 4.526240779322027
+  },
+  {
+   "group": "early",
+   "id": "D_H|pdg_2026_recommended",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 5.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(25.08 ± 0.29) × 10^-6",
+   "sigma_label": "1sigma",
+   "z": 1.2649167566103645
+  },
+  {
+   "group": "early",
+   "id": "Li7_H|pdg_2026_lower_bound",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 0.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(1.45 ± 0.25) × 10^-10",
+   "sigma_label": "1sigma",
+   "z": 0.0
+  },
+  {
+   "group": "early",
+   "id": "Li7_H|pdg_2026_recommended",
+   "input_sources": {
+    "blocks": "fsot-audit-scorecard",
+    "dimensionless": "toedata-observable-domain"
+   },
+   "inputs": {
+    "blocks": 0.0,
+    "dimensionless": 1.0
+   },
+   "measured": "(1.45 ± 0.25) × 10^-10",
+   "sigma_label": "1sigma",
+   "z": 16.188011096922796
+  }
+ ],
+ "origin_main_sha": "50d6854bb32d02df2496ad436a5ae624a7707c52",
+ "shared_legend": {
+  "q00": "measurement:158 (1/alpha(0))",
+  "q01": "record:pgi.pdg2026.sin2_theta_w (sin^2 theta_W (MSbar, M_Z))",
+  "q02": "measurement:379 (sin^2 theta_23)",
+  "q03": "record:pgi.desi_dr2.cmb.w0 (w_0)",
+  "q04": "record:pgi.desi_dr2.cmb_desy5.w0 (w_0)",
+  "q05": "record:pgi.desi_dr2.cmb_pantheonplus.w0 (w_0)",
+  "q06": "record:pgi.desi_dr2.cmb_union3.w0 (w_0)",
+  "q07": "measurement:371 (m_H)",
+  "q08": "record:pgi.desi_dr2.cmb.wa (w_a)",
+  "q09": "record:pgi.desi_dr2.cmb_desy5.wa (w_a)",
+  "q10": "record:pgi.desi_dr2.cmb_pantheonplus.wa (w_a)",
+  "q11": "record:pgi.desi_dr2.cmb_union3.wa (w_a)"
+ },
+ "shared_shape": [
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5128
+  },
+  {
+   "group": "Arithmon/K7",
+   "id": "ext.Arithmon__K7.007",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 1.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 4.4385
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.004",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 1.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.7391
+  },
+  {
+   "group": "FloatingPragma/observer-patch-holography",
+   "id": "ext.FloatingPragma__observer-patch-holography.005",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 1.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -4.3509
+  },
+  {
+   "group": "MettaMazza/SFT-v3",
+   "id": "ext.MettaMazza__SFT-v3.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 0.0086
+  },
+  {
+   "group": "NachoPeinador/Arithmetic-Vacuum-Alpha",
+   "id": "ext.NachoPeinador__Arithmetic-Vacuum-Alpha.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 1.381
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -0.3333
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.004",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 1.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 0.7273
+  },
+  {
+   "group": "Panta-Rhei-Research/site",
+   "id": "ext.Panta-Rhei-Research__site.013",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 1.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -3.6491
+  },
+  {
+   "group": "SNSFT/Substrate-Neutral-Structural-Foundation-Theory-SNSFT",
+   "id": "ext.SNSFT__Substrate-Neutral-Structural-Foundation-Theory-SNSFT.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -4.4286
+  },
+  {
+   "group": "Trinity-S-AI-DNA/trinity",
+   "id": "ext.Trinity-S-AI-DNA__trinity.003",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -3.6667
+  },
+  {
+   "group": "bookwormseagull1980/coarse-graining-genesis",
+   "id": "ext.bookwormseagull1980__coarse-graining-genesis.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 1.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": -1.3324
+  },
+  {
+   "group": "dawnfield-institute/dawn-field-theory",
+   "id": "ext.dawnfield-institute__dawn-field-theory.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5128
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.009",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -6.0476
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.011",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 1.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 5.3759
+  },
+  {
+   "group": "kuwrom/one-field",
+   "id": "ext.kuwrom__one-field.015",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": 1.0833
+  },
+  {
+   "group": "lit:shaposhnikov-wetterich-2010",
+   "id": "ext.literature__shaposhnikov-wetterich-2010.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 1.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 7.9091
+  },
+  {
+   "group": "pajuhaan/AlphaEmergent",
+   "id": "ext.pajuhaan__AlphaEmergent.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -0.3333
+  },
+  {
+   "group": "project-89/coherence-lattice-alpha",
+   "id": "ext.project-89__coherence-lattice-alpha.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": -8.4286
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.002",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": 0.0
+  },
+  {
+   "group": "sys1own/shbt-precision",
+   "id": "ext.sys1own__shbt-precision.006",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 1.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "125.13 ±0.11/−0.11 GeV",
+   "ref": "measurement:371",
+   "sigma_label": "pdg_mc",
+   "z": 0.9818
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 1.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.2174
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.002",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 1.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -2.5965
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.003",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 1.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.86",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.wa",
+   "sigma_label": "68% interval",
+   "z": 3.5217
+  },
+  {
+   "group": "unityequilibrium/UnityEquilibriumTheory",
+   "id": "ext.unityequilibrium__UnityEquilibriumTheory.004",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 1.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "-0.752",
+   "ref": "record:pgi.desi_dr2.cmb_desy5.w0",
+   "sigma_label": "68% interval",
+   "z": -3.8246
+  },
+  {
+   "group": "wangyi-fudan/alpha",
+   "id": "ext.wangyi-fudan__alpha.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 1.0,
+    "q01": 0.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "137.035 999 177",
+   "ref": "measurement:158",
+   "sigma_label": "1sigma",
+   "z": 1.3862
+  },
+  {
+   "group": "wilcompute/W33-Theory",
+   "id": "ext.wilcompute__W33-Theory.001",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 0.0,
+    "q02": 1.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.470 +0.017 −0.014",
+   "ref": "measurement:379",
+   "sigma_label": "1sigma",
+   "z": 4.0271
+  },
+  {
+   "group": "wilcompute/W33-Theory",
+   "id": "ext.wilcompute__W33-Theory.003",
+   "input_sources": {
+    "q00": "external-theories",
+    "q01": "external-theories",
+    "q02": "external-theories",
+    "q03": "external-theories",
+    "q04": "external-theories",
+    "q05": "external-theories",
+    "q06": "external-theories",
+    "q07": "external-theories",
+    "q08": "external-theories",
+    "q09": "external-theories",
+    "q10": "external-theories",
+    "q11": "external-theories"
+   },
+   "inputs": {
+    "q00": 0.0,
+    "q01": 1.0,
+    "q02": 0.0,
+    "q03": 0.0,
+    "q04": 0.0,
+    "q05": 0.0,
+    "q06": 0.0,
+    "q07": 0.0,
+    "q08": 0.0,
+    "q09": 0.0,
+    "q10": 0.0,
+    "q11": 0.0
+   },
+   "measured": "0.231 22",
+   "ref": "record:pgi.pdg2026.sin2_theta_w",
+   "sigma_label": "standard uncertainty",
+   "z": -7.5167
+  }
+ ]
+}

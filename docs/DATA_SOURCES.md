@@ -81,11 +81,11 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `vendor/nufit-6.1-chi2/v61_TByes_NO_T13_1d.tsv` | 1,623 | `fe57f32277e8f8ddc3400b1c74424f4a9c7e18fb26f527f4cad2a8ba68975819` |
 | `vendor/nufit-6.1-chi2/v61_TByes_NO_T23_1d.tsv` | 1,489 | `9ea7b9b23eed8a7156f5b4dbfbe3117e69d1fdd627531dc0bbe940d7038755d6` |
 | `vendor/references/SOURCES.md` | 1,468 | `7385dc5ccf01841f3667d110bdd34301650a499d034109ecb1d6fdf3f0ef5aa5` |
-| `vendor/references/fetch_log.jsonl` | 78,872 | `fb6b7a5da7a6fae2e50a2aeea2df0bd1833d858e89711009b2e521027a274657` |
+| `vendor/references/fetch_log.jsonl` | 82,855 | `942e28cabb01fb60aefb149b949ffef36faeaf06262fbcbb731c060d38da0511` |
 
 ## 2. Cited sources by module
 
-162 cited sources; 0 without a stored copy or reference. Status: **stored** = a copy is committed; **reference with sha256** = fetched, checksum recorded, not committed (size or licence); **not fetchable** = book, paywall or bot check, reason recorded in the fetch log.
+172 cited sources; 0 without a stored copy or reference. Status: **stored** = a copy is committed; **reference with sha256** = fetched, checksum recorded, not committed (size or licence); **not fetchable** = book, paywall or bot check, reason recorded in the fetch log.
 
 | id | citation | DOI | arXiv | printed text kept | status |
 |---|---|---|---|---|---|
@@ -216,6 +216,16 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `fsot_rebuild:damone2018` | L. Damone et al. (n_TOF), PRL 121, 042701 (2018), 7Be(n,p)7Li cross section and the cosmological lithium problem (doi:10.1103/PhysRevLett.121.042701, arXiv:1803 | 10.1103/PhysRevLett.121.042701 | 1803.05701 | no | reference, not fetchable (reason recorded) |
 | `fsot_rebuild:molaro2024` | P. Molaro et al., A&A 690, A38 (2024), interstellar lithium toward Sk 143 in the SMC (arXiv:2407.10818) |  | 2407.10818 | no | reference, not fetchable (reason recorded) |
 | `fsot_rebuild:gross-vitells2010` | E. Gross, O. Vitells, EPJC 70, 525 (2010), trial factors for the look-elsewhere effect (doi:10.1140/epjc/s10052-010-1470-8, arXiv:1005.1891) | 10.1140/epjc/s10052-010-1470-8 | 1005.1891 | no | reference, not fetchable (reason recorded) |
+| `symreg:planck2018-zstar` | Planck Collaboration, Planck 2018 results VI, A&A 641, A6 (2020), Table 2 (TT,TE,EE+lowE+lensing) (doi:10.1051/0004-6361/201833910, arXiv:1807.06209) | 10.1051/0004-6361/201833910 | 1807.06209 | yes | reference, not fetchable (reason recorded) |
+| `symreg:desi-dr2-zeff` | DESI Collaboration, DESI DR2 Results II, Phys. Rev. D 112, 083515 (2025), Table IV (doi:10.1103/tr6y-kpc6, arXiv:2503.14738) | 10.1103/tr6y-kpc6 | 2503.14738 | yes | reference, not fetchable (reason recorded) |
+| `symreg:wong2020-lenses` | K. C. Wong et al., H0LiCOW XIII, MNRAS 498, 1420 (2020), Table 1 (arXiv:1907.04869) |  | 1907.04869 | yes | reference with sha256 |
+| `symreg:tdcosmo2025-lenses` | TDCOSMO Collaboration (S. Birrer et al.), arXiv:2506.03023 (A&A 2025), Table A.1, time-delay lenses |  | 2506.03023 | yes | reference with sha256 |
+| `symreg:pesce2020-masers` | D. W. Pesce et al., ApJL 891, L1 (2020) (arXiv:2001.09213) |  | 2001.09213 | yes | reference with sha256 |
+| `symreg:abbott2017-gw170817` | B. P. Abbott et al., Nature 551, 85 (2017) (arXiv:1710.05835) |  | 1710.05835 | yes | reference with sha256 |
+| `symreg:gwtc3-cosmo` | R. Abbott et al. (LVK), ApJ 949, 76 (2023) (arXiv:2111.03604) |  | 2111.03604 | yes | reference with sha256 |
+| `symreg:toedata-observable-domain` | toe-data observable table (schema.sql `observable.domain_id`, `observable.dimensionless`; data/ rows built into toe.sqlite) |  |  | yes | reference, not fetchable (reason recorded) |
+| `symreg:fsot-audit-scorecard` | toe-data reports/fsot_data_map.json scorecard (fsot_audit), from the pinned FSOT-2.1-Lean engine AEB2AD (engine/FSOT-2.1-Lean, PROVENANCE.json) |  |  | yes | reference, not fetchable (reason recorded) |
+| `symreg:external-theories` | toe-data data/external_theories/*.jsonl scored by toedata/external.py (reports/external_theories.json) |  |  | yes | reference, not fetchable (reason recorded) |
 | `ledger:bothwell-2022` | Millimetre-scale gravitational redshift. Bothwell et al., Nature 602, 420 (2022) | 10.1038/s41586-021-04349-7 |  | yes | reference with sha256 |
 | `ledger:carullo-2019` | Observational black hole spectroscopy of GW150914. G. Carullo, W. Del Pozzo, and J. Veitch, Phys. Rev. D 99, 123029 (2019). Erratum: Phys. Rev. D 100, 089903 (2 |  | 1902.07527 | yes | reference with sha256 |
 | `ledger:cern-open` | CERN Open Data and PDG cross-section listings. Scattering cross sections are a compilation, not one number. PDG listings plus CERN Open Data. |  |  | yes | reference with sha256 |
@@ -426,3 +436,13 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `fsot_rebuild:damone2018` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
 | `fsot_rebuild:molaro2024` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
 | `fsot_rebuild:gross-vitells2010` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `symreg:wong2020-lenses` | https://arxiv.org/pdf/1907.04869v2 | 200 | 2097870 | `879f65dc8d29b1dd11b46ed7f15f8fbffb498d4d8695826876a64396660f4623` | 2026-12-09T23:20:00Z | http://arxiv.org/licenses/nonexclusive-distrib/1.0/ | reference only (size or licence); re-fetch with the url and compare sha256; printed values used are quoted in symreg/sources.py |
+| `symreg:tdcosmo2025-lenses` | https://arxiv.org/pdf/2506.03023v4 | 200 | 2284140 | `e94a728864f3afe9cc7672b97918ff366863a55df183ba116c3ceff526a7f5c7` | 2026-12-09T23:20:00Z | http://arxiv.org/licenses/nonexclusive-distrib/1.0/ | reference only (size or licence); re-fetch with the url and compare sha256; printed values used are quoted in symreg/sources.py |
+| `symreg:pesce2020-masers` | https://arxiv.org/pdf/2001.09213v2 | 200 | 1564815 | `c9f2d2b626fee60d77928856d217a2cbe546f06c69cd9e7ac804f4ab652e731a` | 2026-12-09T23:20:00Z | http://arxiv.org/licenses/nonexclusive-distrib/1.0/ | reference only (size or licence); re-fetch with the url and compare sha256; printed values used are quoted in symreg/sources.py |
+| `symreg:abbott2017-gw170817` | https://arxiv.org/pdf/1710.05835v1 | 200 | 555789 | `092484465d79492675bdc69e7dbcc9ea1511cfb8b1e4eddf18dc78f9b31c92ed` | 2026-12-09T23:20:00Z | http://arxiv.org/licenses/nonexclusive-distrib/1.0/ | reference only (size or licence); re-fetch with the url and compare sha256; printed values used are quoted in symreg/sources.py |
+| `symreg:gwtc3-cosmo` | https://arxiv.org/pdf/2111.03604v2 | 200 | 9088589 | `0ec97718466f7de040acbafc7796528a536597f20de3474c6dc787db92df1f86` | 2026-12-09T23:20:00Z | http://arxiv.org/licenses/nonexclusive-distrib/1.0/ | reference only (size or licence); re-fetch with the url and compare sha256; printed values used are quoted in symreg/sources.py |
+| `symreg:planck2018-zstar` | https://arxiv.org/abs/1807.06209 |  |  | `` | None |  | printed value already kept in toe-data (see symreg/sources.py 'printed'); paper or in-repo file cited, not re-fetched |
+| `symreg:desi-dr2-zeff` | https://arxiv.org/abs/2503.14738 |  |  | `` | None |  | printed value already kept in toe-data (see symreg/sources.py 'printed'); paper or in-repo file cited, not re-fetched |
+| `symreg:toedata-observable-domain` | https://github.com/dappalumbo91/toe-data |  |  | `` | None |  | printed value already kept in toe-data (see symreg/sources.py 'printed'); paper or in-repo file cited, not re-fetched |
+| `symreg:fsot-audit-scorecard` | https://github.com/dappalumbo91/toe-data/blob/main/reports/fsot_data_map.json |  |  | `` | None |  | printed value already kept in toe-data (see symreg/sources.py 'printed'); paper or in-repo file cited, not re-fetched |
+| `symreg:external-theories` | https://github.com/dappalumbo91/toe-data/tree/main/data/external_theories |  |  | `` | None |  | printed value already kept in toe-data (see symreg/sources.py 'printed'); paper or in-repo file cited, not re-fetched |

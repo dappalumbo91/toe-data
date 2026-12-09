@@ -27,7 +27,7 @@ LOG = ROOT / "vendor" / "references" / "fetch_log.jsonl"
 OUT = ROOT / "docs" / "DATA_SOURCES.md"
 MODULES = [("fsot_refine.sources", "SOURCES"), ("fsot_refine.sources", "CORRECTION_LIGHT_SOURCES"), ("bh_expansion.sources", "SOURCES"),
            ("bh_expansion.followup", "SOURCES"), ("bh_expansion.ripples", "SOURCES"), ("frb_flow.sources", "SOURCES"),
-           ("fsot_audit.sources", "SOURCES"), ("fsot_rebuild.sources", "SOURCES")]
+           ("fsot_audit.sources", "SOURCES"), ("fsot_rebuild.sources", "SOURCES"), ("symreg.sources", "SOURCES")]
 ARX = re.compile(r"(?:arXiv:|arxiv\.org/(?:abs|pdf)/)((?:\d{4}\.\d{4,5})|(?:[a-z\-]+(?:\.[A-Z]{2})?/\d{7}))(v\d+)?", re.I)
 DOI = re.compile(r"(?:doi:|doi\.org/)(10\.\d{4,9}/[^\s,;]+)", re.I)
 

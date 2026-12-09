@@ -7,6 +7,7 @@ import math
 
 def neg2loglik(kind: str, y, yhat) -> float:
     """-2 ln L up to a model-independent constant.
+    chi2      : z already divided by each row's own sigma -> sum (z - f)^2
     log_gauss : Gaussian scatter in ln(y)   -> n ln(SSE/n), SSE = sum (ln yhat - ln y)^2
     poisson   : Poisson counts              -> 2 sum (yhat - y ln yhat + ln y!)"""
     n = len(y)
@@ -17,6 +18,14 @@ def neg2loglik(kind: str, y, yhat) -> float:
                 return math.inf
             sse += (math.log(b) - math.log(a)) ** 2
         return n * math.log(max(sse, 1e-300) / n)
+    if kind == "chi2":
+        # residuals already in units of each row's own source uncertainty: chi^2 = sum (z - f)^2
+        s = 0.0
+        for a, b in zip(y, yhat):
+            if not math.isfinite(b):
+                return math.inf
+            s += (a - b) ** 2
+        return s
     if kind == "poisson":
         s = 0.0
         for a, b in zip(y, yhat):

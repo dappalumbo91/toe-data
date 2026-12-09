@@ -109,6 +109,7 @@ The guards (lock, unit check, MDL-BIC, held-out split, nulls, power check) are g
 ## Config versions
 
 - `pilot_fast_v1.json`: sha256 `b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d`, locked 2026-12-09 5:23 PM EST, before the first run on the real FAST table; reason: first version of the pilot, approved by Damian 2026-12-09 5:08 PM EST
+- `resid_v2.json`: sha256 `792c02d1672d3d97fde59ce8f6d07579d4013ea2acb4aa24881a7438bc7964b9`, locked 2026-12-09 6:14 PM EST, before any search on the real residual tables; reason: v2: residual tables with per-row sourced inputs, held-out by domain/probe class/theory, approved by Damian 2026-12-09 6:05 PM EST
 
 ## Reproduce
 

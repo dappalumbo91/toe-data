@@ -6,6 +6,13 @@
    "locked": "2026-12-09 5:23 PM EST, before the first run on the real FAST table",
    "reason": "first version of the pilot, approved by Damian 2026-12-09 5:08 PM EST",
    "supersedes": null
+  },
+  "resid_v2.json": {
+   "sha256": "792c02d1672d3d97fde59ce8f6d07579d4013ea2acb4aa24881a7438bc7964b9",
+   "tables_sha256": "467cac5435492425aa18d372424a3c30017eb1e0de734f01d53278337696a834",
+   "locked": "2026-12-09 6:14 PM EST, before any search on the real residual tables",
+   "reason": "v2: residual tables with per-row sourced inputs, held-out by domain/probe class/theory, approved by Damian 2026-12-09 6:05 PM EST",
+   "supersedes": null
   }
  }
 }

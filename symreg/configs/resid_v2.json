@@ -1,0 +1,95 @@
+{
+ "name": "resid_v2",
+ "version": 2,
+ "supersedes": "none (pilot_fast_v1 stays as it was; this is a new config for a new data set)",
+ "written": "2026-12-09 (EST), before any search touched the real residual tables",
+ "approved": "Damian Arthur Palumbo approved this phase on 2026-12-09, 6:05 PM EST (t1091u: add the three pieces, then run on the repeated misses)",
+ "purpose": "Look for formulas that predict where FSOT (and outside theories) miss, from per-row inputs that come from cited sources, and test them on whole held-out domains / probe classes / theories. Report-only; touches no toe-data ledger, rule, gate, tolerance, score, label mapping, leaf or freeze.",
+ "origin_main_sha_at_lock": "50d6854bb32d02df2496ad436a5ae624a7707c52",
+ "tables_snapshot": "symreg/results/resid_v2_tables.json",
+ "tables_note": "the residual tables are snapshotted at lock time from origin/main 50d6854bb32d02df2496ad436a5ae624a7707c52 (reports/fsot_data_map.json, reports/external_theories.json, toe.sqlite). Later leaf changes by other workers do not change this run; LOCK.json pins the snapshot's sha256.",
+ "residual": "z exactly as toe-data's own scorers report it: (prediction - measured) / sigma_side, sigma_side = the source's own uncertainty on the side facing the prediction, with its own label; uncertainties are never combined. Leaves: fsot_audit scorecard; H0: fsot_audit h0_by_class; outside theories: toedata.external (first listed comparison).",
+ "loss": "chi-square: sum over rows of (z - f(inputs))^2, i.e. each row weighted by its own source uncertainty",
+ "h0_uses_sound_horizon": {"CMB only": true, "BAO-based": true, "distance ladder": false, "lensing time delay": false, "masers": false, "standard sirens": false},
+ "h0_uses_sound_horizon_note": "fixed in advance from the class label each row's own source states: CMB-only and BAO-based H0 values are calibrated by the sound horizon; ladder, lensing, maser and siren values are not",
+ "external_abs_z_cap": 10,
+ "external_cap_note": "outside-theory rows with |z| > 10 (gross misses, up to 1.7e6) are kept as data and listed, but not regressed: a chi-square fit would only chase them",
+ "genuineness_labels": ["output_claimed", "conditional", "selected_relation", "fit", "input"],
+ "targets": {
+  "h0_probes": {
+   "table": "h0_probes",
+   "question": "Do the H0 misses split by whether the probe is calibrated by the sound horizon (the two-class H0 idea)? Learn on 5 probe classes, predict the 6th.",
+   "inputs": {"uses_rd": "none"},
+   "holdout": {"mode": "each", "by": "probe class (fsot_audit h0_by_class 'class')"}
+  },
+  "leaves36": {
+   "table": "leaves36",
+   "question": "Across the 36 scored leaves, does the miss depend on how FSOT gets the number (blocks = size of FSOT's closed form, 0 = through a standard-physics relation) or on whether the quantity is dimensionless? Learn on 3 domains, predict the 4th.",
+   "inputs": {"blocks": "none", "dimensionless": "none"},
+   "holdout": {"mode": "each", "by": "toe-data observable domain"}
+  },
+  "external_all": {
+   "table": "external_all",
+   "question": "Across outside theories, does how a number was obtained (genuineness label) predict its miss? Learn on 4 groups of theories, predict the 5th.",
+   "inputs": {"g_output_claimed": "none", "g_conditional": "none", "g_selected_relation": "none", "g_fit": "none", "g_input": "none"},
+   "holdout": {"mode": "balanced", "k": 5, "by": "theory (candidate), whole theories per fold"}
+  },
+  "shared_shape": {
+   "table": "shared_shape",
+   "question": "For the quantities the data map lists as missed by several outside theories, is there a shared miss per quantity that predicts a new theory's miss? Learn on 4 groups of theories, predict the 5th.",
+   "inputs": {"q00": "none", "q01": "none", "q02": "none", "q03": "none", "q04": "none", "q05": "none", "q06": "none", "q07": "none", "q08": "none", "q09": "none", "q10": "none", "q11": "none"},
+   "holdout": {"mode": "balanced", "k": 5, "by": "theory (candidate), whole theories per fold"}
+  }
+ },
+ "conditional_targets": {
+  "h0_redshift": {
+   "table": "h0_probes", "inputs": {"uses_rd": "none", "z_lo": "none", "z_hi": "none"},
+   "min_complete_rows": 8,
+   "rule": "run only if at least 8 H0 rows have every input sourced; missing redshifts are never filled in"
+  }
+ },
+ "search": {
+  "engine": "PySR 2.7.3 (SymbolicRegression.jl backend), CPU only",
+  "binary_operators": ["+", "-", "*", "/"],
+  "unary_operators": ["exp", "log", "sqrt", "square"],
+  "maxsize": 12,
+  "maxdepth": 6,
+  "niterations": 20,
+  "populations": 8,
+  "population_size": 33,
+  "parsimony": 0.0,
+  "nested_constraints": {"exp": {"exp": 0, "log": 0}, "log": {"exp": 0, "log": 0}},
+  "precision": 64,
+  "deterministic": true,
+  "parallelism": "serial",
+  "seed": 20261210
+ },
+ "units": {"note": "every input and the residual z are dimensionless (indicators, counts, redshifts, z in sigma), so the unit check (symreg.expr.dims, still run on every formula) cannot reject anything here; it is a vacuous guard for v2 and is reported as such"},
+ "selection": {
+  "criterion": "MDL-BIC = chi2(train) + k ln n + 2 C ln A",
+  "terms": "k = fitted constants, n = training rows, C = formula size (nodes), A = binary ops + unary ops + inputs + 1",
+  "on": "the training rows of each fold only (and all rows for the reported formula)"
+ },
+ "statistic": "pooled held-out chi-square gain: 1 - sum over folds of chi2(held-out rows, formula chosen without them) / sum of z^2 on the same rows (no correction). > 0 = the search's answers predict misses in groups they never saw.",
+ "nulls": {
+  "shuffle": 149,
+  "gauss": 50,
+  "shuffle_kind": "residuals shuffled across rows (inputs and groups stay)",
+  "gauss_kind": "residuals replaced by independent N(0,1) draws (a theory with no systematic miss)",
+  "seed_base": 9990000,
+  "p_value": "(1 + number of null runs with held-out gain >= real) / (1 + number of null runs)",
+  "multiple_testing": "Holm over the targets that run",
+  "alpha": 0.05
+ },
+ "survival_rule": "a formula survives only if (1) the pooled held-out gain > 0, (2) the Holm-adjusted null p < 0.05, and (3) the formula chosen on all rows uses at least one input (a bare constant is a common offset, not a law)",
+ "injection": {
+  "purpose": "power check: plant z = amp * standardised(input) + N(0,1) on the real inputs and rows, run the same locked pipeline",
+  "seed": 8890000,
+  "h0_probes": {"var": "uses_rd", "amps": [1.0, 3.0]},
+  "leaves36": {"var": "blocks", "amps": [1.0, 3.0]},
+  "external_all": {"var": "g_selected_relation", "amps": [1.0, 3.0]},
+  "shared_shape": {"var": "q00", "amps": [1.0, 3.0]},
+  "amp_note": "amp is in units of the row's own sigma per standard deviation of the input"
+ },
+ "llm": {"used": false, "proposals": [], "rule": "a language model may only propose mechanisms or operator sets, written into a new locked config before a run; it never judges results"}
+}
