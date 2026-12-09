@@ -121,3 +121,19 @@ or leaves the outside list. No data row was changed here.
 - `data/ledger/math_check.jsonl` was refreshed from the fresh verify output. It still held the pre-PDG-2026 values for
   quadrature:fields-lithium (4.0000, now 4.2904), quadrature:fields-deuterium (0.1727, now 0.4655) and
   ckm-propagation (-2.2410, now -2.2402). The `gap-leaf:D_H` row became `gap-leaf:Vcd`.
+
+## Re-pinned to NuFIT 6.1, approved by Damian Dec 9, 2026 (2:02 PM EST)
+The ledger's NuFIT rows (#375-#398) moved from NuFIT 6.0 to the NuFIT 6.1 table (`vendor/nufit-6.1/`). `lean_more.py` stopped on five
+values; each was recomputed from the unchanged pinned engine (AEB2AD) against the new dial rows, rounded to 4 decimals, and re-pinned
+with the note "re-pinned to NuFIT 6.1, approved by Damian Dec 9, 2026":
+
+| leaf | old z | new z | side |
+|---|---:|---:|---|
+| sin2_12 | -0.0941 | -0.2781 | inside, unchanged |
+| sin2_13 | -0.2598 | -0.8147 | inside, unchanged |
+| dm2_21 | +0.1825 | -0.1233 | inside, unchanged |
+| delta_cp | -0.3683 | -0.4194 | inside, unchanged |
+| dm2_3l (outside list) | -3.6284 | -3.3470 | outside, unchanged |
+| sin2_23 (outside list) | +4.5262 | +4.5262 | outside, unchanged (6.1 prints the same 0.470 +0.017 -0.014) |
+
+No leaf crossed the bar, so the inside and outside lists, the stored predictions, the rules and the tolerances are unchanged.

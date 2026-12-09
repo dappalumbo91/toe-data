@@ -45,7 +45,7 @@
 {"key": "m_h", "measurements": [], "records": ["cpp.published.m_H_GeV", "cpp.scoring_criteria_ironout2.43_5rn_mh_cms2020_tip"], "basis": "Higgs boson mass; PDG 2024 and 2026"}
 {"key": "m_tau", "measurements": [], "records": ["cpp.published.m_tau_MeV"], "basis": "tau lepton mass"}
 {"key": "m_w", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.m_w_host_leaf_folded_diagnostic"], "basis": "W boson mass; PDG 2024 and 2026"}
-{"key": "nufit.dm2_21", "measurements": [], "records": ["cpp.scoring_criteria_ironout1.43_5pp_dm2_21_solar", "cpp.scoring_criteria_ironout2.43_5pp_dm2_21_solar"], "basis": "Delta m^2_21; NuFIT and PDG editions"}
+{"key": "nufit.dm2_21", "measurements": [], "records": ["cpp.scoring_criteria_ironout2.43_5pp_dm2_21_solar"], "basis": "Delta m^2_21; NuFIT and PDG editions"}
 {"key": "nufit.sin2_12", "measurements": [], "records": ["cpp.published.sin2_12"], "basis": "sin^2 theta_12"}
 {"key": "nufit.sin2_13", "measurements": [], "records": ["cpp.published.sin2_13"], "basis": "sin^2 theta_13; cpp.published.sin2_13 0.0218 is the PDG 2026 neutrino-mixing listing and pgi.pdg2026.nu.sin2_theta13 0.0217 is the PDG 2026 summary table, two different tables of the same edition; both kept (Damian, Dec 9, 2026)"}
 {"key": "nufit.sin2_23", "measurements": [], "records": ["cpp.published.sin2_23_nufit", "cpp.nufit61.no_with_sk.sin2_theta23"], "basis": "sin^2 theta_23; PDG and NuFIT editions"}

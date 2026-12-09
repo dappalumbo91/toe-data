@@ -43,7 +43,7 @@ Pick the measurement by id. Where two dial bars share an observable, both stay. 
 
 - All 355 constants from the NIST CODATA 2022 listing (`vendor/allascii.txt`).
 - All 231 rows of the PDG 2026 Monte Carlo mass and width table (`vendor/mass_width_2026.txt`).
-- The scalar dial bars named in the spec: anchors, masses, CKM magnitudes, NuFIT 6.0, Planck 2018 base parameters, the muon anomaly, and the Hubble pair.
+- The scalar dial bars named in the spec: anchors, masses, CKM magnitudes, NuFIT 6.1, Planck 2018 base parameters, the muon anomaly, and the Hubble pair.
 - PDG 2026 primordial abundances: helium 0.245 ± 0.003, deuterium (25.08 ± 0.29) × 10⁻⁶, lithium (1.45 ± 0.25) × 10⁻¹⁰, and the neutron lifetime 878.4 ± 0.5 s. The PDG 2024 prints they replaced are logged in `reports/discarded.md`.
 - DESI DR2 Table IV baseline distances, thirteen ratios. Each redshift bin is its own observable. Paired distances are correlated, so one row is not the survey likelihood.
 - Super-Kamiokande proton-lifetime limits. The dial bar is τ/B(p → e⁺π⁰) > 2.4 × 10³⁴ yr at 90% CL.
@@ -56,7 +56,7 @@ Pick the measurement by id. Where two dial bars share an observable, both stay. 
 
 Light-quark bars are the printed MS-bar intervals at 2 GeV. The Monte Carlo table's smaller symmetric errors are not those bars. Charm, bottom, top, W, Z, Higgs, and tau use the Monte Carlo table and are marked `pdg_monte_carlo`.
 
-NuFIT 6.0 dial bars are the with-Super-Kamiokande, normal-ordering fit, including `sin²θ13` = 0.02215 +0.00056/−0.00058 and `δCP` = 212 +26/−41 degrees. The without-SK rows stay stored and are not dials. NuFIT 6.1 was not loaded.
+NuFIT 6.1 (2025) dial bars are the with-Super-Kamiokande (IC24), normal-ordering fit, including `sin²θ13` = 0.02248 +0.00055/−0.00059 and `δCP` = 212 +26/−36 degrees. The without-SK rows (the 6.1 table's IC23 block) stay stored and are not dials. The table is committed in `vendor/nufit-6.1/` with its link, download steps and checksum (`SOURCES.md`). The NuFIT 6.0 prints it replaced are logged in `reports/discarded.md`; the NuFIT 6.0 Jarlskog invariant record stays because the 6.1 table does not print it.
 
 ## What is registered and not copied in
 

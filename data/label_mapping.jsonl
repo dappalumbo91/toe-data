@@ -1,7 +1,7 @@
 {"row": 1, "scope": "measurement", "source_ids": ["codata-2022"], "label": "exact", "when": {"value_exact_status": "ok"}, "pgi_label": "exact", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
 {"row": 2, "scope": "measurement", "source_ids": ["codata-2022"], "label": "exact", "when": {"value_exact_status": "printed_truncated"}, "pgi_label": "exact, printed truncated", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
 {"row": 3, "scope": "measurement", "source_ids": ["codata-2022"], "label": "1sigma", "when": {}, "pgi_label": "standard uncertainty", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
-{"row": 4, "scope": "measurement", "source_ids": ["nufit-6.0"], "label": "1sigma", "when": {}, "pgi_label": "68% interval", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
+{"row": 4, "scope": "measurement", "source_ids": ["nufit-6.1"], "label": "1sigma", "when": {}, "pgi_label": "68% interval", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
 {"row": 5, "scope": "measurement", "source_ids": ["desi-dr2"], "label": "1sigma", "when": {}, "pgi_label": "standard uncertainty", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
 {"row": 6, "scope": "measurement", "source_ids": ["pdg-2026"], "label": "1sigma", "when": {}, "pgi_label": "standard uncertainty", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}
 {"row": 7, "scope": "measurement", "source_ids": ["pdg-ckm-2026"], "label": "1sigma", "when": {}, "pgi_label": "standard uncertainty", "decision": "approved as proposed", "approved": "Approved by Damian, Dec 9, 2026"}

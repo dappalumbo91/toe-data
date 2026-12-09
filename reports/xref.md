@@ -1232,13 +1232,10 @@ Basis: CP phase. Links files: `pgi_ledger.jsonl`.
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #387 | 212 +26 −41 deg | +26.0 −41.0 | deg | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #388 | 274 +22 −25 deg | +22.0 −25.0 | deg | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #389 | 177 +19 −20 deg | +19.0 −20.0 | deg | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #390 | 285 +25 −28 deg | +25.0 −28.0 | deg | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
-| pgi.nufit60.ic24.no.delta_cp | 212 | +26 -41 | deg | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5211 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.delta_cp | 274 | +22 -25 | deg | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5217 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic19.no.delta_cp | 177 | +19 -20 | deg | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5221 (NuFIT 6.0 (2024)) |
+| ledger #387 | 212 +26 −36 deg | +26.0 −36.0 | deg | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #388 | 274 +22 −25 deg | +22.0 −25.0 | deg | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #389 | 207 +23 −20 deg | +23.0 −20.0 | deg | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #390 | 283 +24 −28 deg | +24.0 −28.0 | deg | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 
 ### nufit.dm2_21 — values differ
 
@@ -1246,14 +1243,11 @@ Basis: Delta m^2_21; NuFIT and PDG editions; solar splitting. Links files: `cpp_
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #391 | (7.49 ± 0.19) × 10^-5 eV^2 | +1.9e-06 −1.9e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #392 | (7.49 ± 0.19) × 10^-5 eV^2 | +1.9e-06 −1.9e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #393 | (7.49 ± 0.19) × 10^-5 eV^2 | +1.9e-06 −1.9e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #394 | (7.49 ± 0.19) × 10^-5 eV^2 | +1.9e-06 −1.9e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
-| cpp.scoring_criteria_ironout1.43_5pp_dm2_21_solar | 7.49e-5 | 0.19e-5 |  |  | FSOT-2.1-Cpp@3bb6d4f:reference/scoring_criteria_ironout1.tsv:25 () |
+| ledger #391 | 7.537 +0.094 −0.10 × 10^-5 eV^2 | +9.4e-07 −1e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #392 | 7.537 +0.094 −0.10 × 10^-5 eV^2 | +9.4e-07 −1e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #393 | 7.537 +0.094 −0.10 × 10^-5 eV^2 | +9.4e-07 −1e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #394 | 7.537 +0.094 −0.10 × 10^-5 eV^2 | +9.4e-07 −1e-06 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 | cpp.scoring_criteria_ironout2.43_5pp_dm2_21_solar | 7.60e-5 | 0.17e-5 |  |  | FSOT-2.1-Cpp@3bb6d4f:reference/scoring_criteria_ironout2.tsv:23 () |
-| pgi.nufit60.ic24.no.dm2_21 | 7.49 e-5 | +0.19 e-5 -0.19 e-5 | eV^2 | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5212 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.dm2_21 | 7.49 e-5 | +0.19 e-5 -0.19 e-5 | eV^2 | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5218 (NuFIT 6.0 (2024)) |
 | pgi.pdg2026.nu.dm2_21 | 7.60 e-5 | 0.17 e-5 | eV^2 | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2035 (PDG 2026 Review of Particle Physics) |
 
 ### nufit.dm2_3l — values differ
@@ -1262,28 +1256,24 @@ Basis: atmospheric splitting (NuFIT dm2_3l vs PDG dm2_32 are different definitio
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #395 | +2.513 +0.021 −0.019 × 10^-3 eV^2 | +2.1e-05 −1.9e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #396 | −2.484 ± 0.020 × 10^-3 eV^2 | +2e-05 −2e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #397 | +2.534 +0.025 −0.023 × 10^-3 eV^2 | +2.5e-05 −2.3e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #398 | −2.510 +0.024 −0.025 × 10^-3 eV^2 | +2.4e-05 −2.5e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
-| pgi.nufit60.ic24.no.dm2_3l | +2.513 e-3 | +0.021 e-3 -0.019 e-3 | eV^2 | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5213 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.dm2_3l | -2.484 e-3 | +0.020 e-3 -0.020 e-3 | eV^2 | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5219 (NuFIT 6.0 (2024)) |
+| ledger #395 | +2.511 +0.021 −0.020 × 10^-3 eV^2 | +2.1e-05 −2e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #396 | −2.483 ± 0.020 × 10^-3 eV^2 | +2e-05 −2e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #397 | +2.521 +0.026 −0.018 × 10^-3 eV^2 | +2.6e-05 −1.8e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #398 | −2.500 +0.024 −0.023 × 10^-3 eV^2 | +2.4e-05 −2.3e-05 | eV^2 | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 | pgi.pdg2026.nu.dm2_32_no | 0.002445 | 0.000023 | eV^2 | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2038 (PDG 2026 Review of Particle Physics) |
 | pgi.pdg2026.nu.dm2_32_io | -0.00252 | 0.00004 | eV^2 | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2039 (PDG 2026 Review of Particle Physics) |
 
 ### nufit.sin2_12 — values differ
 
-Basis: sin^2 theta_12; NuFIT 6.0 (with/without SK, NO/IO) and PDG 2026. Links files: `cpp_ledger.jsonl`, `pgi_ledger.jsonl`.
+Basis: sin^2 theta_12; NuFIT 6.1 (with/without SK, NO/IO) and PDG 2026. Links files: `cpp_ledger.jsonl`, `pgi_ledger.jsonl`.
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #375 | 0.308 +0.012 −0.011 | +0.012 −0.011 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #376 | 0.308 +0.012 −0.011 | +0.012 −0.011 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #377 | 0.307 +0.012 −0.011 | +0.012 −0.011 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #378 | 0.308 +0.012 −0.011 | +0.012 −0.011 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
+| ledger #375 | 0.3088 +0.0067 −0.0066 | +0.0067 −0.0066 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #376 | 0.3088 +0.0067 −0.0066 | +0.0067 −0.0066 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #377 | 0.3088 +0.0067 −0.0066 | +0.0067 −0.0066 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #378 | 0.3088 +0.0067 −0.0066 | +0.0067 −0.0066 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 | cpp.published.sin2_12 | 0.307 | 0.012 | 1 |  | FSOT-2.1-Cpp@3bb6d4f:reference/published_2026-10-02.tsv:44 () |
-| pgi.nufit60.ic24.no.sin2_theta12 | 0.308 | +0.012 -0.011 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5208 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.sin2_theta12 | 0.308 | +0.012 -0.011 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5214 (NuFIT 6.0 (2024)) |
 | pgi.pdg2026.nu.sin2_theta12 | 0.307 | 0.012 |  | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2034 (PDG 2026 Review of Particle Physics) |
 
 ### nufit.sin2_13 — values differ
@@ -1292,13 +1282,11 @@ Basis: sin^2 theta_13; cpp.published.sin2_13 0.0218 is the PDG 2026 neutrino-mix
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #383 | 0.02215 +0.00056 −0.00058 | +0.00056 −0.00058 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #384 | 0.02231 ± 0.00056 | +0.00056 −0.00056 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #385 | 0.02195 +0.00054 −0.00058 | +0.00054 −0.00058 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #386 | 0.02224 +0.00056 −0.00057 | +0.00056 −0.00057 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
+| ledger #383 | 0.02248 +0.00055 −0.00059 | +0.00055 −0.00059 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #384 | 0.02262 +0.00057 −0.00056 | +0.00057 −0.00056 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #385 | 0.02249 ± 0.00057 | +0.00057 −0.00057 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #386 | 0.02261 ± 0.00056 | +0.00056 −0.00056 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 | cpp.published.sin2_13 | 0.0218 | 0.0007 | 1 |  | FSOT-2.1-Cpp@3bb6d4f:reference/published_2026-10-02.tsv:47 () |
-| pgi.nufit60.ic24.no.sin2_theta13 | 0.02215 | +0.00056 -0.00058 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5210 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.sin2_theta13 | 0.02231 | +0.00056 -0.00056 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5216 (NuFIT 6.0 (2024)) |
 | pgi.pdg2026.nu.sin2_theta13 | 0.0217 | 0.0007 |  | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2040 (PDG 2026 Review of Particle Physics) |
 
 ### nufit.sin2_23 — values differ
@@ -1307,15 +1295,12 @@ Basis: sin^2 theta_23; PDG and NuFIT editions; atmospheric mixing. Links files: 
 
 | member | printed value | uncertainty as printed | unit | source label | where |
 |---|---|---|---|---|---|
-| ledger #379 | 0.470 +0.017 −0.013 | +0.017 −0.013 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_NO) |
-| ledger #380 | 0.550 +0.012 −0.015 | +0.012 −0.015 | 1 | 1sigma | toe-data measurement (nufit-6.0, with_SK_IO) |
-| ledger #381 | 0.561 +0.012 −0.015 | +0.012 −0.015 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_NO) |
-| ledger #382 | 0.562 +0.012 −0.015 | +0.012 −0.015 | 1 | 1sigma | toe-data measurement (nufit-6.0, without_SK_IO) |
+| ledger #379 | 0.470 +0.017 −0.014 | +0.017 −0.014 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_NO) |
+| ledger #380 | 0.550 +0.013 −0.016 | +0.013 −0.016 | 1 | 1sigma | toe-data measurement (nufit-6.1, with_SK_IO) |
+| ledger #381 | 0.470 +0.017 −0.014 | +0.017 −0.014 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_NO) |
+| ledger #382 | 0.555 +0.013 −0.016 | +0.013 −0.016 | 1 | 1sigma | toe-data measurement (nufit-6.1, without_SK_IO) |
 | cpp.published.sin2_23_nufit | 0.470 | +0.017 -0.014 | 1 |  | FSOT-2.1-Cpp@3bb6d4f:reference/published_2026-10-02.tsv:46 () |
 | cpp.nufit61.no_with_sk.sin2_theta23 | 0.470 | ++0.017 --0.014 |  |  | FSOT-2.1-Cpp@3bb6d4f:reference/evidence/nufit61_v61_parameters.txt:8 () |
-| pgi.nufit60.ic24.no.sin2_theta23 | 0.470 | +0.017 -0.013 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5209 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic24.io.sin2_theta23 | 0.550 | +0.012 -0.015 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5215 (NuFIT 6.0 (2024)) |
-| pgi.nufit60.ic19.no.sin2_theta23 | 0.561 | +0.012 -0.015 |  | 68% interval | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:5220 (NuFIT 6.0 (2024)) |
 | pgi.pdg2026.nu.sin2_theta23_no | 0.533 | 0.018 |  | standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2036 (PDG 2026 Review of Particle Physics) |
 | pgi.pdg2026.nu.sin2_theta23_io | 0.523 | +0.031 -0.027 |  | asymmetric standard uncertainty | procedural-generated-intelligence@4e962a9:pgi/corpus/measured.py:2037 (PDG 2026 Review of Particle Physics) |
 

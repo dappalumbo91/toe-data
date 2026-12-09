@@ -24,6 +24,10 @@ from lean_anchors import HUB  # noqa: E402
 # PDG 2026 dial rows and rounded to 4 decimals by script; see reports/engine_check.md.
 # Dial variant names pdg_*_2024 are now pdg_*_2026. D_H moved from the inside list to the
 # outside list because it is now 1.26 sigma from the PDG 2026 print.
+# sin2_12, sin2_13, dm2_21, delta_cp and the outside dm2_3l value below were re-pinned to NuFIT 6.1,
+# approved by Damian Dec 9, 2026 (values recomputed by the unchanged pinned engine against the NuFIT 6.1 dial
+# rows, 4 decimals; sin2_23 outside is unchanged at 4.5262 because 6.1 prints the same 0.470 +0.017 -0.014).
+# No leaf changed side: the inside and outside lists are unchanged. See reports/engine_check.md.
 EXPECTED_Z = {
     "m_e": -0.5183,
     "m_p": -0.5505,
@@ -49,17 +53,17 @@ EXPECTED_Z = {
     "Vtd": 0.0068,
     "Vts": -0.3670,
     "Vtb": -0.1199,
-    "sin2_12": -0.0941,
-    "sin2_13": -0.2598,
-    "dm2_21": 0.1825,
-    "delta_cp": -0.3683,
+    "sin2_12": -0.2781,
+    "sin2_13": -0.8147,
+    "dm2_21": -0.1233,
+    "delta_cp": -0.4194,
 }
 EXPECTED_OUTSIDE = {
     ("H0", "planck_2018_lcdm"): 2.0093,
     ("H0", "h0dn_2026_local"): -6.2407,
     ("Vud", "pdg_2026_magnitude"): 2.0444,
     ("sin2_23", "with_SK_NO"): 4.5262,
-    ("dm2_3l", "with_SK_NO"): -3.6284,
+    ("dm2_3l", "with_SK_NO"): -3.3470,
     ("D_H", "pdg_2026_recommended"): 1.2649,
 }
 

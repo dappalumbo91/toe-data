@@ -13,7 +13,7 @@ PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.
 | 1 | measurement | exact | codata-2022 (value_exact_status=ok) | exact | approved as proposed |
 | 2 | measurement | exact | codata-2022 (value_exact_status=printed_truncated) | exact, printed truncated | approved as proposed |
 | 3 | measurement | 1sigma | codata-2022 | standard uncertainty | approved as proposed |
-| 4 | measurement | 1sigma | nufit-6.0 | 68% interval | approved as proposed |
+| 4 | measurement | 1sigma | nufit-6.1 | 68% interval | approved as proposed |
 | 5 | measurement | 1sigma | desi-dr2 | standard uncertainty | approved as proposed |
 | 6 | measurement | 1sigma | pdg-2026 | standard uncertainty | approved as proposed |
 | 7 | measurement | 1sigma | pdg-ckm-2026 | standard uncertainty | approved as proposed |
