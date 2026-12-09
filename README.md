@@ -19,7 +19,7 @@ Since 2026-12-09 the data lives in plain JSONL files under `data/`, one record p
 - `data/rules/` holds rules, gates, tolerances, freezes, and conventions copied verbatim from the repos, with `status: documented`. This repo records them and does not set them.
 - `data/conflicts/` holds disagreements recorded as found, with nothing resolved.
 
-`python build_db.py` builds `toe.sqlite` from those files. `python build_db.py --check` fails if the committed database differs from `data/`. `reports/parity_c348c89.md` shows that the JSONL build reproduces the earlier module-built database exactly. The old modules are frozen in `legacy/`.
+`python build_db.py` builds `toe.sqlite` from those files. `python build_db.py --check` fails if the committed database differs from `data/`. Bulk tables are gzip JSONL shards (`data/**/*.jsonl.gz`); they are too large for the committed database, and `python build_db.py --bulk` loads them into `toe_bulk.sqlite`, which is not committed. `reports/parity_c348c89.md` shows that the JSONL build reproduces the earlier module-built database exactly. The old modules are frozen in `legacy/`.
 
 Every ledger measurement keeps its original label in `unc_label_source`, which is the old `confidence` value. `unc_label_pgi` holds the mapped PGI label from the approved mapping in `docs/LABEL_MAPPING.md` (approved by Damian on Dec 9, 2026); it is blank where the mapping leaves a label unmapped. The exact value is in `measurement_exact.value_exact`. A print with `...` is a truncated exact value and has no single fraction, so it is marked `printed_truncated`.
 

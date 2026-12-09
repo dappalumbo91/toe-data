@@ -71,6 +71,30 @@ class Records(unittest.TestCase):
         for p in store.predictions():
             self.assertNotIn(p["id"], recs, "a prediction is never a record")
 
+    def test_bulk_prediction_shards(self):
+        import json
+        import tempfile
+        from toedata.build import build_bulk
+        main = {p["id"] for p in store.predictions()}
+        recs = {r["id"] for r in store.records()}
+        seen = set()
+        for path, r in store.bulk_files("predictions"):
+            self.assertEqual(tuple(r.keys()), store.PREDICTION_KEYS, path)
+            self.assertEqual(tuple(r["origin"].keys()), store.ORIGIN_KEYS)
+            self.assertTrue(r["engine_pin"] or r["route"], r["id"])
+            self.assertNotIn(r["id"], seen)
+            self.assertNotIn(r["id"], main)
+            self.assertNotIn(r["id"], recs, "a prediction is never a record")
+            v, st = parse_printed(r["value_text"])
+            self.assertEqual((r["value_exact"], r["value_exact_status"]), (as_text(v), st), r["id"])
+            seen.add(r["id"])
+        report = json.loads((ROOT / "reports" / "lean_stage3.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(seen), report["predictions"]["stored"])
+        with tempfile.TemporaryDirectory() as tmp:
+            conn = build_bulk(Path(tmp) / "bulk.sqlite")
+            self.assertEqual(conn.execute("SELECT COUNT(*) FROM prediction_record").fetchone()[0], len(seen))
+            conn.close()
+
     def test_rules_are_documented_only(self):
         seen = set()
         for _, r in store.files("rules"):

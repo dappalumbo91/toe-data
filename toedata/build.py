@@ -31,6 +31,28 @@ def _j(value) -> str | None:
     return json.dumps(value, ensure_ascii=False, sort_keys=True)
 
 
+def _plain(rows: list[dict]) -> list[dict]:
+    out = []
+    for r in rows:
+        o = r["origin"]
+        row = {k: (_j(v) if isinstance(v, (list, dict)) else v) for k, v in r.items() if k != "origin"}
+        row.update(origin_repo=o["repo"], origin_commit=o["commit"], origin_path=o["path"], origin_line=o["line"])
+        out.append(row)
+    out.sort(key=lambda x: x["id"])
+    return out
+
+
+def build_bulk(db_path: Path) -> sqlite3.Connection:
+    """toe_bulk.sqlite: the bulk prediction shards in the same prediction_record table layout. Not committed."""
+    if db_path.exists():
+        db_path.unlink()
+    conn = sqlite3.connect(db_path)
+    conn.executescript((store.ROOT / "schema_records.sql").read_text(encoding="utf-8"))
+    _insert(conn, "prediction_record", _plain(store.bulk_predictions()))
+    conn.commit()
+    return conn
+
+
 def build(db_path: Path) -> sqlite3.Connection:
     if db_path.exists():
         db_path.unlink()

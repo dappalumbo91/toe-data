@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import gzip
 import json
 from pathlib import Path
 from typing import Iterator
@@ -38,7 +39,8 @@ SOURCE_KEYS = ("id", "repo", "kind", "title", "url", "publisher", "family", "aut
 
 def read_jsonl(path: Path) -> list[dict]:
     rows = []
-    with path.open(encoding="utf-8") as fh:
+    opener = (lambda: gzip.open(path, "rt", encoding="utf-8")) if path.suffix == ".gz" else (lambda: path.open(encoding="utf-8"))
+    with opener() as fh:
         for n, line in enumerate(fh, 1):
             line = line.rstrip("\n")
             if not line:
@@ -52,9 +54,14 @@ def read_jsonl(path: Path) -> list[dict]:
 
 def write_jsonl(path: Path, rows: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    text = "".join(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n" for row in rows)
+    if path.suffix == ".gz":
+        # Compressed shard for bulk tables; mtime=0 and no file name keep the bytes reproducible.
+        with path.open("wb") as raw, gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0, compresslevel=9) as fh:
+            fh.write(text.encode("utf-8"))
+        return
     with path.open("w", encoding="utf-8", newline="\n") as fh:
-        for row in rows:
-            fh.write(json.dumps(row, ensure_ascii=False, allow_nan=False) + "\n")
+        fh.write(text)
 
 
 def ledger_tables() -> list[str]:
@@ -72,10 +79,11 @@ def ledger_rows(table: str) -> list[dict]:
     return rows
 
 
-def _walk(base: Path) -> Iterator[tuple[Path, dict]]:
+def _walk(base: Path, bulk: bool = False) -> Iterator[tuple[Path, dict]]:
+    """Plain .jsonl files feed toe.sqlite. Bulk tables live in gzip shards (.jsonl.gz) and feed toe_bulk.sqlite."""
     if not base.exists():
         return
-    for path in sorted(base.rglob("*.jsonl")):
+    for path in sorted(base.rglob("*.jsonl.gz" if bulk else "*.jsonl")):
         for row in read_jsonl(path):
             yield path, row
 
@@ -98,6 +106,15 @@ def references() -> list[dict]:
 
 def predictions() -> list[dict]:
     return [r for _, r in _walk(PREDICTIONS)]
+
+
+def bulk_predictions() -> list[dict]:
+    """Bulk FSOT computed values (gzip shards). Too large for the committed toe.sqlite; build_db.py --bulk loads them."""
+    return [r for _, r in _walk(PREDICTIONS, bulk=True)]
+
+
+def bulk_files(kind: str = "predictions") -> list[tuple[Path, dict]]:
+    return list(_walk({"predictions": PREDICTIONS}[kind], bulk=True))
 
 
 def sources() -> list[dict]:

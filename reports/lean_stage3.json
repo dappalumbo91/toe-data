@@ -1,0 +1,35 @@
+{
+ "records": {
+  "no public authority in the ledger entry": 44481,
+  "panel summary row (internal lab), not a measurement": 10,
+  "imported": 80,
+  "ambiguous: more than one public authority": 19081,
+  "single authority is an API, portal or bulk catalog (stays referenced)": 8771,
+  "ambiguous: one authority plus unresolved source tokens": 943,
+  "already a record from an earlier stage": 6,
+  "ambiguous: row labels name other sources (Planck CMB, Freedman JWST, TDCOSMO, Carnegie, an FSOT document, H0-TOOL compilations); the single SH0ES anchor does not cover each row": 34
+ },
+ "panels": {
+  "no public authority in the ledger entry": 210,
+  "assigned": 5,
+  "ambiguous: more than one public authority": 130,
+  "single authority is an API, portal or bulk catalog (stays referenced)": 47,
+  "ambiguous: one authority plus unresolved source tokens": 21,
+  "ambiguous: row labels name other sources (Planck CMB, Freedman JWST, TDCOSMO, Carnegie, an FSOT document, H0-TOOL compilations); the single SH0ES anchor does not cover each row": 1
+ },
+ "sources_used": {
+  "SSA Office of the Chief Actuary life tables": 60,
+  "Particle Data Group Review of Particle Physics": 20
+ },
+ "predictions": {
+  "stored": 215842,
+  "computed is null or not a scalar": 3353
+ },
+ "prediction_shards": 465,
+ "source_dedup": {
+  "matched by URL": 446,
+  "matched by title (no URL)": 415,
+  "ledger sources with a doc twin": 836,
+  "ledger sources only in the JSON": 53
+ }
+}

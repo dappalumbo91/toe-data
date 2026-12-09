@@ -4,6 +4,7 @@ The JSONL files are the source of truth. This script never edits them.
 
     python build_db.py            rebuild toe.sqlite
     python build_db.py --check    build to a temporary file and fail if it differs from toe.sqlite
+    python build_db.py --bulk     build toe_bulk.sqlite (not committed) from the gzip bulk shards (data/**/*.jsonl.gz)
 
 When the pinned FSOT-2.1-Lean hub engine is present at the path named in
 lean_anchors.py, rules.verify() re-computes the stored arithmetic as before.
@@ -20,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 
-from toedata.build import build  # noqa: E402
+from toedata.build import build, build_bulk  # noqa: E402
 from tools.parity import compare, tables  # noqa: E402
 
 DB_PATH = ROOT / "toe.sqlite"
@@ -50,7 +51,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--bulk", action="store_true")
     args = ap.parse_args()
+    if args.bulk:
+        conn = build_bulk(ROOT / "toe_bulk.sqlite")
+        print("toe_bulk.sqlite prediction_record", conn.execute("SELECT COUNT(*) FROM prediction_record").fetchone()[0])
+        conn.close()
+        return 0
     if args.check:
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "toe.sqlite"
