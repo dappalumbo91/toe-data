@@ -27,3 +27,10 @@ PRyMordial at test time; the report reads this file.
 the verbose `YBe7 =` print in `PRyM/PRyM_main.py` (`YLi6` and `YHe3` at the end of BBN), so the Li-6 abundance and the 7Be share
 of mass-7 can be read. No physics was changed. Each config is one subprocess run; rate shifts use PRyMordial's own
 `p_<reaction>` (shift in units of that rate's tabulated sigma) with `NP_nuclear_flag = True`.
+
+## Input tables (reference, added Dec 9, 2026)
+
+`prymordial_inputs.json` lists every file under `PRyMrates/` (nuclear rates and thermodynamic tables) at commit
+`725d8a8db3ad5ea2630580d825c9d0d69ed76533` with bytes, sha256 and the raw GitHub URL, plus the git tree hash of `PRyMrates`.
+The tables are not copied (GPL-3.0 code repository; the rates come from the PRIMAT and NACRE II compilations). Check a fresh
+clone with `git rev-parse HEAD:PRyMrates` and `sha256sum`.

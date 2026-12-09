@@ -10,3 +10,6 @@ The files in vendor/ are published catalogs copied so the ledger can be rebuilt.
 - vendor/SPARC_Lelli2016c.mrt — Lelli, McGaugh, and Schombert, Astron. J. 152, 157 (2016)
 - vendor/MassModels_Lelli2016c.mrt — the same SPARC release
 - vendor/Pantheon+SH0ES.dat and vendor/Pantheon+SH0ES_STAT+SYS.cov — Pantheon+SH0ES
+- vendor/lvk-o4a-burst/ — LIGO, Virgo and KAGRA Collaborations, LIGO-P2500636 public data files (O4a all-sky short-burst search)
+- vendor/lvk-o3-magnetar/ — LIGO, Virgo and KAGRA Collaborations, LIGO-P2100387 public data files (ApJ 966, 137 (2024), CC BY 4.0)
+- vendor/fsot-lean-data/ and vendor/fsot-lean-history/ — Damian Arthur Palumbo, FSOT-2.1-Lean (Apache-2.0)

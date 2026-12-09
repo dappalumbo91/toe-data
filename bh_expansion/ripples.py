@@ -62,9 +62,10 @@ SOURCES = {
         "cite": "LIGO, Virgo and KAGRA Collaborations (R. Abbott et al.), 'Search for gravitational-wave transients associated with "
                 "magnetar bursts in Advanced LIGO and Advanced Virgo data from the third observing run', arXiv:2210.10931 (ApJ 2024)",
         "url": "https://arxiv.org/abs/2210.10931",
-        "printed": "'upper bounds on the root-sum-square of the integrated gravitational-wave strain that reach 2.2 × 10^-23 /√Hz at 100 "
-                   "Hz for the short-duration search ... upper bounds on the emitted gravitational-wave energy of 3.2 × 10^43 erg ... for "
-                   "SGR 1935+2154 ... The lowest of these ratios [E_GW/E_EM] is 3 × 10^3.' (X-ray/gamma bursts of the FRB 200428 "
+        "printed": "'We place upper limits on the rms of the integrated incident gravitational-wave strain that reach 3.6 × 10^-23 /√Hz at 100 "
+                   "Hz for the short-duration search ... we derive upper limits on the emitted gravitational-wave energy of 1.5 × 10^44 erg ... for "
+                   "SGR 1935+2154 ... The lowest of these ratios [E_GW/E_EM] is 4.5 × 10^3.' (Published ApJ 966, 137 (2024) abstract, "
+                   "doi:10.3847/1538-4357/ad27d3, LIGO-P2100387-v12; supersedes the arXiv v1 abstract, see reports/discarded.jsonl. X-ray/gamma bursts of the FRB 200428 "
                    "magnetar during O3; FRB 200428 itself, 28 Apr 2020, is after O3 ended.)",
     },
     "lvk-o4a-allsky-burst": {
@@ -439,8 +440,8 @@ def render_md(d) -> str:
           "D_L ≥ 12.6 Mpc); WNB 4.8–470×10^50 erg (same FRB); DS2P 5.8–6.4×10^54 erg (FRB 20190531B); repeater best "
           "5.83–5.98×10^55 erg (FRB 20190825A, SG 1600 Hz, 148 Mpc); 'No event can be fully excluded' |",
           "| same, FRB 20200120E (M81, 3.6 Mpc, repeater) | 1 | H1 only → RAVEN coincidence only, nothing significant, no energy limit |",
-          "| LVK O3 magnetar bursts (arXiv:2210.10931) | SGR 1935+2154 X-ray bursts (not FRB 200428 itself) | h_rss ≤ 2.2×10^-23 at "
-          "100 Hz; E_GW ≤ 3.2×10^43 erg; lowest E_GW/E_EM ratio 3×10^3 |",
+          "| LVK O3 magnetar bursts (ApJ 966, 137, 2024; arXiv:2210.10931) | SGR 1935+2154 X-ray bursts (not FRB 200428 itself) | h_rss ≤ 3.6×10^-23 at "
+          "100 Hz; E_GW ≤ 1.5×10^44 erg; lowest E_GW/E_EM ratio 4.5×10^3 (published ApJ values) |",
           "| LVK O4a all-sky bursts (LIGO-P2400601) | untriggered | strain sensitivity 2–10× better than O3; h_rss50 6×10^-23 "
           "(235 Hz Q=9, WNB 100–250 Hz) to 1.7×10^-22 (1304 Hz) |",
           "| O3b, O4 FRB-triggered searches | — | none published that I could find (searched 9 Dec 2026); O3a remains the only "

@@ -1,0 +1,515 @@
+{
+ "what": "Input tables PRyMordial reads (nuclear rates and thermodynamic integrals) at the commit used for vendor/bbn-prymordial/results.json and li_grid.json. Reference only: the repository is GPL-3.0 and the tables are reproduced from the PRIMAT and NACRE II compilations cited in the PRyMordial paper; they are not copied here.",
+ "repo": "https://github.com/vallima/PRyMordial",
+ "commit": "725d8a8db3ad5ea2630580d825c9d0d69ed76533",
+ "git_tree_PRyMrates": "98ecf70befed33a559c9cdd40743e18aba8dd46e",
+ "paper": "A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), doi:10.1140/epjc/s10052-024-12442-0, arXiv:2307.07061",
+ "retrieve": "git clone https://github.com/vallima/PRyMordial && cd PRyMordial && git checkout 725d8a8db3ad5ea2630580d825c9d0d69ed76533 && git rev-parse HEAD:PRyMrates  # must print 98ecf70befed33a559c9cdd40743e18aba8dd46e; then sha256sum PRyMrates/**/*.txt against this list",
+ "fsot_inputs": "\u03b7 = POOF^11/(\u03c0\u00b7\u03b3), N_eff = 3 + 2\u00b7POOF\u00b7SUCTION from the pinned engine; \u03c4_n = 878.4 s (toe-data #423); flags in results.json",
+ "files": [
+  {
+   "path": "PRyMrates/nTOp/nTOp_thermal_corrections.txt",
+   "bytes": 2516,
+   "sha256": "2e1bc9a45d4f1f34f7008c406cae199a61787b3b7719ea7fab7ac141e23fbe23",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nTOp/nTOp_thermal_corrections.txt"
+  },
+  {
+   "path": "PRyMrates/nTOp/pTOn_thermal_corrections.txt",
+   "bytes": 2500,
+   "sha256": "24559bbc56d25ce078a46508a40cec5f18aaf73321a00505656c8d4071c88c95",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nTOp/pTOn_thermal_corrections.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/Be7nLi7p.txt",
+   "bytes": 37559,
+   "sha256": "70b026a14ef59803ee7148622c7000ace7f193c3cad811ce2805f0a3c7b2e365",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/Be7nLi7p.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/He3aBe7g.txt",
+   "bytes": 37561,
+   "sha256": "285b308f12ae0bc5de4766335f0d69d3f3efa5e7d2dc1f1b19abcf7c13581ada",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/He3aBe7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/He3dap.txt",
+   "bytes": 37561,
+   "sha256": "bc9fcde5f3af80ef5a43d8335ae9cf406a10462811018eff1242c7fbaa4f711e",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/He3dap.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/He3ntp.txt",
+   "bytes": 37556,
+   "sha256": "d08674e6bbbf0d1654cb3fa98fb6224746ef8c9170c56ebe9fa1336382a3bd14",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/He3ntp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/Li7paa.txt",
+   "bytes": 37561,
+   "sha256": "4a2b34718f71816f62cea4e6ae5a68f7490558e3e40bcfae92cf335ba162339d",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/Li7paa.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/ddHe3n.txt",
+   "bytes": 37561,
+   "sha256": "f3117c23328272515fef93dfcf3a7918881e1cf2ce9584151f31676e18fb72ee",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/ddHe3n.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/ddtp.txt",
+   "bytes": 37561,
+   "sha256": "39c2ed86b6b0c3c9003111bce39df31e332f93d6d337a1221fc7ac3b72535184",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/ddtp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/dpHe3g.txt",
+   "bytes": 37589,
+   "sha256": "106257cf5031591f61089e431e669aa819a89d5ba56a61e75f89cb3e493ab059",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/dpHe3g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/npdg.txt",
+   "bytes": 37573,
+   "sha256": "96a5b7afaf01c4b026d867dd0982019be07206885261d88149c4d3cdce47d4cd",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/npdg.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/taLi7g.txt",
+   "bytes": 37561,
+   "sha256": "6a5a187531a65175946760203f4def790787e550781168f5c90c9708fa9e5f1b",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/taLi7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/tdan.txt",
+   "bytes": 37561,
+   "sha256": "c8c4d763271d19f2fa0444805276d0a47505295b3a460be5546f12cabfe4b65b",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/tdan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_nacreii_rates/tpag.txt",
+   "bytes": 37559,
+   "sha256": "7921d4ba8dc16323928e049dc69758d5d6270f91262d21d87fc057b7569c49e1",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_nacreii_rates/tpag.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/Be7nLi7p.txt",
+   "bytes": 37576,
+   "sha256": "6065652b3c3ccb08f646e7935bfa1912a91712bb5ec784481f6e747d29d95502",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/Be7nLi7p.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/He3aBe7g.txt",
+   "bytes": 37576,
+   "sha256": "30465dd4802803c94da9ec3f141c512b09fdd496f00eceb575c0df9c6932f3de",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/He3aBe7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/He3dap.txt",
+   "bytes": 37576,
+   "sha256": "ec5784689cd3fbed9c35d84ba47a1bd16bda18b6a81600475d90c39f02272493",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/He3dap.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/He3ntp.txt",
+   "bytes": 37576,
+   "sha256": "c4fe99ef8d528f7ffa883809ec411ed169f3cab27b1fdc2c709bd1946afa7cef",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/He3ntp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/Li7paa.txt",
+   "bytes": 37576,
+   "sha256": "236793ed429e84cabdfb8021dce72a31e725e86a6f62fe606ba0c192e382ec39",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/Li7paa.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/ddHe3n.txt",
+   "bytes": 37576,
+   "sha256": "4804d937668dfb8d9e5eedb8dfd46f39f48306771487625a77ebd26e6d30fbf4",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/ddHe3n.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/ddtp.txt",
+   "bytes": 37576,
+   "sha256": "516038fc7fb4e0b526c7a239efd20437bbeb2f3c5daf734d5d0478320d568790",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/ddtp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/dpHe3g.txt",
+   "bytes": 37576,
+   "sha256": "286148ae9b9605e41083937dcc91c2395033b8fb6c9221abcf2f25f860eef347",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/dpHe3g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/npdg.txt",
+   "bytes": 37576,
+   "sha256": "257a9947ed9758e0d0f0a952313ba26c4b66c788f4c0104ddab760174cb1d9fd",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/npdg.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/taLi7g.txt",
+   "bytes": 37576,
+   "sha256": "25ea0e633c7b4cec10d562a8cfd4805e4b38a41cebe98e5a09af1e74f426617c",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/taLi7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/tdan.txt",
+   "bytes": 37576,
+   "sha256": "7509b062ad0817c8abb691facc9cb7294875bc7ab288a682ceab7d233bbbe244",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/tdan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/key_primat_rates/tpag.txt",
+   "bytes": 37576,
+   "sha256": "fb62c598a17297d3f150ade47c57fe5925f595515070b1040fff6dc4054e514f",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/key_primat_rates/tpag.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8dBe7He3.txt",
+   "bytes": 37576,
+   "sha256": "fa33d7271196b7c849c89e2276b96f40bfa050d4fd233c8cd5fb88868969c9ee",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8dBe7He3.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8nBe7d.txt",
+   "bytes": 37576,
+   "sha256": "d8c126090d70f7bd754c9ca9297559f01cd2da19150cf285a3c4ca59d8e981f2",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8nBe7d.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8nLi6He3.txt",
+   "bytes": 37576,
+   "sha256": "d4845cd0d07609fd605d732f58206fcc16cdfbfeab0e856139e871b2121a916d",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8nLi6He3.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8naap.txt",
+   "bytes": 37576,
+   "sha256": "c6744970e7f111cf3317bd1489386a929d500155048fcd665ab61c5d7c0822d6",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8naap.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8tBe7a.txt",
+   "bytes": 37576,
+   "sha256": "db344474fd8d3b95cf036116eaafd7a2521d37814252f31ac21e61c227fb11fd",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8tBe7a.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/B8taaHe3.txt",
+   "bytes": 37576,
+   "sha256": "7410cadc20d30138faf33acd5ef93a1aba1e2d2b4eec33f69082f3af69ebfaca",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/B8taaHe3.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7He3aapp.txt",
+   "bytes": 37576,
+   "sha256": "b6202b8984f93f3871af4eb6f9dab78f4530dd6fdc5ffb2d9eaa83bdd3412c84",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7He3aapp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7He3ppaa.txt",
+   "bytes": 37576,
+   "sha256": "51748ca68df78381b687eccb4ffea36140167313046b0e453a8cae7afae13c84",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7He3ppaa.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7daap.txt",
+   "bytes": 37576,
+   "sha256": "65b36051bb9a23c140a4f3a067f0ca4c98f79cec22cc2b95ca5e8656815f4611",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7daap.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7naa.txt",
+   "bytes": 37576,
+   "sha256": "8d9b21e53ea7f8ca38c220939f54e6e5e4809585b2fd6aad6673e54ddbcbe7b7",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7naa.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7pB8g.txt",
+   "bytes": 37576,
+   "sha256": "3bbf49ccc32c1e822a49424b5266aa19c36d4c2f9207fea279950764453a4c83",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7pB8g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7tLi6a.txt",
+   "bytes": 37576,
+   "sha256": "38fa60b6a4fb404afbc6a3d15652dd32f0095ab216d4827ae58c8c481c0dc7f5",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7tLi6a.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7tLi7He3.txt",
+   "bytes": 37576,
+   "sha256": "cef57a2fb9fc8c7c46af933c0228459a0427880562319863effafca62199cc38",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7tLi7He3.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7taad.txt",
+   "bytes": 37576,
+   "sha256": "55c3e33c2da8432d66ae8d9034861cd29fa36cb0b7a33053d657b7391848e03f",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7taad.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Be7taanp.txt",
+   "bytes": 37576,
+   "sha256": "0ac31465e80e9bdb31015ccfbafc50d6aee4f5666329e7b81048069e03ff3740",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Be7taanp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/He3He3app.txt",
+   "bytes": 37576,
+   "sha256": "50054c167519cf20433227684dc67c07d68484e3810f9666305fb61072b77479",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/He3He3app.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/He3nag.txt",
+   "bytes": 37576,
+   "sha256": "fdc890bc36a473dc4b22f9e078eb7f877f4cee1fc9371eac77744abc6c337a32",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/He3nag.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/He3tLi6g.txt",
+   "bytes": 37576,
+   "sha256": "5cac229d0491455abbd21ceb23e508932d1fea29d5e97816c6eba425c5131b38",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/He3tLi6g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/He3tad.txt",
+   "bytes": 37576,
+   "sha256": "5eff9a65354071ec52df0aeeb58fc773cfb1aada133e9e3fc929fd4d8e0a80d2",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/He3tad.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/He3tanp.txt",
+   "bytes": 37576,
+   "sha256": "2d3b982866e0c413b3e51d33ec44e4dd5eb64b9f212126cf4ac941caaf3d01e8",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/He3tanp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6He3Be7d.txt",
+   "bytes": 37576,
+   "sha256": "050efca62b6ef6543166557ceb95919671601b7a8cabfcb0012ff951a793844a",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6He3Be7d.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6He3aap.txt",
+   "bytes": 37576,
+   "sha256": "f4b89f40e588f658fa644872ef7157149de9d666a7e8b62657bce035850173c0",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6He3aap.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6dBe7n.txt",
+   "bytes": 37576,
+   "sha256": "4220fefbbf4210565ea1d0ac95476402ab10f77032dd958b3d8eaa19a22cc186",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6dBe7n.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6dLi7p.txt",
+   "bytes": 37576,
+   "sha256": "4220fefbbf4210565ea1d0ac95476402ab10f77032dd958b3d8eaa19a22cc186",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6dLi7p.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6nLi7g.txt",
+   "bytes": 37576,
+   "sha256": "7b76d0949e940907d1a41066605308e9fa93c59c70765746e3195f69d3922c61",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6nLi7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6nta.txt",
+   "bytes": 37576,
+   "sha256": "15e69bdbe4546d1a037a3715e90142e1022bdde3f6f091dafab35d2498f8e096",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6nta.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6pBe7g.txt",
+   "bytes": 37576,
+   "sha256": "13950ca4eb8dd531c01090fbeaa4442ac0079ae64e9448874d03ab0bba2a0b9f",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6pBe7g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6pHe3a.txt",
+   "bytes": 37576,
+   "sha256": "97529e16f0b88e6ffd623b95ddd1a250b76435b10e6ecc4f90b0e2d6cfa50108",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6pHe3a.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6tLi7d.txt",
+   "bytes": 37576,
+   "sha256": "2902b41496c1871df18cf9183f8410249c7a516321909f6ee09908a04db8d405",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6tLi7d.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6tLi8p.txt",
+   "bytes": 37576,
+   "sha256": "f1aff913d7bc5de5dcb7abcc84f6947da2eb80c36c82ae96d6eec6a230f87ad6",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6tLi8p.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li6taan.txt",
+   "bytes": 37576,
+   "sha256": "ffa8970a1be61d1ceff497574a5fc163bcf6a73d7b6341c860985ef8261e0703",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li6taan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7He3Li6a.txt",
+   "bytes": 37576,
+   "sha256": "d7492994fe6fd7a7e3b7416e074c1e80d87acacf66927e550feebe9f4939338c",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7He3Li6a.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7He3aad.txt",
+   "bytes": 37576,
+   "sha256": "ee9e8db107d45e5eaa4b9f837f1dd3a4e5cd7e7e55a11dcd1a06a42cfa7245ce",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7He3aad.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7He3aanp.txt",
+   "bytes": 37576,
+   "sha256": "2386b4036d633e0b824e866d5b54825c3846b13324f60d720f1d1f9ddec270b7",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7He3aanp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7dLi8p.txt",
+   "bytes": 37635,
+   "sha256": "ac5710a5c34c1a6cf5838d84f16c5153ef2ee041b3fdce8895395b07838529c7",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7dLi8p.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7daan.txt",
+   "bytes": 37576,
+   "sha256": "c39e4b03a8518a5319726b7d9364f4fd366125f087127f96e8a84902dc56b5ed",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7daan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7nLi8g.txt",
+   "bytes": 37576,
+   "sha256": "e6e3ea8f81f9d7ca625bf5a6878e1940dda6ccbcf8386698d2077bd8ec2db06e",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7nLi8g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7paag.txt",
+   "bytes": 37576,
+   "sha256": "5a1dfb3748956e995824f7abe83a87c49e6d5a5b4774c31edbdde719072b4eb0",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7paag.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7taan.txt",
+   "bytes": 37576,
+   "sha256": "a2c0e13b4c5352ca8ba865e9e06bc257a72f551463bd885ccdaf69abe8d17b56",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7taan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li7taann.txt",
+   "bytes": 37576,
+   "sha256": "a2c0e13b4c5352ca8ba865e9e06bc257a72f551463bd885ccdaf69abe8d17b56",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li7taann.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li8He3Li7a.txt",
+   "bytes": 37576,
+   "sha256": "9539cb146190a24bbee15c9fc27c7c28d68edc49b51b9651da006fe85c1399f7",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li8He3Li7a.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li8He3aat.txt",
+   "bytes": 37576,
+   "sha256": "a88f53e060ffe5c9efdda197cd01813c7b44825d06abbe5b23c89880de960e23",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li8He3aat.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li8dLi7t.txt",
+   "bytes": 37576,
+   "sha256": "59829afd0f0be376d1c77847c0ec41eb8642cd93072dc8f22567f7e1fd924754",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li8dLi7t.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/Li8paan.txt",
+   "bytes": 37576,
+   "sha256": "9ff24ff359ae8f6b235a8a092ffcdfb7389a75a7b6183000ab7188bf1bf71679",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/Li8paan.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/annHe6g.txt",
+   "bytes": 37576,
+   "sha256": "0bc496f267a6664e7a86e8047b7bdc85c0a5cbc0e6c241addf89a817aab6c361",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/annHe6g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/anpLi6g.txt",
+   "bytes": 37576,
+   "sha256": "2ee18cb6002187631b71f84539f2f090a096cbc41620cfc64ef47316ddf82687",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/anpLi6g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/daLi6g.txt",
+   "bytes": 37576,
+   "sha256": "d9503eca09447dff53bd96f20be2f147660d79098def0fbadafa08a27edd6f92",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/daLi6g.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/ddag.txt",
+   "bytes": 37576,
+   "sha256": "4fd6773e0c51234dbaab67b832666dcb5007abd8dd36dc6d308209168a5f9e3b",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/ddag.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/dntg.txt",
+   "bytes": 37576,
+   "sha256": "4422cb2ba7ba7ed9e4711bb05bb48d1bde2edefa5a3e5886b85ea00520388455",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/dntg.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/ppndp.txt",
+   "bytes": 37576,
+   "sha256": "52581b719a505e723bd5c91946dc790d8d782c0f229fce6c3a1b8b922b2c8fd3",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/ppndp.txt"
+  },
+  {
+   "path": "PRyMrates/nuclear/other_nucl_rates/ttann.txt",
+   "bytes": 37576,
+   "sha256": "ffb99a52d39d8edbc424945ae6361a533253152b7b7082027c9476720e8743b3",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/nuclear/other_nucl_rates/ttann.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/QED_P_int.txt",
+   "bytes": 620197,
+   "sha256": "13deb3a46982b732ba7ac6aeb71c263e1cf46ef9c4537d339a03cb121d14fdab",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/QED_P_int.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/QED_d2P_intdT2.txt",
+   "bytes": 620197,
+   "sha256": "54af19b20173b70298496011477e934e141bf4de248686c758a35ac30c1dd711",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/QED_d2P_intdT2.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/QED_dP_intdT.txt",
+   "bytes": 620197,
+   "sha256": "aef0f1cc78850e7fcc2175213a6af0be47878e673d7c370834494e180930f5f5",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/QED_dP_intdT.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/nue_ann.txt",
+   "bytes": 8917,
+   "sha256": "70a3a60459e836e625e993bc54e39e33f7bfd7e116257c7eb94dac90cde39b89",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/nue_ann.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/nue_scatt.txt",
+   "bytes": 8917,
+   "sha256": "d551a3484f0c29586ee60c33cde94b0c7fe7f7553369c0c1d5c2dd5e7be2c23b",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/nue_scatt.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/numu_ann.txt",
+   "bytes": 8917,
+   "sha256": "92cf055e644840e618564a444168a4ec00f2d8766ebfb0cd12f95cc837e5a16a",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/numu_ann.txt"
+  },
+  {
+   "path": "PRyMrates/thermo/numu_scatt.txt",
+   "bytes": 8917,
+   "sha256": "71a415e90e34ddb7f063093209b04b76918140f9f84322c68e3c5f8dae769637",
+   "raw_url": "https://raw.githubusercontent.com/vallima/PRyMordial/725d8a8db3ad5ea2630580d825c9d0d69ed76533/PRyMrates/thermo/numu_scatt.txt"
+  }
+ ]
+}

@@ -55,6 +55,14 @@ def main():
     ids = {d["id"] for d in recs}
     L += ["", "## 4. Predictions whose compares_to pointed at a discarded record", "",
           "`compares_to` now names the record kept instead (first entry of 'kept instead' above). Predictions compared to the discarded V_tb direct record (1.010) have none to move to, because its replacement is a ledger row; none pointed at it."]
+    rep = [d for d in D if d.get("layer") == "report"]
+    if rep:
+        L += ["", "## 5. Superseded prints quoted in report-only modules (not records or ledger rows)", "",
+              f"{len(rep)} quoted values from an older edition of a source, replaced in the module and its report by the published edition's print.", "",
+              "| # | quoted in | superseded print | class | reason | now | verified at |", "|---|---|---|---|---|---|---|"]
+        for i, d in enumerate(rep, 1):
+            L.append(f"| {i} | `{d['id']}` ({origin(d)}) | {esc(d['value_text'])} | ({d['class']}) | {esc(d['reason'])} | "
+                     f"{esc(d['kept_instead'][0])} | {esc(d['verified_against'])} |")
     open(store.ROOT / "reports" / "discarded.md", "w", encoding="utf-8").write("\n".join(L) + "\n")
 
 

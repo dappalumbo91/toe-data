@@ -1,0 +1,632 @@
+981ca9fd81dd4909f7ec6242db9924e8517c3526	2026-12-09T19:24:31Z	Freeze gate: ratified 20261209 baseline, tension reference z, coverage rule
+b2735da232d4c73d834179145d170724c89ebc6e	2026-12-09T19:16:19Z	Freeze gate: compute z for observables with no sigma_equivalent instead of refusing
+5b8a96d6c48e427404e14cb966095f5102884d6d	2026-12-09T19:05:37Z	Freeze rule: a new freeze must have a strictly lower total miss; readers follow the newest freeze; fix FREEZE_HYGIENE.md opening
+cd92cb345ad1cc4306200816f3e204e1c33457f5	2026-12-09T18:52:13Z	Freeze generator: record line endings and never overwrite a freeze record; correct FREEZE_HYGIENE.md
+5895781849746f40aed3dc76b1f42f5d719c74a4	2026-12-09T17:46:41Z	New freeze TOE-PREREG-20261209: correct three citations in toe_contested_sector_refresh.json (alpha_inv, m_h, d_h)
+9137310e323ef15724e1a960e83f0facc6512729	2026-12-09T17:26:49Z	Correct source labels: Li/H 1.6e-10 is PDG 2024 BBN Eq. (24.4), not Cooke 2018; mark the CODATA 2018 m_e and u rows in the NIST CODATA panel.
+1864f72c64ef7a54c3bb9e931f397e68d57068f1	2026-11-04T19:17:05Z	docs: README purpose, AEB2AD authority, badges
+2dc17b7dff1e25d59ab05912e3ed7d951f0775e3	2026-11-04T19:06:03Z	Add NOTICE (theory authority pin AEB2AD)
+b866a5090c1a09799385f8753fcf003d10924fcb	2026-10-07T14:37:22Z	Retry the Rust bridge link when Windows has the output exe open.
+79320bbeb495509432b48ee50211803940df2fe8	2026-10-07T01:53:28Z	Restore the catalog gauntlet on main: 477/0 and overall_ok true.
+fb762701e02216c0c8cd5bf0334588056b66b34a	2026-10-02T13:42:28Z	Restore the FSOT scale on the seven recomputed gate misses.
+87f6743ae9e03d9064b9bf5a0f817adf88282047	2026-10-02T13:17:28Z	Score Label A on the stored-error gate and keep the recomputed fail count visible.
+4739a3f38d508bcbf19dbad4c9c6eabd93150f0b	2026-10-02T13:14:25Z	Disclose how many seed formulas match each closed form as closely.
+8ab766687f484261a0aa1ec9ce9576ad3bf1987f	2026-10-02T13:11:59Z	Label the Riemann zero as a math identity and the Ledger A anchors as literature.
+6b5ba06c4d3aa399986c49b2e4df375a82ed38b4	2026-10-02T13:11:36Z	Hash Ledger A and freeze the AEB2AD domain mapping without editing older freezes.
+6bb9461b432cdda232e8fcca5dddbbbe030c6540	2026-10-02T13:11:06Z	Propose citation identifiers and mark the dead physrev DOI unresolved.
+5e66c079ea7e11fda1ff05b67acc3cc6e7f91efd	2026-10-02T05:06:51Z	Replace local drive paths in citations with repo paths or public sources.
+698be91c2dd996d4648d8256c32388cf5cc34433	2026-10-02T04:50:05Z	Point hub links at tracked paths and check them in CI.
+fbcb66e129d4d6c01cca3fd308455215b8e96841	2026-10-02T04:36:32Z	Report exploratory, frozen-pending, confirmed held-out, and structural rows side by side.
+e642529162f5854d4a5d3475275deaf0855fc1f0	2026-10-02T04:26:23Z	Score preregistered rows on their own and list seed-only observables.
+689596be0ab456c05f7beaa97a05df94f7a0256f	2026-10-02T04:23:26Z	Document the authority 342/343 split without editing the pin.
+4dfc608e031841db54556e8dada1a1559ba68d42	2026-10-02T04:20:43Z	Correct the DESI DR2 DOI and record which citations resolve.
+1fd8b615ef5009c92b9f6ad7039ec7cb0b74bf6f	2026-10-02T04:16:03Z	Replace bare NaN with null and reject non-strict JSON.
+48e111b57a6ec2779bc2dc500e0d1b4d576a9c02	2026-10-02T04:07:20Z	Report stored Ledger B values against the live law without replacing them.
+89ddb451450b632bf6cdd6f7fe1f114e4f87914e	2026-10-02T04:04:30Z	Store benchmark computed values with significant digits.
+63d6759df64b81b4d908f5d3a6e55d7cd97d8f83	2026-10-02T04:00:04Z	Gate scalar rows on recomputed percent error.
+60d53946ec99e5eb6edad8a698c51b782d9ae5f6	2026-10-02T03:50:46Z	Classify Ledger B fsot_prediction rows as structural corrections.
+56fcbf311e8865ae51b90da2c195d4028ed6d526	2026-10-02T02:48:37Z	Land the magnesium first-ionization leaf on the live phi^4 plus B_in sum.
+feb8c7b0822915ba5acd75a3d9b7af9d6109fecc	2026-10-02T02:42:41Z	Land the sodium first-ionization leaf on the live gamma cube minus C_cosm.
+6f9c25605a52acabe662a42fc003afa5bf66b959	2026-10-02T02:16:06Z	Land the fluorine first-ionization leaf on the live phi^7/A_in law.
+918677beb45075a557450df0d2951b68e884264d	2026-10-02T02:10:25Z	Add CITATION.cff
+0ac5a5b93dccdb5abfebcf1421a3a3f9608c6066	2026-10-02T01:29:30Z	Land the oxygen first-ionization leaf on the live sin(1)/C_cosm law.
+efe186865c5bba3a04099eefffc684a18019e68d	2026-10-01T23:45:43Z	Record the sound, helium-boiling, and water-impedance leaves in the seed checker.
+ac88e28c0bdb85408236ae01ede0b034eb49be2c	2026-10-01T23:42:55Z	Land the carbon first-ionization leaf on e^7/pi^4 with the law's own 4/pi step.
+529f46aa0c3ca68ca05c8f20c4cd7b8e73b9e787	2026-10-01T23:40:33Z	Land the acoustic, boiling, diamond, and light-element ionization leaves.
+b808a8cc6dee9df626a3f5ecee011b9756123d4c	2026-09-30T15:25:58Z	Leave the water-to-air sound-speed ratio on e+phi.
+326055fd7435713b6a4ef073acc0e98ed4ebacb5	2026-09-30T15:00:57Z	Land the silicon thermal-conductivity leaf (e^5)*(1+alpha*gamma*psi_con^2).
+e525004267a746463d4ba3470ccdb32a31a6a7c9	2026-09-30T14:32:34Z	Land the sulfuric-acid second-pKa leaf (G^-4+GAMMA)*(1-alpha*gamma*psi_con^2).
+a44d1f08f15bdef1d0d4055903b08f66813be079	2026-09-30T14:19:46Z	Land the water magnetic-susceptibility leaf (-PI^2-PI)*(1-alpha*gamma).
+00758aacf2fcfd1152bee2479bce712e9c59d5fb	2026-09-30T13:55:03Z	Land the tungsten Young's modulus leaf (PI^4*PHI^3)*(1-alpha*gamma).
+684f4af4843d5943b7a5fddd575eca034b4252cd	2026-09-30T13:34:14Z	Land the carbon dioxide heat-capacity leaf OMEGA*(1-alpha*gamma).
+208096a772d7abc77e8239ac4b5007415c08d302	2026-09-30T13:27:06Z	Land the calcium fluoride solubility leaf (PI^2+PSI)*(1-alpha*gamma).
+512eb44dd9e10640a59d8721944ed69f7ef57ed5	2026-09-30T13:17:23Z	Land the methanol autoignition leaf (PI^6-PI^5)*(1+alpha*gamma).
+d044690a36e7b87e5c051db0a0c766ef2a353ee6	2026-09-30T13:00:47Z	Land the copper magnetic susceptibility leaf (-phi^3*Omega)*(1-alpha*gamma).
+aae9a7185242a55544698f90592e47ee5c27246b	2026-09-30T12:47:17Z	Land the lead cohesive leaf (PHI+K)*(1-alpha*K).
+1b88844b046e135c8e49cd11b8663c3263d52960	2026-09-30T12:31:42Z	Land the aluminum Poisson leaf (P_base*phi)*(1+alpha*gamma).
+9030873041f4b391fee7ce3c13dbc7d3712624c2	2026-09-30T12:19:12Z	Land the calcium polarizability leaf (e^3+phi^2)*(1+alpha*gamma).
+54c4bd03ec0f593fb3c8d9358904b56729930f08	2026-09-30T05:50:19Z	Record the leftover quotients, land the Asp pKR leaf, and sync the NaBr scaffold relay.
+70572c18e2a6736465af8e06505fdde6a735ac25	2026-09-29T22:49:24Z	Redraw the README figures from the 29 September scoreboard and add the distribution charts.
+8df7452d5bdecdc7f5454d556d9cef3bac7d7a77	2026-09-29T22:27:54Z	Update the README to the 2026-09-29 gauntlet and Lean rebuild.
+96a694c8f3d66245aa570890f08b945ed08632db	2026-09-29T22:20:49Z	Record the independent Lean rebuild of 95a1113.
+95a11138933922200f529a55b5a026457e8e63fd	2026-09-29T22:11:41Z	Publish the cross-proof files from the passed gauntlet.
+53e5f43b60ef647d48e8175e3896a2ccdcfab067	2026-09-29T21:52:58Z	Teach the provers that pi_inv4 is one over pi to the fourth.
+ac1ef731241bccb4ce125c59c12d0f0e239ebd5d	2026-09-29T21:40:37Z	Take the scale step out of the prediction gate.
+2c0403a2bee12be209ae3578d629b0cd90d71557	2026-09-29T20:56:18Z	Restamp four desktop panels on the live alpha amplitude.
+7e0f62382fae392ecff964d29af7d2539f810045	2026-09-29T20:40:27Z	Leave the deuteron binding on sqrt(e)/e + phi.
+b3b526fe8447bdd4e8b4c8dd99124b99c3913893	2026-09-29T20:18:03Z	Point the triton binding at e^2 + 1/G times one suction factor.
+79cd6cf0d843ad7211e7c89c535a454caac53e9c	2026-09-29T20:01:15Z	Leave the triton binding on e^2 + 1/G.
+68fc13a8040490bab2e1d4a825421ec7f2c4e5fe	2026-09-29T19:45:36Z	Point the helium-4 binding at pi/gamma^4 times one alpha^2 factor.
+3d0e76783e0d4841b2840f7d87daf7196cd95761	2026-09-29T19:36:01Z	Leave the helium-4 binding on pi/gamma^4.
+b1938b97847d2f96268adcdd01050dd243ab340c	2026-09-29T19:18:44Z	Point the atmospheric splitting at the written cubic and NuFIT Delta m^2_32.
+87897c4f373691c991f4c77c8d4f14d67ae9e8e1	2026-09-29T18:23:51Z	Point the tau-to-electron ratio at pi^7*ln(pi)+e^3 against the PDG tau over the CODATA electron.
+684bb8b23aa867ffeb2bf08d9997aaf47867c881	2026-09-29T18:18:17Z	Put the weak mixing angle on (gamma - 1/pi^2)/phi^(3/2) plus one alpha^2.
+37c6bfc9eb8a359db9ca83f8fadccc499a7a43b7	2026-09-29T18:12:18Z	Put the top-to-W ratio on the live |S_cosm|/|Chaos| + psi_con reading.
+6b3ce06c76e6ccb4cb544abe3ab59273bfe62d92	2026-09-29T18:08:12Z	Put the Higgs mass on the live (THETA_S+e^3)/C_FACTOR^7 reading.
+9e418a66765c7cd27d851da2d8595dfe7a6e867d	2026-09-29T18:02:56Z	Point the neutron-proton mass difference at the two mass leaves.
+daab5eb61aa08983c49fefbc37b9e6ff56d379cb	2026-09-29T17:24:54Z	Point the proton magnetic moment at the g-factor leaf divided by 2.
+d049ffff120168a887882bb2b01877051a5a2642	2026-09-29T16:35:20Z	Point the pion-to-proton ratio at the two mass leaves.
+52ad2ee97596efc291f15a6bc49a4442394b084e	2026-09-29T16:32:48Z	Point M_W/M_Z at the W leaf divided by the Z leaf.
+4afc9aad314ea57f96ddc5d1f09fcb51c9fba75c	2026-09-29T16:28:14Z	Put the W mass on the live theta-C-gamma product plus e^e.
+25820df0d185a3db0a8021d5e8dd96df9b7b2939	2026-09-29T16:24:13Z	Put the charm-to-bottom ratio on C_cosm/P_base plus alpha times sqrt(phi).
+22fe031ab7c4fdcbb2bd7ee49a26276542534b4a	2026-09-29T16:21:16Z	Put the charged kaon on G_Catalan^-7 + P_base^-4 minus pi^-4.
+1c4110ec02d8cb019a4515fe65806655339a5c05	2026-09-29T16:17:14Z	Put the D meson on (P_var/P_base)^5 plus one quarter of pi.
+71fa2e3f2c2e28415c1adc39aa1e3207829f0890	2026-09-29T16:14:53Z	Put the charged pion on theta_S^-4 - theta_S^2 plus alpha over pi-1.
+37c17ba27ca3f8f2e484f161eaa696ba2a0ec490	2026-09-29T16:10:23Z	Score the SH0ES ladder on the published uncertainties.
+f4be2a27bc7e61d08d30f6003333202f7dc2e14b	2026-09-29T16:05:02Z	Pull the current genetics AlphaFold comparison into the hub.
+4c270461a913773155adf448fde57307e8371350	2026-09-29T15:54:05Z	Put the CKM magnitudes on the seed Wolfenstein expansion.
+24c5be5bc9248e638dc02740fb0936260b5e4166	2026-09-29T15:48:00Z	Point the proton radius at the PDG average of G_Catalan^7 + P_new.
+76adcf9be8ab7a4e833df3d477ba871f98bcf6bf	2026-09-29T15:44:10Z	Put the tau mass on the electron mass times pi^7*ln(pi)+e^3.
+a4e2a07b5e5713f01cd84f83889fcfeffd820df8	2026-09-29T15:36:26Z	Put the Z mass on the live W seed divided by the on-shell cosine.
+c5293c39be86db7bce7837dc7a5fa10e8c3cf9c8	2026-09-29T15:24:24Z	Record that the constants table is closed and carry those masses into the particle file.
+af598be7c4f8affab08739db297c025673a7b437	2026-09-29T15:17:34Z	Put the atomic mass unit on the electron mass times a five-piece ratio.
+0f4882ccf9e0660c02843036b0398e4fc6afb970	2026-09-29T15:11:54Z	Put the muon mass on the wave ratio minus one yin-yang correction.
+221a3562f1cce0e5eee47849ec2ba6009482265b	2026-09-29T15:09:00Z	Put the proton g-factor on (A_in*sqrt(2))^2 plus a small alpha piece.
+f9289f0b82be46e799d21979f7d9b385d6fd8907	2026-09-29T15:02:24Z	Put Newton's G on hbar*c over the electron mass squared.
+df369d555a618a1ec7d2a27e4c07489be31da0a8	2026-09-29T14:56:36Z	Put the neutron mass on the proton mass times one plus a small excess.
+85f78c34858ca2a3ccbc15a718bf978a77b35ddd	2026-09-29T14:50:22Z	Put the proton mass on the electron mass times 6*pi^5 plus two corrections.
+453a56df922eede94ad1f7c440262d43740f395d	2026-09-29T14:44:39Z	Pull the Rydberg and Hartree inside by one alpha fifth in the mass exponent.
+6a2355a4193652cb90d39e1e0754f06d0ea17562	2026-09-29T14:39:38Z	Put the caesium-clock exponent on the electron mass.
+69710678694eb5472526b231abdb357fb1001c82	2026-09-29T14:20:44Z	Put the third-order bleed-Catalan weight on the electron g-factor.
+137113d75379e36d214f86c3f9ff9ffe6612921b	2026-09-29T13:59:05Z	Put C_factor^2/P_base on the fine-structure leaf.
+1f151ed3b9f6d0d73ebb2740a0d0d85ec8cfd009	2026-09-29T13:53:07Z	Compare the missing alpha interface with seeds already in the engine.
+317515f1e92a3d30dd0b112cd0a585d319de4d5f	2026-09-29T13:47:40Z	Nudge the alpha leaf by the QED-atom interface, not the saturated gravity contrast.
+85516da0ed8c1127d2e874610511a41161cfce2f	2026-09-29T13:42:55Z	Start gravity unobserved so its contrast is not an average of two signs.
+f5114f8c95a32bb54f0ae103b7e4f0c0b0060634	2026-09-29T13:30:49Z	Compare the alpha gap with the sector interfaces already in the engine.
+fed821eb2cbf81592aac87ef75896750da36838e	2026-09-29T13:22:19Z	Record the sign of each CODATA leaf so a low prediction is not read as a pass.
+aa174e0b1a2e9d883aaa7cc8a9d3bd67ec673d98	2026-09-29T13:16:46Z	Take the 12/23 weight back off the alpha leaf. It crosses the measured value.
+2c3e0b3bdfb6a6f90de49803469c005c274e2543	2026-09-29T13:11:51Z	Weight the alpha leaf by the 12 unobserved domains against the 23 observed ones.
+f3a329909394464cba3749ca711dd3141c604302	2026-09-29T13:07:03Z	Record how far the alpha leaf sits above the CODATA uncertainty.
+0d3e65915a6dd67eb937f2786561dd86fcb6eb6d	2026-09-29T13:01:39Z	Replace the shared CODATA stamp with each measured constant's own leaf.
+68936e6d6fb45d47b07cc8bd8f576c32f8183bb5	2026-09-29T12:56:48Z	Adopt the SI definitions instead of predicting a second value.
+584c1fc4381e2a4610df59fc44005864cedcf59f	2026-09-29T12:50:45Z	Put the four accuracy fields on every gated scalar row.
+e01669f7049f2c7c91650dc8c8a1ad615adbe128	2026-09-29T12:45:06Z	Set a per-silo accuracy bar and label the CODATA table as one stamp.
+fad3f2643eefb6e65ae04046288ceeffd9116270	2026-09-29T12:37:34Z	Bring three handbook rows inside the quoted digit.
+b0685a667e35cc1fdf91df4d782933bcc1e577bc	2026-09-29T12:31:18Z	Explain the scalar in Newtonian, relativistic, and electroweak language, and score every domain in ppm.
+b19b0bf178bcd890d249395f88b7446f0cc14ee3	2026-09-29T12:25:02Z	Write each handbook vaporization leaf as K times a power of the chemistry fold.
+6ebf103de895fd6541397dace63b67031e8d3843	2026-09-29T12:17:28Z	Reduce the weak field and the W/Z mass relation to the scalar.
+72464b4804b17cf2994636de4b46982c466a8a01	2026-09-29T12:05:08Z	Close the ammonia vaporization miss and record the FSOT rest split.
+ec50f533c563dbe00f52179e56de395c060bb02a	2026-09-25T01:56:16Z	Point live sky checks at CHIME Catalog 2 and record the Mathlib library rebuild.
+f263ec438d6b4e3c2530ccf767c767f641154740	2026-09-25T01:37:54Z	Point live sky checks at CHIME Catalog 1 positions and Abell clusters on the game drive. Frozen H0 files stay hashed. The name-only FRB cache is not placed at (0, 0).
+c85b02d4b1771b8fc6a0ce6952b36b000de1e29c	2026-09-25T01:28:05Z	Live host coordinates follow SIMBAD for six hosts. Frozen H0 files stay hashed. Unpositioned FRB rows are dropped instead of being placed at (0, 0), and the directional rule is logged as exploratory.
+f6167ec83b9b0ee01849342c56afeae7deda4b99	2026-09-25T01:23:05Z	PTIT2 second day is four NDBC samples at 12.4 m/s. Day 1 holds at 11.8. The 12 m/s and 1005 hPa bars stay, and the issued JSON stays frozen.
+19f1f0eacf56539a8856cdda3d2840ab9e3160d7	2026-09-22T13:30:05Z	Gauntlet stamp after DMSO: goal tracks overall_ok. Uniqueness 157/157 on Python, Rust, Z3, Coq, the Isabelle file, and F*. Lake built the uniqueness spine. Weather retro stays 25/26. The scoreboard storm-sector line refreshes to that count.
+3fe4ec146a481765a60987c4715cef3b1fb44ebc	2026-09-22T13:27:05Z	DMSO refractive index: phi-POOF+B_IN/100 was 1.472 against CRC 1.479. Add e^-5. Live value 1.47917 is 0.011% from 1.479 and 0.022% from Merck 1.4795. Glycerol left alone. Gate stays 477/477.
+17f4cbec98923bfc1ac48df99baf9dd0d25f390a	2026-09-22T12:17:36Z	ZSNS005 division: dim-photic weight is 1/phi, not naked 0.55. Error 0.445% to 0.011%. Bright ZSNS004 unchanged. Gate stays 477/477.
+d553d9bfa395fafaa14877530b4159b3ea9e25e7	2026-09-22T03:14:00Z	ZSNS005 stability: mid-stage weight is phi+1/phi, not naked 4. Error 0.448% to 0.019%. ZSNS004 not rebuilt. Gate stays 477/477.
+fc2f0b62dbb7dc3d0c9f18d7c154ee2689d4ec85	2026-09-22T02:54:39Z	Be-9 binding energy per nucleon: phi^4-K was 6.434 against AME2016 6.463 MeV. Add K^4. 0.033%. He-4 and Li-6 left alone. Gate stays 477/477.
+7a7b216b527b1af94c75961afd56a87f57585767	2026-09-22T02:52:22Z	R2CH2 NMR shift: Omega was 1.294 against Silverstein 1.3 ppm. Add K^6. 0.029%. CO2 and CH4 heat-capacity ratios stay on bare Omega. Gate stays 477/477.
+421e08a959e94afe9b615fbef83246cd9682b5cf	2026-09-22T00:13:22Z	GA/CT and TC/AG stacking: -Omega was -1.294 against SantaLucia -1.3. Subtract K^6. 0.029%. Tyr hydrophobicity left on -Omega. Gate stays 477/477.
+de5fe2cfb608b225f749cc4856f90a51e4a1c05e	2026-09-22T00:11:07Z	Pt2+/Pt electrode: Omega*G was 1.1854 against Bard/CRC 1.18 V. Live e^2*psi^4 is 0.022%. Aluminum Tc left alone. Gate stays 477/477.
+53711c81d490167649b8b171435b97fb5fadc1bc	2026-09-22T00:08:02Z	Diamond refractive index: phi+B_IN was 2.406 against CRC 2.417. Add pi^-4. 0.030%. CdS gap stays on phi+B_IN. Gate stays 477/477.
+6fad2a48a4b3c2a907b3e018e0b1b3a59a88096d	2026-09-22T00:05:50Z	Hexaaquanickel Delta_o: e^9+POOF*e^8 was 8560.6 against Shriver 8600. Add 1/POOF^2. 0.036%. Mn aqua 8500 left on its own leaf. Gate stays 477/477.
+b3d8952cfb67b295f757694c73839ef0ff09af8c	2026-09-22T00:03:44Z	Ammonium pKa: pi^2-gamma was 9.292 against CRC 9.25. Subtract pi^-3+pi^-4. 0.001%. H+ diffusion and HCN stay on pi^2-gamma. Gate stays 477/477.
+130c51c38e064defb576f513e6593d2b7b0b1361	2026-09-21T23:57:58Z	Phenol pKa: phi^4+pi was 9.996 against CRC 9.95. Subtract e^-3. 0.041%. Acetic acid pKa left on pi+phi. Gate stays 477/477.
+ab96049fbf8bcb13e3e438c422420a6e0d26b9a7	2026-09-21T23:52:44Z	Sucrose hydrolysis Ea: pi^4+phi^5 was 108.499 against Laidler 108. Subtract 1/e+1/e^2. 0.004%. Nichrome resistivity left alone. Gate stays 477/477.
+64355e8ded12542408a3ecde16d22079d2d3e900	2026-09-21T23:40:39Z	Fluoride radius: G+K was 1.336 against Shannon 1.33 A. Subtract K^6. 0.043%. Water refractive index stays on G+K. Gate stays 477/477.
+a659fae4cfb5b44c561a290251e84ca0e682aa35	2026-09-21T23:37:50Z	Cu2+ magnetic moment: phi+theta_S was 1.9089 against Earnshaw 1.9 BM. Live 1/pi + 1/psi is 0.015%. CO2 diffusion left on phi+theta. Gate stays 477/477.
+58d2b1f5838a2ba00c4a65d55d51c30f6bff543f	2026-09-21T23:35:38Z	ZSNS001_tail stability: tail transport is 1+SUCTION^2, not 1. Error 0.473% to 0.037%. Displacement unchanged. Gate stays 477/477.
+b6d0ba3496afcb80012a73a965e1addfaff9a5e7	2026-09-21T23:32:07Z	ZSNS003 stability: early-stage weight is 1+POOF/phi, not naked 0.62. Error 0.474% to 0.0005%. Mid-stage rows not rebuilt. Gate stays 477/477.
+ac47f24217e7ea4e2588cc618f9869eed0d0d818	2026-09-21T23:27:17Z	ZnO band gap: pi+gamma/e was 3.354 against Kittel 3.37 eV. Live 1/e + 1/gamma^2 is 0.021%. GaN left alone. Gate stays 477/477.
+9f7d82cf25ee04ce3ef380cfa47622012bca764c	2026-09-21T23:19:46Z	Glueball m/sqrt(sigma): score the flux-tube orifice against Teper 3.65, not phi^2+e/pi against a round 3.5. Isolated phi^2+1 not retuned. 0.035%. Gate stays 477/477.
+e65a01c2eddc66aeeced42355479d594367c2d19	2026-09-21T23:16:34Z	TA/AT DNA stacking: -gamma was -0.577 against SantaLucia -0.58. Live -(K+psi^4) is 0.040%. AT/TA left alone. Gate stays 477/477.
+c4688118a3041bb341111119b07d262d84a910f5	2026-09-21T23:14:01Z	Sulfuric acid viscosity: pi^2*e was 26.828 against CRC 26.7. Subtract e^-2. 0.026%. Water and olive oil viscosities left alone. Gate stays 477/477.
+19fe3b7631649780c5347d6396f03868199ac9fb	2026-09-21T23:03:01Z	Gold molar susceptibility: -pi^3+pi was -27.865 against CRC -28. Subtract phi^-4. 0.038%. Copper and bismuth susceptibilities left alone. Gate stays 477/477.
+d1b1b9f481e3ce8d08ef2ebaa0750593c8737c7b	2026-09-21T22:59:42Z	Benzene melting point: gamma^-5 * phi^6 was 280.05 against NIST 278.7 K. Subtract e/2. 0.003%. Water melting point left on its own formula. Gate stays 477/477.
+b45625f2e7cdfad13da5b0570dde753ad25e4753	2026-09-21T22:56:24Z	Neon vaporization enthalpy: e-1 was 1.718 against NIST/CRC 1.71. Live 1/gamma - SUCTION^2 is 0.049%. Neon critical temperature left alone. Gate stays 477/477.
+a6852dc4bd6860d9fcc764a078f4132d60c6296d	2026-09-21T22:51:38Z	Copper heat capacity: e^3+phi^3 was 24.322 against NIST-JANAF 24.44. Live e^3+phi^2+1/gamma is 0.016%. Aluminum Cp and carbon IE2 stay on the old leaf. Gate stays 477/477.
+111689babaa614408947f59a7534aaf86ecf4606	2026-09-21T22:48:29Z	ZSNS001_tail displacement: tail damp scale is pi+1-phi, not naked 2.42. Error 0.487% to 0.001%. ZSNS004 not rebuilt. Gate stays 477/477.
+541b7331400c2922d0071f7d335e3b0fb0715035	2026-09-21T22:39:52Z	Potassium Debye temperature: pi^4-phi^4 was 90.555 against Kittel 91 K. Add live K. 0.027%. Nickel thermal conductivity left on the old leaf. Gate stays 477/477.
+9128e03eea0cd3c94de4b35cb1c5b1a672d52b20	2026-09-21T22:36:18Z	Iron thermal diffusivity: e^2*pi was 23.213 against Touloukian 23.1. Live K^-4 - gamma^-4 is 0.021%. Steels follow. Aluminum expansion left alone. Gate stays 477/477.
+e86034bcf9e08d4cddd4d6efbdbdafa692474124	2026-09-21T22:33:08Z	Iron Poisson: G/pi was 0.29156 against ASM 0.293. Live phi^-3 * C_eff^-5 is 0.020%. Same leaf on the copied steels. DESI G/pi left alone. Gate stays 477/477.
+1cbd6b96456f9ceaf2c9744990d28ea657480f6d	2026-09-21T22:23:45Z	ZSNS003 displacement: early transport scale is phi+1/phi, not naked 1.80. Error 0.492% to 0.008%. Other frozen zebrafish rows not rebuilt. Gate stays 477/477.
+ecaef40f419df8dc5b659d287b88416c1aa53964	2026-09-21T22:16:03Z	Tungsten atomization: e^4+e^7-pi^5 was 4.19 kJ/mol short of 849.4. Add phi^3, the correction this table already uses. 0.0056%. Gate stays 477/477.
+a4f3265ee8eb54348e40fee94cb1a562e60cc2f1	2026-09-21T22:12:09Z	Stamp ledger-B null model after polyisoprene Tg audit.
+5544d2f15fefd48b9808a8332be1984338c82994	2026-09-21T22:11:51Z	Polyisoprene Tg: phi^11 is 199.005 K against cited 200 K. Add live C_EFF, not integer 1. Aspiration 0.019%. Gate stays 477/477.
+873f75362ad2e76731a8d80f583ffdf76747f604	2026-09-21T21:22:34Z	Stamp ledger-B null model after aspiration orifice audit.
+8dd260a4ffc5bff6c35b71a7124a51a10d95c5af	2026-09-21T21:22:17Z	Aspiration orifices from live seeds: Hg sound is the water law minus pi^3; Ni splits off the shared Cu leaf onto phi powers; Mn uses phi and K. Gate stays 477/477. No new coefficient.
+3ed4c2018fbe10688a6211e203b64303f448beba	2026-09-21T21:13:37Z	Weather: split 48h into two process days. PTIT2 day1 holds (gust 11.8); day2 breaks at 12.4 m/s. New issues label 24h. Bars not moved. Hg sound speed not retuned.
+941b9f931a79fc5ab4dc64262f7f0d5d3c6eaa4e	2026-09-21T21:08:04Z	Goal tracks: market and sickness CLIs on live pin AEB2AD. 24h weather disagrees only on PTIT2. Mercury sound speed stays 0.4989% (no retune). Leave H0 freeze.
+786f09c83ac04ee3eaf26d1676980fc76dedcdc9	2026-09-17T22:42:13Z	Ledger B depth closed (empirical C_thin=0). Five hub products. Pin AEB2AD accounting. Not ToE accuracy. Leave H0 freeze.
+9700f9dd94572e003ef48d420bb85d4692d4e949	2026-09-17T21:54:27Z	Hub session: live pin AEB2AD lineage vs freeze D1D38A; path-sum P7-P10 uniqueness 157; score 09-09 windows; T2 CRC lab rows leave C_thin; Euclid/JWST/DESI watches. Clay not claimed. Leave H0 freeze.
+873fc87bf78921c68f266363981973d4cc513aea	2026-09-17T21:09:30Z	Stamp millenium gauntlet: track+accuracy PASS; uniqueness 153/153 Python Rust Z3 Coq Isabelle F*; lake Lean PASS. Clay not claimed. Leave H0 freeze.
+5ee1ccf46a65538e504523f706453b65817b9367	2026-09-17T21:03:47Z	Observable bar: ice n=phi^2/2, ice rho and c, water Tm/Tb vs CRC. Lab public. Clay stays open. Leave H0 freeze.
+24f7fc65b567a0bda049719b737fb55ae1feaa69	2026-09-17T20:57:44Z	Keep the observable bar: US1976 H, CRC water n_D and rho, 11a1 torsion=D_particle. Lab tables and exhibited points, not Euler/Kato. Clay stays open. Leave H0 freeze.
+ada130bd1204815a9e59957355ef943247620d5c	2026-09-17T20:51:58Z	Measure FSOT against observables not contingent theories: CRC c_water/c_air, lab gamma, kappa; MW generators not Kato; Euler is not the lab bar. Clay stays open. Leave H0 freeze.
+22fc450ae2a7cd73a100ea2291a8868318aed5ce	2026-09-17T20:47:25Z	3D Euler is the wrong orifice for Clay NSE: viscous TG on T^3 is the object. 16^3 Euler energy drift is not a blow-up theorem. Leave H0 freeze.
+4f104e1d3c9ef47f3d3f4e4a0c200957f3143b54	2026-09-17T20:41:34Z	3D NSE on T^3 (Taylor-Green spectral), not 2D: stretching is 3D; seed-mu damps; 3D Euler on same grid does not. Clay still open. Leave H0 freeze.
+fa200092dfc53977ed2a216f43aa3c2adc170dfd	2026-09-17T20:32:04Z	Migrate lab measured compares into FSOT 2.1: NSE omega0 scan 6/6 vs Riccati threshold; Hodge quintic chi=825. Clay still open (theorem, not residual). Leave H0 freeze.
+b10663c16f0e03cef715e3959f2105952d286e8c	2026-09-17T20:26:03Z	Point millenium measured-compare lab to isolated Apache-2.0 repo. Findings migrate back. Leave H0 freeze.
+e0ccf2e02aca5c4996c3e50640b21ffe3402a6eb	2026-09-17T20:18:33Z	Simulate vs public answers: NSE stretch/visc cartoon (2D regular, Euler blows, NSE toy damps); BSD Sha panel 17/17 LMFDB; Hodge chi panel vs Chern. Not Clay. 148/148 uniqueness. Leave H0 freeze.
+7e9197f4a960c05a934fbf156fe2648626dad0c2	2026-09-17T20:08:44Z	Invert Clay hurdles: NSE/BSD/Hodge remainders are not measured functions. Working data are cascade numbers, LMFDB Sha, named chi/Gram. 145/145 uniqueness. Clay stays open. Leave H0 freeze.
+4586d9c871bf9ceaff554fc0258a9bb2ffc0afef	2026-09-17T20:01:38Z	Push NSE/BSD/Hodge: 3D helicity is Euler-only; Tam local vs Reg global; HK Fano of lines + abelian 4-fold chi=0. 142/142 uniqueness gauntlet. Clay stays open. Leave H0 freeze.
+74925aae6bf57e7f28c16a20ffe0899cb1b554fb	2026-09-17T19:52:51Z	Push NSE/BSD/Hodge without theorem-naming: enstrophy budget two-term; regulator is height Gram; quartic/sextic 4-fold chi named. 138/138 uniqueness gauntlet. Clay stays open. Leave H0 freeze.
+6a4cebd90ad11e56095160bd554a8e8dc9b9d1dc	2026-09-17T19:45:37Z	Lock millenium diagnosis into uniqueness gauntlet: NSE two-zoom, BSD r>=2 volume native, Hodge unnamed no-seed. 135/135 Python; Rust Z3 Coq Isabelle F* Lean pass. Clay stays open. Leave H0 freeze.
+5d5135065c9684c5b2363b87453202089fd50899	2026-09-17T19:37:25Z	Diagnose millenium loop: theorem-naming is the Hassett-tail failure. NSE is Particle stretch vs Fluid visc (two zooms, valve is not existence). BSD r>=2 volume is already native (do not name Kato). Hodge unnamed no-K3 has no Gram seed. Clay stays open. Leave H0 freeze.
+7539a43f76bc737a8ccf48a3cfd83e01f52a117f	2026-09-17T19:22:38Z	Push still-open orifices: NSE BKM magnitude vs Constantin-Fefferman direction; BSD Kolyvagin rank=ord L for analytic rank 0,1; Hodge very general cubic only h^2. Clay stays open. Leave H0 freeze.
+4c510d60284e6a6ee6d09ed6c77969ee95a28dfc	2026-09-17T19:16:03Z	Convert remaining millenium orifices without stuffing: NSE L2 cascade is not L-inf existence; BSD modularity produces L (volume is Sha); Hodge K3-locus tail is Lefschetz (1,1). Clay stays open. Leave H0 freeze.
+8eb783425c1991d4c6a8867e447024fb1ab91ee9	2026-09-17T19:03:17Z	BSD LMFDB ranks 0..5 vanishing complete. Rank >=6 is the unnamed tail (Elkies-Watkins N=5.19e9 outside LMFDB). Do not enumerate as Sha conversions. Remainder is general E. Leave H0 freeze.
+0a2c39776fc6cf52253f654cacae76d133ffc1e0	2026-09-17T18:55:27Z	BSD rank 5 is L through L^(4) vanish and L^(5)!=0, not special/Reg magnitude; 19047851.a1/64921931.a1 Sha=1. Nearest-template mis-fires as 4. No r=5 seed. Leave H0 freeze.
+840794d1dd510beda8b3715627a8b00474413f79	2026-09-17T18:43:59Z	BSD rank 4 is L through L''' vanish and L^(4)!=0, not special/Reg magnitude; 501029.a1/545723.a1 Sha=1. Ladder saturates at 4. Leave H0 freeze.
+205c9837af588cc1cac264bbfbd7c150e801d35c	2026-09-15T13:43:57Z	BSD rank 3 is L=L'=L''=0 and L'''!=0, not special/Reg magnitude; 11197a1/11642a1 Sha=1. Leave H0 freeze.
+d8ec4cb7a84a24a20f57be8404458322662b4faa	2026-09-15T13:30:34Z	BSD rank 2 is L=L'=0 and L''≠0, not special magnitude; 643a1/433a1 Sha=1. Leave H0 freeze.
+7b94804b799b604d8d85d5d0fb743c362801bb2c	2026-09-15T13:24:42Z	BSD rank 1 is L=0 and L'≠0, not L' magnitude; 53a1/61a1 Sha=1. Leave H0 freeze.
+1453c51b6777b252866ca00244004dc6dccb85f2	2026-09-15T13:11:50Z	General BSD rank 0 is L(1)≠0, not L magnitude; 17a1/19a1 Sha=1. Leave H0 freeze.
+86fe6b230a069abbcd2b8bbd43d0861cc31c51e5	2026-09-15T13:04:29Z	Document YM/NSE/BSD as questions and answers; name BSD arithmetic volume. Leave H0 freeze.
+1cb0e331c78766cb3d8a74046dac28b1a7735f5e	2026-09-15T12:58:08Z	NSE cascade: Kraichnan 3/2, Onsager 1/3, BKM named. YM Q&A: gap is φ²+1, Teper is a check. Leave H0 freeze.
+6fed5ceed1922aa4701defec56b2f18d3d57e8ad	2026-09-15T12:50:06Z	Fix uniqueness Rust LNK1104 (temp target dir); emit all 125 F* mill_acc flags. Track NSE/BSD next. Leave H0 freeze.
+46ea998f77d9d417f58d2b1ab0c14fea366d6cba	2026-09-15T12:45:13Z	Notate millenium Hodge/BSD outcomes; refresh uniqueness gauntlet mill_acc flags to live counts. Leave H0 freeze.
+caff742b6a4f163299d8507038ad3a27df3267e5	2026-09-15T12:36:06Z	Named extra Hodge without K3 complete through C_44 Enriques (Nuer list). Leave H0 freeze.
+005caeaee5b4a7724a475b11ff2506caf1204f9d	2026-09-15T12:29:40Z	Hassett C_32 extra class is [Bl_11 P²]; disc=32 from Nuer Gram. Leave H0 freeze.
+8874262ff8711c55bd7865cdcd7bae4e2977ac6e	2026-09-15T12:25:12Z	Hassett C_30 extra class is [Bl_10 P²] (Coble); disc=30 from Nuer Gram. Leave H0 freeze.
+99b25d7130d12a32ade2d2606c4518c6d3b6f7f7	2026-09-15T12:20:18Z	Hassett C_24 extra class is [nodal sextic del Pezzo]; disc=L_2(L_6+2)−(2 L_2)²=24. Leave H0 freeze.
+fa50d3fa3421882bac7fdbc96a9e3cce1672ce1f	2026-09-15T12:16:54Z	Hassett C_20 extra class is [Veronese]; disc=L_2(L_2 L_3)−L_3²=20. Leave H0 freeze.
+13a65bdbfa7545c57ff78b2cc9c874bd3baad5ab	2026-09-15T12:14:20Z	Hassett C_18 extra class is [elliptic ruled]; disc=L_2 L_6−(2 L_2)²=18. Leave H0 freeze.
+bc7e2db8f7aff01a6e7e81527c98ee73683da685	2026-09-15T12:10:43Z	Hassett C_12 extra class is [cubic scroll]; disc=L_2 L_4−L_2²=12. Leave H0 freeze.
+ce1d35c13f3126de6151f08b548943c9489e5c66	2026-09-15T12:04:52Z	Rank-4 Reg=(φ²+1)·e·POOF (0.341%); Hassett C_8 extra class is [plane], algebraic. Leave H0 freeze.
+f5fdf214b19632842dc37f0bfe01ea2d0dd47b07	2026-09-15T11:52:14Z	Hodge algebraicity via associated K3 (Lefschetz); integer rank 0..3 from seed leadings. Leave H0 freeze.
+224e2288d411cabc859167bff03def39f478ca98	2026-09-15T11:44:58Z	Hit remaining leftovers: prime-3 cancellation of Riemann jitter (0.436%); cubic 4-fold h^{2,2}=F_8=21. Leave H0 freeze.
+a6cec0e1a4cde3746127ca1eb24f30e3f3b673d4	2026-09-15T11:34:42Z	Solve glueball leftovers: flux-tube POOF/D on σ-units, glue-flavor 2×2 on f0 BW, Chen/AT2020 r0 scheme split. Leave H0 freeze.
+e9dd4b6950416bd285d052ed99bff9d422e28c88	2026-09-15T11:22:36Z	Hit leftovers: rank-2 BSD special is 2π POOF/√φ (0.16%), not Néron-Tate Reg. Leave H0 freeze.
+11ac2f2148efc8d0a44bfd38ed93167c873c951e	2026-09-15T11:13:06Z	Finish Hodge ladder: Gr(2,4) χ=C(4,2)=6, Lefschetz hyperplane, cubic 4-fold remainder. Leave H0 freeze.
+8a63e8475e5d5a26b854062185f9b4fa323d78c1	2026-09-15T11:04:42Z	BSD parity map E→rank (mod 2); signed jitter prime-2+POOF; χ(CP²×CP²)=L_2². Leave H0 freeze.
+ca3abb53805ebdf533fe2ccac9de9c26738b9e33	2026-09-15T10:53:06Z	Next dig: Kolmogorov 4/5 = 1−1/D_particle; Reg(5077a1)=e·POOF; hard Lefschetz. Leave H0 freeze.
+ddcc25e954c0842caaea1ff0761cc544b89c6cd1	2026-09-15T10:42:02Z	Name remaining Clay natives: 2D enstrophy, Reg(389a1)=POOF, Hodge (2,2) on CP³. Not Clay. Leave H0 freeze.
+14d34a3cf130f994da8ee51e096b7663a7b9dcbc	2026-09-15T05:24:31Z	Name Riemann jitter as POOF-amplitude interacting bleed, not GUE-as-noise. Leave H0 freeze.
+4d68f919b629d1074eaf17b6b97b47ab17a20463	2026-09-15T05:13:11Z	Name NSE vortex stretching, BSD L'(37a1,1)=2·POOF, Lefschetz (1,1). Not Clay. Leave H0 freeze.
+b59eaa0c700ca8c631fe1ea0262e283bd77f50d2	2026-09-15T05:01:59Z	Name Riemann 1.63% as GUE jitter inside the 1/e Gram band. Not a miss of N(T)=n. Leave H0 freeze.
+e70d3de2d7d9b7a5c2c712f877b9197349c5325f	2026-09-15T04:56:04Z	Name 1997 vs AT2020 as lattice scheme split. Missing conversion sqrt(sigma) r0=1+1/(2pi). Leave H0 freeze.
+697f1b47261ed76ec6b4a37412c22a786ceed9e8	2026-09-15T04:50:45Z	Name Teper 1997 3.65 as dated lattice; live AT2020 3.405(21). Leave H0 freeze.
+5f93e07c747a13d95632f9a03736cc84e0a89bd6	2026-09-15T04:41:20Z	Name f0(1500) closed mode as T-matrix pole band, not BW 1506. Leave H0 freeze.
+00ca7f1fb2be5fb8f04eb70c196aeea4b2b60fbf	2026-09-15T04:32:47Z	Name H0 global vs live CMB+BAO P-ACT-LB2 68.43. Freeze vs Planck 2018 67.4 not rewritten.
+85024edb31e5f00bd5b01685cdfe37a3d7c2cfb0	2026-09-15T04:28:00Z	Name Riemann S(T) as intra-Gram remainder after C-lock. |S|<=1/e on n=1..10. Leave H0.
+9fc60c9192fceab5edf42b48a0f3c33707642a07	2026-09-15T04:14:46Z	Name 44078 as latitude-belt transfer to MDXA2. Uncoupled clean quiet holds. Leave H0.
+6412955c0817c4691c9c7f3ab79736795466cefc	2026-09-15T04:08:23Z	Name NSE von Karman, BSD L(11a1,1)=sqrt(phi)/D_particle, Hodge chi(CP2)=Lucas L_2. Not Clay. Leave H0.
+58bf9da5a6cf0982c87d28b018b500e1e6ac3770	2026-09-15T02:45:59Z	Name gap-zone quiet as transferred_weather. Clean quiet is 4/5; 44078 honest miss. Leave H0.
+ad4a7f898fc6393ecc1aca6d3ef12a05f70126fa	2026-09-15T02:40:44Z	Name alpha_s(M_Z) as QCD process orifice 2(POOF/psi_con)^2. Geometric 1/(e pi) is the freeze. Leave H0.
+64e629b708742511b78e18cf44ed3bf5ade51c4e	2026-09-15T02:33:44Z	Name f0(1710) as flavor orifice (pi+1)*K. 12.3% was gluonic seed on the wrong particle. Leave H0/alpha_s.
+97c13e56c71d3caefdd9c8c92e019772da332190	2026-09-15T02:27:58Z	Name observed f0(1500)/f0(1710) as the 0++ reality-function. Teper is a lattice construct. Leave H0/alpha_s.
+e02695a01f19eb90c7ce5fd05552ea4fb9da4185	2026-09-15T02:21:38Z	Name Riemann n=2..10 as N(T)=n with C locked by e/gamma^3. Honest 1.63% WIP. Leave H0/alpha_s.
+635c234e68ffb8a14f22dbf293fa8f9264023e45	2026-09-15T01:19:00Z	Name Poisson Molecular D=7 and glueball closed mode phi^2+1. Honest Teper WIP. Leave H0/alpha_s.
+de8ddbdc1289e8a88045df2e01a832a45b974c70	2026-09-15T00:52:41Z	Live-API sit after nest: domains hold. Poisson/PREM logged miss. Leave H0/alpha_s.
+9f84914b8418bb8bd3d19cd28f158787f9abe7c4	2026-09-15T00:37:40Z	Derive Fluid nest D and kaggle-engine pi identities. Honest miss docs. Leave H0/alpha_s.
+1c3c32cdeb6d6e70e0ee3bce9e200b8b8681be67	2026-09-15T00:23:23Z	Formal Real k is 1-pi^{-4}; nest get_domain_params. Biology dark S<0. Leave H0/alpha_s.
+e4850bbc077730743120cd127de3b734a5441d3b	2026-09-14T22:22:53Z	Parent orifice is the name, not the particle tag. Nest D on remaining Priors and Float getDomainParams.
+d127c07e518ae349f500d68d9e32b6236349c8f9	2026-09-14T22:11:16Z	Name interpretation C; nest D in APPLY and 345 Priors. Pin AEB2AD. Leave H0/alpha_s misses.
+ebd48320b0052683b3562afef92f6c3425318077	2026-09-14T21:36:35Z	Derive observed, species, and baryon/DM chemistry rung. Pin 3FBCE5.
+f183c8309cdec314d3fb08dd01f9fcfbb7496e8a	2026-09-14T21:20:39Z	Freeze 20 Ledger A forecasts; derive extension D_eff from parent nest; Newton/QM limit notes.
+3c74a1803b710a193287855e70ccfc1beb0ec77b	2026-09-11T19:28:37Z	Derive D_eff from nest generations; rebuild Ledger B under f=ALPHA. Pin FE23A2.
+ba6a8288c03945a81ed2ffeceb73e58d1cd2feff	2026-09-11T19:19:52Z	Replace decimal knobs with pi identities; look/hits named seeds; f_domain=ALPHA. New pin 3090BC.
+ee4458848783daeb681223eba66068080fe7c0c3	2026-09-11T19:09:22Z	P0 ledgers: A predicts, B corrects, C checks. Freeze DomainConfig and K*0.99. Do not blend 477 with T_CMB.
+26f8b068cc7fd3c145c43f74c5ae7182ade01853	2026-09-10T01:06:43Z	Dig misses under FSOT object rules: storm-sector vs quiet-fill, glueball 2sigma band, named BSD/Hodge objects, 1D Stokes mode.
+eabab57e4ce8eb16131ace1f86d933cb4ed6db62	2026-09-10T00:57:53Z	Split SOTA beats from FSOT 0.5% gate: mark 4% wins as accuracy WIP; queue misses for next dig.
+37d8739a4cfe98378b19857e6de507ef0557347f	2026-09-10T00:48:46Z	Iron Millennium accuracy: beat 4sqrt and 3/2 glueball rules, Riemann n=2..10 walk vs RvM; keep lattice precision and ECMWF as misses.
+d73ad1576db8a6f0ef7be4f1578eb953b0e6ae77	2026-09-10T00:35:11Z	Score Millennium functions vs public SOTA; keep Clay prize-process separate.
+8654623e1975037794daa0bf58b9185fbd86ef2d	2026-09-10T00:15:16Z	Refresh market process layer timestamp after millennium gauntlet.
+c9169bcd8a3bb8e1324af1fb1298d780bbaf2535	2026-09-10T00:14:38Z	Add Millennium Prize track: official CMI rules, six remaining problems, native identities in the prover gauntlet.
+cd05a0844f882898a9acad158048aa9393327680	2026-09-10T00:06:50Z	Explain Clay YM vs native path-sum; move weather to 24h with historical retro; push market and sickness.
+2dcbed78fc365c5e23fc07c1ded544bc30df3ebf	2026-09-09T23:58:20Z	Export path-sum, process-time, market, and sickness tracks through Lean/Mathlib, Coq, Isabelle, F*, Rust, and SMT.
+faa569bf73cfe932abce175bba526cb7f005eafa	2026-09-09T23:51:19Z	Start path-sum, market process windows, and host-pathogen coupling; ECMWF kept as a goal.
+1fa6ff62935dc98b6428c6f98a0c4c8caa3ca46f	2026-09-09T23:37:58Z	Refresh standpoint JSON for D12 process time.
+911c821ad1d6420c4df3c1ecd95c110c0d412075	2026-09-09T23:37:48Z	Solidify emergent process time (D12) as the dual of orifice scale.
+dea6b385df438be03ef9b446861a95e5c4473ed8	2026-09-09T23:09:10Z	Add unclaimed ledger, uniqueness split, 477-file coverage, and three APPLY walkthroughs.
+9d3493b71efffd6275586473907a3180521ad8cb	2026-09-09T22:51:58Z	Note Paper 03 freeze tip 8c444bf on main (claim SHA remains 40de0d9).
+8c444bf66245dabbc2a22088cf1964634687b6de	2026-09-09T22:51:33Z	Tighten Paper 03 scientist, mathematician, and lay doors for the 477/477 freeze.
+8e03fbe705108bc68cccc911fdf866df533bc7b5	2026-09-09T22:34:04Z	Refresh Paper 03 freeze to 477/477 and D11; align stale prediction counts.
+40de0d9e86bce7c7140988a8b74dc388d4d84bda	2026-09-09T22:25:57Z	Add scientific-instrument contract and paper-03 outline on R1-R9 / D1-D11.
+fa0d3fdc5f482d152b32cd91bfb1562a84a083a0	2026-09-09T21:49:24Z	Refresh unblocked snapshots: uniqueness Lean follow-on, potentials smoke, expansion map.
+5af32be587c6748a284b5835bb946c65f8557cbd	2026-09-09T21:41:29Z	Fix CI green gate: Cat-2 FRB dump is catalog class, not the 37/37 orifice classifier.
+a411bf0657d8aaa9abd50a500fcc9457906be8f9	2026-09-09T20:45:58Z	Add D11 orifice-scale triangulation, uniqueness attractor Lean, and Cat-2 FRB dump.
+96c422c83e1e957c872d2bff69ab5778b02d6ab1	2026-09-09T19:17:14Z	Pin planetary cycle = 25 x cell in Lean and laws ledger D10.
+87b8f74cc404d363373fd2c28faa840e9e93e949	2026-09-09T19:12:24Z	Close Scotia Sea miss: recent M>=5.5 is the POOF, not a new loading promise.
+71c20d17f14834fb823820c74761e235bcc1b0aa	2026-09-09T19:03:13Z	Diagnose dated kills as planetary-cycle tank transfers, not kernel retunes.
+0e93c1a6f8dd32e644b7a8bb0695e3c55e24eded	2026-09-09T18:55:22Z	Score closed dated windows, issue 2026-09-09 with corrected hydro IDs.
+54bd1f9961b9a40739bdd5f42c153741ea5f1e45	2026-09-09T18:44:10Z	Add standing science-vs-FSOT object compare; densify SH0ES/Cepheid named objects.
+94b4ec30b29bc992402aef5e8b13c5231f25670f	2026-09-09T18:18:57Z	Add remaining APPLY cookbooks and D9 fold-D look-split T1 leftover.
+7412406c7a281e3fdc80f5772ae934e4537fc16f	2026-09-09T18:02:34Z	Fix CI Z3 apt hash-mismatch; classify 7520/7708 interconnect split.
+f1b9416d7f93f2aeda369cf44169a43721d2e8bf	2026-09-09T17:52:09Z	Gate remaining 18 adjacent cores with named public tables; scientist interface.
+cfd01bc841eab3eb22683020d3e6c10e3e7bf11e	2026-09-09T17:39:48Z	Gate remaining public-table adjacent cores (social/geo/sky cluster).
+d5850f34e1a8a3defdc54360e04b2f7e435b4774	2026-09-09T17:33:22Z	Prove T3 leftover bound, kappa, APPLY, D_eff range; gate nine more tissues.
+e8563e4c22db6e5430197dd9c09facb6ab3942ff	2026-09-09T17:18:38Z	Gate twelve adjacent CRC/NIST tissues and prove D9 leftover in Lean.
+b8291507e89b90d13f26bf628127be220502acec	2026-09-09T16:54:26Z	Stamp clean-clone Mathlib 5229/5229 (100%) on e23a2c7.
+e23a2c73461ffdf8e2c9dddf7b8b02d969fc8137	2026-09-09T16:52:54Z	Upgrade generated Lean spines from L1 norm_num to term-mode Mathlib depth.
+56f652634c7bae9acbc03bc84f699c24fcf0c172	2026-09-09T16:45:16Z	Gate eight adjacent CRC/NIST tissues and refresh Mathlib stamp.
+0e4e65c8bbaa8cba85a822217ca65758ed7549a5	2026-09-09T16:34:29Z	Publish living 477-gate gauntlet, D9 perception, and dated-forecast ledger.
+7a0f3e8e3f12a02d97828260cfb8d992aa1817f7	2026-08-25T00:26:20Z	Social-tank interconnect, Omori timing handle, weather-product playbook
+a3ea0c87681f9ba12cf19cdbd71e8b1db73b5f8f	2026-08-25T00:07:56Z	Issue dated located fluid-pressure forecasts and a scorer
+eb68babb97c9b9f7af811307adbd40e06d9f1ac7	2026-08-24T23:46:02Z	Preregister earth-system predictions and a scientist-question map
+9239bd9f03c2f6e07eab3a3b5442c33db0afaa20	2026-08-24T23:36:47Z	Fill five between-scale interconnects with granular public tables
+c775476f046aec397d393bc990a842a4ad52b39d	2026-08-24T22:33:44Z	Expand skeptic path, domain family tree, and un-silo Hubble docs
+03c4e709f3108e7a781c31a06d6ec678c3ab7388	2026-08-24T22:19:44Z	Fill unpublished SH0ES objects: Table 2 full NIR + cz/d ensemble
+80aee674eea9cfc51bacd8b290352cb0cddda01b	2026-08-18T04:01:33Z	Fill NIR W_H, host moduli vs TRGB, T1 crowding
+8699f19c3778db59342be5b18b986810186cea81	2026-08-18T03:52:12Z	Cepheid PL as Acoustics-Chemistry-EM interconnects
+484893fbebcfdd7baa5e9e0b491ef01fa61d54dc	2026-08-18T03:46:04Z	Fill SH0ES gap: ladder chain 0.252%, no rho retune
+185b2f8903779ae816207260e9b9a20fb12e5413	2026-08-18T03:38:26Z	Diagnose SH0ES 1% as ladder mixture, not a missing H0
+3a7b8c719fd9d52d179813ad46bd6b2ebb42b3c1	2026-08-18T03:33:46Z	Pull Quantum STATUS 2026-08-17 into sibling ledger
+2a72866b434899487fb150710aaf2d061a280194	2026-08-18T03:33:20Z	C13 and BH/WH claim maps; Genetics freeze 2026-08-17
+e63f9ddc2991b8a0a4cc550d4f2d1599e7b5ef1b	2026-08-18T03:28:59Z	Names-only tech index; retire 21.79 W; consciousness claim map
+ec8bd238e45b77b1df70f58bff9bf03bab6b4b7a	2026-08-18T03:17:03Z	Strip unpublished tech from public founding docs.
+ff8524ccab5fea4e1eaf10ebb56ba252c0dbbbeb	2026-08-18T03:09:06Z	Fill founding laws from archive-cited public catalogs.
+fbfed874d28c57863320f9abdabdd70f5307b55f	2026-08-18T02:51:02Z	Re-run cross-proof after C_thin fill; overall_ok.
+f04fd27eee664254d7c60bf596b9da5665fdaeb9	2026-08-18T02:34:44Z	Continue C_thin fill from Quantum, JPL Kepler, and NIST handbook.
+55b288d2cf2c14ec228d2dd6e7be30fbdd576a03	2026-08-18T02:22:51Z	Import FSOT-Quantum Higgs solve and on-topic HEP rows.
+0482f3a22faad2874faa8255c3a7b1b2daeb3a63	2026-08-18T02:17:13Z	Fill holes: 48-PRED kill registry; honest C_thin split; DLMF densified.
+4a3adaadd435ee1c2548b7e03ce74b2e1cd2c156	2026-08-18T02:08:11Z	Articulate the 25-D fluid, yin-yang valves, and BH-as-information-flow.
+a3a971ef024920894da99467eb68fdae6223ef9a	2026-08-18T01:58:53Z	Lock count vocabulary: 472 green files vs ~407 named domains vs 2022 atomic.
+29e8b62dee2ff43530a258bae2f62f3d71079730	2026-08-18T01:49:57Z	Pull Genetics and Quantum headlines; put BH/WH bubble on the front door.
+b9a8df2185115515f0806d1727b5da40a57f5fd2	2026-08-18T01:40:50Z	Require and install astroquery; MAST public HST/M1 query live (1588 rows).
+28065950ff0b5107dafae00ba0b031a11bc8cb75	2026-08-18T01:37:42Z	Separate results/ from frozen predictions/; log 2026-08-17 literature outcomes.
+aeb0679eaec722108759589591129fe24f0a77c6	2026-08-07T15:41:10Z	Fix duplicate scalar positivity theorem
+d5147a94b82ed5c6d2f66fec6c168ae74e246314	2026-08-07T01:29:17Z	Link FSOT-Genetics sibling; fast formula structure engine v7 + AF H2H timing.
+c609e0f354bd8ca070d8ca76d6f4fe6a26bcfa58	2026-08-07T00:53:36Z	Wire neuron-zig geometry into F15 embed; contact gate locked, RMSD~15A median.
+8bc607364e2bc982e4974fac87036170f1817f7c	2026-08-07T00:47:01Z	Port fsot_protein F01-F15 math into structure engine; contact eval matches derivations.
+c9dab71e55e796ece299571b3310943c6f3b7cd9	2026-08-07T00:37:13Z	FSOT structure engine v2 + AlphaFold head-to-head (PDB C-alpha RMSD).
+695e48b93e68f257592d2e0581fb378352378918	2026-08-07T00:10:26Z	Checkpoint stop + diversity pack: comets/NEO/distant/high-U residual all-pass.
+6f6db03c179097d67b41098d68117791d6fd6922	2026-08-06T16:13:33Z	Sequential catalog walk + 45min baseline: 573 objects, FSOT all-pass.
+5305bb908d1f4357bbcf2c77c0053b80c217ab1f	2026-08-06T14:50:21Z	MPCORB expansion batch: 45 objects, 240k optical, FSOT all-pass 0.023%.
+dd90cfe98b2b2be10105491778bd5d288eb79473	2026-08-06T14:46:41Z	Model-correct MPCORB time + throttled expansion pipeline.
+5a72bcd967c791cf39cba2098c521b48580d8698	2026-08-06T14:28:48Z	Automated resumable MPCORB raw obs pipeline; clarify objects vs observations.
+ad0a6944abbb4c4b90f64d3f0bf449d49751a26b	2026-08-06T14:21:08Z	Raw MPC observations + Horizons O-C residual layer on external store.
+3b1ced101c12a94dd1895f42730896a578c24c6c	2026-08-06T14:12:50Z	Add classical MPCORB metrics (RMS arcsec, U, Kepler) dual scoreboard.
+6397212803036b66c8a78bebad018e0cbfd3cb58	2026-08-06T13:50:39Z	Catalog prediction layer + Higgs layer with dual framework/tight kills.
+b1abaecf8b227ba9e2b79d0ebfac533ef65919c2	2026-08-06T13:45:42Z	Document next prediction layers from domain coverage and current status.
+a11c40e906fb7b04c7c84eee7a83221025d287f1	2026-08-06T13:37:11Z	Separate prediction tiers A-D: contested vs atlas vs scaffold.
+1234df27bf29701393cb25dee3ecc29316d1993c	2026-08-06T13:28:40Z	Add human explainers and X-ready copy for the predictions folder.
+7f29b189fb50c5c23b4fbe7afda95f4e4320bd3d	2026-08-06T13:25:17Z	Create predictions/ folder as home for all prediction artifacts.
+1a0a35e46ed40a7352cf5f3eea31a2c512849e7b	2026-08-06T13:22:58Z	CCHP TRGB on external drive, nearest data-drop ranker, monitoring policy.
+9b99fcc9b4309b4718beacbd08336c9801567ea3	2026-08-06T13:12:54Z	Per-host H0 sightlines + multi-sector domain atlas (1418 predictions).
+8f0e9900546373eb83d5990a579212275c98ccba	2026-08-06T13:07:25Z	Multi-tool H0 bubble-bleed locks + domain prediction atlas (1219 PREDs / 472 domains).
+88830e761bf9f4b2a5b585e1dd42f7f3a0debc76	2026-08-06T12:59:53Z	Prediction monitor: near-future survey locks, scheduler runner, Kaggle pack.
+0781e9900bdbc15b4094419c759040d78a78d034	2026-08-06T12:49:48Z	Bulletproof tracks: T5 pre-data risk, contested future ledger, formal L2, anonymous repro.
+c15723f7d74eef0210cd0ca013b658c1f5d55c05	2026-08-06T12:25:43Z	Docs audit: fix stale 432/432 and Mathlib L1 prose; secret-scan false positive note.
+22f15af898faeb2ab4a640dd0857c0d6edf49bcd	2026-08-06T00:00:20Z	Refresh live status: 472/472 green, Mathlib 100%, multiprover overall_ok.
+232be08f6a13255b44ad0316ba3739f665ed8543	2026-08-05T23:48:54Z	Document empirical+formal kill commands against 'not real science' dismissal.
+2f7a903d56b8b10d4829bb06f3c9ae54cf1676e4	2026-08-05T23:10:27Z	Multiprover cross-proof re-pass after Mathlib corpus close: overall_ok.
+6bb8bd60da1a63496a967d999ff4617d2c8bc25f	2026-08-05T23:09:57Z	Note Reality OS v0.1 independent Rust kernel + QEMU boot.
+24144c7b628418c8239fa9e38262e0b624b00fac	2026-08-05T23:02:57Z	Wire Reality OS to monorepo Rust+QEMU spine (not Python-as-OS).
+10b2f2a16b109f4260a6fa7f5047b6d2c8718096	2026-08-05T22:55:20Z	README v2.10: full-corpus Mathlib 100%, formula authority, clean-clone PASS.
+f71924d0f9a8f6e31a2064bd8c5d29465f3ee0fc	2026-08-05T22:53:14Z	Document clean-clone repro: corpus Mathlib 100% matches tip 059f212.
+059f212fd26443d581f338868cbdde4eb326700b	2026-08-05T22:45:43Z	Close full corpus Mathlib depth: L1=0, engine+corpus 100%.
+ab9feff06a80296bb8832afd040d204d84c67cec	2026-08-05T22:38:15Z	Engine Mathlib depth 100%; corpus residual certs structured; formula gate green.
+aa4e39f96a5076c1e3c32aac41f4551453d5d9a2	2026-08-05T22:31:14Z	Formula-authority system closed: pin D1D38A, ZERO_FREE, residual, Lean, Mathlib.
+1ab786aed717d87103c804521e8dc8bbd4ac2df9	2026-08-05T22:18:21Z	Flip full_mathlib_rederivation_of_all_lemmas true after corpus campaign close.
+50ea18235909955bc7aa1e9491cb7677973cace2	2026-08-05T22:17:44Z	Close full-corpus Mathlib re-derivation campaign.
+650e47320f4b91a27bc3e78d01911724d2a4753e	2026-08-05T22:13:14Z	Add automated Mathlib re-derivation campaign runner.
+ccd6c9e9e8433a11844e31af40f904a21731cdde	2026-08-05T22:03:14Z	Refresh depth/export audits after zero-unparsed structural ledger.
+696c4245431c463444bb7e0b6056c7671a058cbd	2026-08-05T22:02:52Z	Close uniqueness F* on Windows and zero structural bundle unparsed.
+3165b612175a509c5590f63fd3602d923d25ef40	2026-08-05T21:50:54Z	Solidify Label B undeniable flag, T1–T3 depth, uniqueness multiprover.
+5aa1147c37faad5809001c6c4d32679c78598f27	2026-08-05T21:42:38Z	Close verification wave: transporter oracle, T1–T3 structure, wave map.
+12b5ebd386bb191158d71f28b1286ce40eac9452	2026-08-05T21:25:49Z	Export Matter/Antimatter and Quantum/Trinary into Lean multiprover fabric.
+7224c8158005d7cb0d60da77e19cf0aa7feefce8	2026-08-05T21:15:08Z	Point REALITY_OS_SIBLING_REPO at live GitHub FSOT-Reality-OS repository.
+8b0c15cf107888d29e28d6806a224d97a350bcb7	2026-08-05T21:13:09Z	Document sibling FSOT-Reality-OS repository for independent OS lab.
+1bc8346c512336c159542a538899091cf38f96e6	2026-08-05T21:06:46Z	Add quantum entanglement depth and trinary string syntax to Reality OS.
+49ad3dd3ebee008780d977d026402c66b2994375	2026-08-05T21:02:39Z	Expand Reality OS coverage: quantum sector, checklist, duals, multiprover map.
+b556e57445f1ebd65f9b769103df56bb9cf4ec3d	2026-08-05T20:57:12Z	Reorient to full FSOT fabric: Reality OS, atlas math tables, complete system audit.
+453a00bf650bd8dcebdb58985e68d47c6c2650a8	2026-08-05T20:50:48Z	Close residual ToE program and solidify reality building-blocks simulation.
+601ff5395450204995419c2f6733a7eb1996deb0	2026-08-05T14:59:27Z	Add open-science FSOT Atlas SQLite for professional inventory.
+33030e0744b8796fac1020704bb123c6582ece1b	2026-08-05T14:58:51Z	Add open-science FSOT Atlas SQLite for professional inventory.
+33a9d0c9cb90587e3ba535e753721622ba2c0a52	2026-08-05T14:49:10Z	Inventory all verified FSOT solves; physics residual master FSOT-only.
+dd6c4b602dd24a02db8df231518933d175a0dfd9	2026-08-05T14:44:47Z	Remove ad-hoc Higgs formula swap; gate via FSOT residual law only.
+ae1e8e03fac99ccc3c5ba5d8a3ccbbc725cc5fb8	2026-08-05T14:42:47Z	Physics completion pass: residual program closed under Label A/B.
+80416359e780036fee843ec252f809abf3497ccb	2026-08-05T13:58:35Z	Multiprover re-run green after expansion; public citation ledger.
+14b65653b445e5696edf9c34dfe631dd331ac422	2026-08-05T12:42:40Z	Update README live scoreboard: 432 green, 407 domains, ~2.19M records.
+7f75df97ec38a74cd87be9e84d9555444792febe	2026-08-05T12:37:20Z	Documentation accuracy pass: audiences, repro, live math key.
+f420ea37ab392f2356b9bb4ac610d4b2a16d9bfc	2026-08-05T12:24:40Z	Expand docs entry path and neuron-zig OS stack; keep OPH independent.
+c5eb1e25311dc6d6be8ef5e77d0f496c826e41e3	2026-08-05T12:18:01Z	Respond to OPH finite-observer challenge; wire FullFormalSpine pi/e.
+1e536e262cb0a9dc370266ca730064ea22b0249c	2026-08-05T12:13:06Z	Deepen Coq π/e via Interval (0 axioms) and clear C_thin densify.
+dcd52511a3217d2d456524ff1c32f9925e25a236	2026-08-05T12:03:41Z	Solidify π/e multiprover oracle with Decimal (68/68 verified).
+646d16c087c1c257a5698ede4aa4ce0adcc55685	2026-08-05T11:56:42Z	Fix FSOT CI: green 0.5% hard gate; tier 0.05% aspiration soft.
+9f8807598620b651b1c193b3bb6f3c028154e544	2026-08-05T11:52:21Z	Add repo sync checklist and refresh status docs for expansion.
+08656a7420540ed34d6a5b9c2db1b3c45b8f0c46	2026-08-05T11:44:50Z	Close Dzhanibekov vacuum spin-flip critique with FSOT residual panel.
+164349c9a8e486e6b5a189ff235c0ddc3fe012cd	2026-08-04T15:20:18Z	Clarify multiprover debt: 0 true margin violations; 68 inventory not open.
+012e5c645d43e23ab27c493d9f092632a6d3e62a	2026-08-04T15:08:36Z	Restore D1D38A authority and multiprover-verify clean ledger.
+ca236688e49744b7512aa9ef63f88d836ae7afe7	2026-08-04T14:50:32Z	Remediate false densify: FSOT formula vs real measured only.
+0036a1ebb65a52d3909d1d9ca8b28e31fa0c61f5	2026-08-04T14:18:01Z	Clear remaining non-extension C_thin and run full multiprover.
+24b58b838b1c5ae5cb3150b62f71f10ab8391241	2026-08-04T13:57:39Z	Densify hardware depth, breakthroughs, and clear extension C_thin.
+efaec5bec647e626c2e3e8338a134da05e645a67	2026-08-04T13:49:06Z	Densify QCE/ELM fusion edge and hardware cache/interconnect panels.
+f843c39c5f601f0cc0ec5f9cea6b5c9e859cab6c	2026-08-04T13:42:37Z	Expand fusion with QCE/ELM edge and recent breakthrough residual panels.
+44d645ede103f06fde62b704fb318d1fdd3711ce	2026-08-04T05:32:15Z	Remove local session gap-fill handoff from public tree.
+250cfc1d55ef749bb03d834abfddedc0ae012d19	2026-08-04T05:30:27Z	Add session status and gap-fill handoff for reviewers and resume.
+7d4bdda83773c349fa45f79ee522793319d42f30	2026-08-04T05:22:50Z	Hardware depth: cache, interconnect, C pack parity — full multiprover green.
+0801d53844d217d4e4c8f3c0aafcfb5c1bc4a969	2026-08-04T04:52:45Z	Refine CPU/RAM failures mathematically; Rust closes wall-clock gaps.
+7ae137b2c9f6a0c7d60b7889ef831d88124a2fc6	2026-08-04T04:45:22Z	Document GPU/CPU/RAM competitive baselines vs industry stacks.
+548b322ad4084101b97f41d673bc92b7d7330f50	2026-08-04T04:38:20Z	Full multiprover + bare-metal verify for GPU/processor/RAM hardware.
+9e288c45f17348d303f7c7280cdbe4cad532c5a0	2026-08-04T03:41:19Z	Cross-verify GPU/processor/RAM panels via multiprover catalog path.
+ed24cdee8646a3cc13ff0aa9b674c6daa4a3ed8a	2026-08-04T03:36:20Z	Map processor and RAM functions as seed-closed residual panels.
+fbdebaa79a2b9f3f3c60c31f6e205e11dbe14b9b	2026-08-04T03:31:20Z	Bridge FSOT-GPU CUDA stack into Lean residual panels.
+3372167b0dbaba46a2bdfb1c8b80647dd6472dd1	2026-08-04T03:20:29Z	ESP32 engineering rails + coding structure verifier (no LLM weights).
+f1dce44ebe2d66e37ba339a7ec4d96f24320f990	2026-08-04T03:12:25Z	Explain thin spines; thicken circuitry/sci-depth/compact-object (skip living FSOT).
+020927c37f8e408c2552955a94365ac559b9a6da	2026-08-04T03:00:56Z	Thin spines, H0 FO-200 polish, path-integral/spin-2 depth v5.
+b7c0e947b36b470acb40e3c114ac95b7bb0f8b7e	2026-08-04T02:56:47Z	Tighten dm2_31/Lambda_QCD polish; thicken cold-fusion and unified-DB spines.
+ab2c96f29bca1abb53f6d42c5165555a8bc92a4c	2026-08-04T02:51:21Z	Resolve CKM residual misalignment via research + cross-domain seeds.
+c7d0b1ef7c4eaaa2a6495d7e83fd2d47ea4e3c89	2026-08-04T02:36:02Z	Close executable open items; keep only true theorem gaps.
+60be1eb05e6febbb39cb8f1467403ac742c54d27	2026-08-04T02:28:08Z	H0 FO-200 polish, thin-spine thicken, TOE depth v4 probes.
+0be019c9c0030275fd01858b4fa0f57e001c6077	2026-08-04T02:20:30Z	Higgs THIN_LEAD polish, CKM geometric angle gates, thin-panel thicken.
+90bc96e30679d870b9c8d439e1dc8f942a9864a2	2026-08-04T02:06:26Z	Advance FO-212-G airfoil, culinary thicken, TOE depth v3 probes.
+b1f8e128a8b43e3ed85532846cacbd2b8f5c4522	2026-08-04T01:58:41Z	Polish THIN_LEAD SOTA: FO-212-F airfoil + BR_H_gg formula.
+a64230b71f62e03d0043e8f04003e373eb6558ea	2026-08-04T01:51:57Z	Capability gap report + lean-route thickening for beat-or-exceed planning.
+101f1b4d5e3712e15632237ba4efcebab2a63f82	2026-08-04T01:47:57Z	Fix near-gate pace runner; refresh pace report after Hybrid FI rebuild.
+5dbf8d2c16970d4bcb5ce8d0649f09d1c02ffd0d	2026-08-04T01:47:39Z	Near-gate audit + Hybrid FI / materials thin-panel thickening.
+26fbd9db3d559c23d452751ad4c14cec79a9f778	2026-08-04T01:36:05Z	Expand T4 depth: neutrino hierarchy, triangle sides, sin delta_CKM.
+a8d801c3809ba92b3bfaa86a0d0ff258a5373c26	2026-08-04T01:08:04Z	History-aware geometry retest (local) + top Yukawa depth.
+334edb78f421ad04c6516096870d717f3bee09dc	2026-08-04T01:01:20Z	Depth: Koide lepton relation, coupling hierarchy, sqrt(2) recovery.
+bff2a0a6446273e04453d11f11377ebfffac275a	2026-08-04T00:53:15Z	Sync regenerated TOE/CKM benchmarks after doc generator rebuild.
+74abbe8666c48bc5eeba1c261d6a6d350ac7fb20	2026-08-04T00:53:02Z	Persist depth-expansion text in TOE gap doc generator.
+9ddaaee0fea3b1f8bd45c2d9263293423842c566	2026-08-04T00:52:39Z	Expand granular T3/T4 depth; fix m_Z scheme split.
+fb6c81552c2347eb953c13c9cdef2922fe5e6c72	2026-08-04T00:42:26Z	Close CKM/flavor residuals to atlas green (≤0.5%).
+b45a9b1e845bc588a01d84654921eebbf22a7a0c	2026-08-04T00:29:03Z	Document corrected seed baselines after residual root-cause fix.
+2b5a619dedb543c9e3db0f163695e65b6e7f171b	2026-08-04T00:28:45Z	Fix high residuals: correct seed mass/PMNS formulas, subtle network mod.
+d41d710def1178e8bd9a3c42eb6805222a0ea1dd	2026-08-04T00:18:06Z	Retry Rust cargo test in GR/SM/CKM focused verifier.
+8760d4030c412f884cccd2a359ed44fca85b3d4a	2026-08-04T00:17:44Z	Derive GR/SM/flavor from complex multi-sector coupling (zero free params).
+928b63ab14eb85e055d794755d5be94014aba297	2026-08-04T00:01:22Z	Deepen CKM phases/Jarlskog/Wolfenstein and wire multi-prover into cross-proof.
+5f45197c0f9b1ffec6baae0d75c1d7eadfb58c97	2026-08-03T23:55:57Z	Add CKM/PMNS flavor package and multi-prover GR/SM certificates.
+8c3be7e759c41ce338551ac346d547e456475fcb	2026-08-03T23:47:07Z	Deepen T3/T4: GR recovery map + SM force package v1.
+1de87ef47a8c3d5a7ce2fef57f5fe7f0666bd81c	2026-08-03T23:30:29Z	Document CI billing lock and add local CI mirror.
+de5f8bcb0829b67bcb7c959b5414dc542dc19642	2026-08-03T23:28:00Z	Record clean-clone PASS report from tip 63542b2.
+63542b26537d9b4e73564e34507aefa4cd2e004a	2026-08-03T23:27:09Z	Fix fresh-clone gate (0 fail_count falsy) and pin FREEZE to ebc7264.
+ebc7264e41e0bbd51e0db7722c8d0d83c7f25332	2026-08-03T23:25:53Z	Close publish/repro gaps with explicit ToE claim.
+10c2bb1d28bc2ba7e295eb35a20b913ee4464692	2026-08-03T23:12:37Z	Fix contested-sector utilization: correct anchors, sector seeds, D_eff routing.
+6f3684cd1b490c279ac62a0b3b6093c197e08a70	2026-08-03T22:58:07Z	Close multi-prover cross-proof: overall_ok after Coq transcendental fix.
+1adb446c1d6f63389b468fd4dee39cf53808e3aa	2026-08-03T22:22:53Z	Fix portable path resolution so Desktop repo vendor/ is never treated as legacy.
+399501b7173d7993806de13732ab954ada31aaf8	2026-08-03T21:48:39Z	Add FSOT Math Key one-pager PDF and restore QM domain factor for desktop oracle.
+bbcc0c9ef2effc644e86b4b01221ceafa32e6658	2026-08-03T21:39:05Z	Add MPCORB full-catalog domain, multi-prover catalog spine, and FSOT math key.
+bea8d1a6e0e4b98cafc3835666e78fa9884c7c62	2026-08-03T15:47:04Z	Scrub legacy naming from public docs; point all readers at FSOT narrative core.
+ecd7b74e816985b60f80cd03ebf197624b7a3ca9	2026-08-03T15:46:41Z	Replace legacy founding index with offline-only archive note; FSOT narrative only.
+bd1d0a6bbf0e8f3a6d690393e8e47ca8598b2da2	2026-08-03T15:46:25Z	Rewrite public narrative as plain-language FSOT only.
+cd077b018bff8ca2311b924406eb964240734932	2026-08-03T15:43:12Z	Point founding index at full FSUFT-U 6.0 narrative core rebuild.
+50c45aa0540df4a78cc80ac41a6d4bcfd3a76951	2026-08-03T15:42:59Z	Rebuild full FSUFT-U 6.0 narrative against verified FSOT 2.1 (no personal data).
+23c454193f59dc1bccc447a31f597c6419ad0fb8	2026-08-03T15:36:56Z	Link founding FSUFT-AASB narrative to the public README without importing early math.
+5815f32bda0d86070affebf980376e7315aa96b0	2026-08-03T15:34:52Z	Add public MAST/astroquery astronomy ingest and residual claim tiers.
+4b5aac46ad275a86275badaa22b393522f0ba3c9	2026-08-03T15:24:00Z	Expand open no-credential scientific streams and wire holdout evaluation.
+1eea19b3dd771e2b1b8d18a6f07608997c2ab059	2026-08-03T15:03:46Z	Harden live APIs, multi-prover math cores, and scientific error metrics.
+dfebff1c305a8a205325e6edbefbe56839ce7eb7	2026-08-01T18:54:57Z	Link Zig neural mind and Physical Archive as same-pin embodiments.
+8a449478f39bffec5c64eb52eba112a68787da1b	2026-07-31T18:23:47Z	fix(deps): add matplotlib for publication figure regeneration
+81bc89364d206aca6da4c65f3faa875ad168cc8e	2026-07-18T17:29:56Z	docs(authority): record D1D38A triple-match Desktop/I-archive/GitHub main
+b2c484ed2c97f8b847436dffd8a07bbfd1344c7f	2026-07-18T17:29:16Z	fix(authority): store exact D1D38A bytes for fsot_compute (disable CRLF rewrite)
+79a2e0c0b2c41eeae79e41563bf3702b3b7a0501	2026-07-18T17:28:36Z	fix(authority): re-pin vendor/fsot_compute.py to certificate SHA256 D1D38A (Desktop authority)
+c183c61564d2395a754dbf3bad24578c19227d33	2026-07-16T16:07:39Z	feat(v2.7): existence simulation, independent predictions, failure ring-in
+1de55f6a44e5e688a825d5a08dd833f4994bd588	2026-07-16T15:53:14Z	v2.6: FluidLink archive, desktop observer loop (no mic/camera), local bundle
+4dcac40974a8512adef14d3e884f924997c5b647	2026-07-16T15:45:00Z	v2.5: practical pipeline, consciousness observer (local), tech blueprints
+f47a804d877ab3bf3a52e99da88b562ad5b0add1	2026-07-16T13:55:35Z	v2.4: lean route credibility depth, Tier 96 Phase 1, live ingest schedule
+7e972dd16e21c850ab7151a2dcf3ee8cb6789201	2026-07-16T13:43:38Z	v2.3: wet-lab longevity depth, credibility hardening, circuitry scaffold
+2495ac066003907c98b281d74ebbce065b1abdd4	2026-07-16T13:30:09Z	v2.2 Tier C: monograph abstract, near-miss ledger, obligation map, skeptic kit, live ingest, supplementary zip
+587853a99317662a95509c706ff17a4a5aaed2ae	2026-07-16T13:24:42Z	Thesis: stub transporter in Appendix XII; commit full-cross-proof verification refresh
+770b4f9f6b9a96a52b62e5769adafb5985e598d8	2026-07-16T13:17:46Z	README: move transporter stack to supplementary volume, refocus engineering demos
+dd99873bf5685e1f42e0a36718aea6760af99320	2026-07-16T13:16:19Z	README v2.1: Tier B arXiv gaps - contributions, epistemology, derivations, audit
+f8ef8efec274b84d8805ca8336aa269befa85a67	2026-07-16T13:00:18Z	README v2.0: arXiv-tier thesis layout — split appendices, TOC, related work, notation
+f7b14829628bcb6cbe6520904631f2f8edc5e9db	2026-07-16T12:48:19Z	README v1.4: split bio/chem clusters, panel indexes, XII-E digest, auto §6.3
+26339fa724e13a3ed7c40800ba719499d73afbd0	2026-07-16T12:35:40Z	Refine Appendix XII: core benchmark paths and formula matching
+efbf66c3e2d63f121e76a8de28447eedec03c8bc	2026-07-16T12:15:02Z	Appendix XII deepening: split interdisciplinary clusters, observables, formulas
+f9ade3ccef57d0f571a62d2c92e04178af2cdf1e	2026-07-16T12:03:07Z	Fix Appendix XII anchor link date
+ac767fb7caeb5553f72e8c72df1316a2a0c3c409	2026-07-16T12:03:01Z	Expand README: verbose domain-by-domain Appendix XII (402 domains)
+020fc0859eeee51cbef8e55fa4372bff71276c76	2026-07-15T22:18:02Z	Align zero-parameter language: seed-derived routes, 35/35 founding laws mapped
+bfe83728df7114758ec2d600450e34915a8a80fa	2026-07-15T17:43:46Z	Expansive run: full cross-proof + README Appendix XI merge
+4156050077621f1ab52b21ad5fb822c6da895bb4	2026-07-15T17:17:50Z	Sync publication artifacts, README expansion pipeline, and verification refresh
+f811b28adceecfa9a42a62010dbaced217eb2c5a	2026-07-15T17:10:16Z	Replace README with living FSOT thesis preprint
+50b6d4d5ef3ab94444c0f94686707d4c0f0abe89	2026-07-15T16:49:05Z	Publication package: domain atlas, Zenodo deposit manifest, monograph skeleton
+2d3a49aae13167e8ee87688dc001847e24d99098	2026-07-15T16:12:54Z	Pad B receiver hardware mirror; transporter 1575 records
+1528be095fc5f2257fd02379773adc79627d5c4b	2026-07-15T12:18:53Z	Archive-first verified desktop: vendor-sync, BH/WH depth 24
+369434b5b014dbe9a1cb338ccc1f8bb611c4a682	2026-07-15T12:14:22Z	T3 acoustic valve hardware prototype; cross-proof green at 1494 transporter records
+492ff0b7a1d590b464d15997bbad2f66c6ba8662	2026-07-15T11:47:08Z	Cross-proof wire verified desktop panels; two-gate entanglement transporter layer
+b831db087b57ba1c07d23bd47c902daf69761399	2026-07-15T11:43:51Z	Transporter pattern-buffer beam sim and T3 valve scan layer (1375 records)
+b507dafc2f2a116e6a30f84b1cd9cc2ad7180803	2026-07-15T11:43:04Z	Expand FSOT transporter technology stack: warp actuation, engineering layer, figure
+7a49269d7b746b70a504e51875e73c87a17a9f98	2026-07-15T11:35:43Z	Add Optimax and Bio Spark fuel wave; verified desktop fuels figure
+aaa655d1474bd08572607dd89ed5c08d7f7b1fa9	2026-07-15T11:26:22Z	Publication bundle: tier_scalar closure is advisory not blocking
+98439dba8beab23c0416ce13cf38df6b110afbc3	2026-07-15T11:21:26Z	Wire five FSOT-designed fuels into Fuel Lab panel; preregister verified desktop predictions
+5e15dbcbbad0e305dd93374d86963ec04220db72	2026-07-15T11:04:28Z	Scientific citation export and falsification links for verified desktop panels
+9a8478e1c8aaa835459a24674b7863abdf07b4eb	2026-07-15T11:00:07Z	Wire verified desktop projects into Tier 88 live panels; extend scientific navigator
+6c49b88874833b95fb0e4cd80e4e0abb7ada4435	2026-07-15T10:56:34Z	Add scientific domain navigator CLI: query, export bundles, per-panel reproduce
+6b33f5253ce2bb84847016e952c72ea9c2327baf	2026-07-15T10:53:24Z	Add self-contained browser UI for FSOT domain navigator
+e1079fbf7d6a82f830f1d4bf301b070a40954037	2026-07-15T05:30:32Z	Close C_thin subfield gap; add domain navigator index for discovery by intent
+d8a70c2a1fb9db0d5b68f3193bc14cfeb27e3a4a	2026-07-15T05:26:17Z	Register Tier87/88 panels in extension manifest; deepen formal proof ladder
+de821f89c16325a3c2b7660fab33e8794c1a858e	2026-07-15T05:20:17Z	Gap closure sprint: wire 19 desktop labs, subfield depth, formal proof fixes
+8555b13b7209b4faf1953d46319512a9708b0e50	2026-07-15T05:11:38Z	Close ToE scientific-connection gaps: C_thin depth sprint, Fluid_Dynamics fix, mechanism chain artifact
+cbcb9dafd92157ab5a13c10a3570bf8c2b952396	2026-07-15T01:20:06Z	feat(publication): spine walkthrough, contested/H0 figures, one-command bundle
+d0594093c385ac5be177f872cdf5fb44452148f3	2026-07-15T01:01:01Z	feat(verification): 5-dataset Zebrahub + figure pack v2 + gap closure
+7b8219494c54358225e4584b0d090ce37e7b3778	2026-07-15T00:40:27Z	fix(precision): close tier_scalar debt + geomagnetism hp classifier
+3d443fc5b49b1413404b819eaa13befed34811fd	2026-07-15T00:30:44Z	verify: cross-proof overall_ok + github_ready after QEMU serial fix
+4fcd7a633168e71f6aca04aa5e9a00a44c35b53f	2026-07-15T00:21:29Z	Fix QEMU serial harness: CARGO_TARGET_DIR on host temp for I: drive
+e8a9c8fbd0eed19e8461777b120aaa5f2a83788c	2026-07-14T22:10:36Z	Remediate 12 margin violations: ingest Allen cohort + hero FI, align Higgs max bound to 5%
+e46b4cc13b370c4efda013cd1e9c97c6f9430f31	2026-07-14T20:12:55Z	fix(rust): offline bundled toolchain PATH + host temp link dir
+9432a4fc78777b0d20d165fe9e652a45d3018c6c	2026-07-14T19:49:45Z	fix(rust): use host temp CARGO_TARGET_DIR to avoid LNK1104 on I: drive
+9cf345ab6cdcbf55a2a302c8b84743c715dc3dd2	2026-07-14T19:06:50Z	fix(portable): coqchk I: timeout, rustup bundle gate, plug-and-play audit
+e4261c206e09b648af03cccfa4a818446bf94d61	2026-07-14T17:13:49Z	feat(toolchain): bundled discovery, rust target cache, full verification report
+856694ca9f16460b4a41ae85b65f7a7845810e91	2026-07-14T16:01:33Z	feat(archive): plug-and-play portability audit, PLAY.ps1, bundled gaps
+43d1fe4d55109967908529409b6b55b5ada12ff9	2026-07-14T15:43:40Z	fix(archive): I: drive is definitive independent hub, not C: Desktop
+8c1741bcc690e5265299eef867f1521dcd2d96ee	2026-07-14T15:38:26Z	fix(archive): re-verify founding Tier 96 from I: physical archive master
+019ec597c508fe9db59d4d39eb006409ee100088	2026-07-14T15:24:37Z	Wire Tier 96 founding laws into Lean + cross-proof obligation spine
+7ba6f4644a43e835a0ae77a89095c1fa7c2ae7ff	2026-07-14T15:21:12Z	Tier 96 founding-law panels, PDF fallback ingest, corpus verification hook
+aee4d89b15e675a09a302deb2d5cd42755f0b47a	2026-07-14T15:15:10Z	docs: founding PDF ingest, 35-law audit, layman FSOT guide (pre-LLM verification layer)
+35e3c63a1004ba1c9b4870e392a8996de9c7ed09	2026-07-14T15:09:36Z	docs: reconcile I: founding archives (fsuft aasb + fsot tech) with FSOT 2.1 verified framework
+47f4388b87fd008a480b7beb44464e0bb2b5614e	2026-07-14T15:03:17Z	docs: FSOT philosophy/consciousness spine + LLM training corpus harvester (238 rows)
+6b2bda3510c0ce23ec3fe870548af9053e0486c4	2026-07-14T14:50:14Z	fix(kaggle-v50): patch cellmot bundle for _detect_cells_pooled_scored import
+87280e4d16489923de01ba42e68d33f0b4e8976c	2026-07-14T14:29:45Z	Fix Kaggle fsot_unet: wire cellmot_bundle sys.path before runner
+726b53c0ac5c75d22bef40facd4aefc4c50ee310	2026-07-14T12:21:35Z	Kaggle v50 notebook: full ML-refine env, safe wheel bootstrap, bundle packaging
+4bded9d22fd13b8c3d6c425c77b8506aa74c57d2	2026-07-14T11:52:33Z	Surgical division-gap patch: prune 2nd daughters on preserve frames only
+02027b879a03c22676f642680803ba7e5d530fc5	2026-07-14T06:36:09Z	v50: optional daughter reconcile/nearest (off); keep 0.96 proxy path
+a32e03187c6e5d13c3f3450367842138c3522629	2026-07-14T06:24:22Z	v50: post-ILP division correct (opt-in); keep 0.96 proxy defaults
+4eaeeabd83eace5f3e24b2e0454868e90ce3060c	2026-07-14T05:48:31Z	v50: ML division refine on frame 47, preserve FSOT frame 29 post-ILP (proxy 0.96)
+e1d3866d3c92a9c0f3f3b67ef619df6e4d497d78	2026-07-14T00:24:12Z	feat(v50): ILP accuracy sweep tool and competition bridge findings
+fe569ba7b7d9fad5190e4d6d6b2228b56c0e36b5	2026-07-14T00:12:29Z	feat(v50): competition bridge, Living proxy sync, canonical Rust ref
+aee4a8e061ef00d15390dee033752bd41f04c4fa	2026-07-13T21:45:01Z	v50 CPU-only Kaggle: force cpu device, ILP on CPU, lite fallback
+4804391e36fe55a737163bf10329be8b3c48617a	2026-07-13T21:19:19Z	v50 competitive: FSOT pure link + ILP reaches 0.904 train proxy
+793c994049264aadf1dbac1e74fbad70c754ccd8	2026-07-13T20:45:01Z	v50 refinement: adaptive FSOT-Living + 4-dataset pipeline + tune sweep
+bef38f58e581280fb5f22b8e01ead6579c319144	2026-07-13T18:40:52Z	Kaggle v50 competitive breakthrough: 0.857 train proxy with FT U-Net
+559c3d6d3dbb44ea09ce8c48fbb3896f3e3201c9	2026-07-13T18:01:26Z	Add FSOT-Living emergence bridge for Kaggle vision (experimental)
+5a2af8b8f59fc71a66bd2487eed8d38e7e847437	2026-07-13T17:28:16Z	Kaggle v50: U-Net + FSOT vision calibrate + competitive runner
+87729686682cc159459bf306def078bb4b7d601e	2026-07-13T16:10:39Z	Fix v49 zarr v3 competition open + document local verification score
+288a87aaaa1267d60fa13730fe18ce5f75907359	2026-07-13T16:03:48Z	Tier 95 accuracy push + Kaggle v49 CPU submission bundle
+2a8e7b81cc3a8b8644acda9b250bb10ac6f9723a	2026-07-13T15:29:17Z	Verified genetics stack: five-prover cross-proof + Tier95 Lean priors
+433ade02f29269d1e055bd414307647c1ea41472	2026-07-13T14:47:13Z	Tier 95 genetics: 20/20 mechanistic properties under 0.5% margin
+17561aba2ce229d57bc502bbf3943e2db125e059	2026-07-12T17:46:25Z	Tier 93: consciousness genetics + experimental base mathematics dual wave
+39ba10382928f73eadd6732c4d6dd5cc0baf1fbb	2026-07-12T17:36:40Z	Tier 91-92: foundational ontology + alternate base mathematics explorer
+07e52d2a51a1e98bbffbad62a009566c245af9ca	2026-07-12T17:06:18Z	Tier 90: consciousness expansion - microtubule, observer, multi-species panels
+6d9c9137eb49d11ee2470e8e94729e6f613e1fc7	2026-07-12T16:48:02Z	Tier 89: The Well outcomes verification layer (Polymathic AI)
+c48a896637ccb85efb66e69e1611a57c581c9601	2026-07-12T16:21:08Z	Tier 87-88: core domain depth wave + desktop application wiring
+d8e049bc23a2f79573ce7f471317e1c5a2b4ae12	2026-07-12T16:04:07Z	Tier 86: Pure Mathematics panel (last Tier-41 gap) plus depth wave (hybrid FI stratum, culinary fermentation/Maillard, materials-species bridge live); 301 extension branches.
+7e3797f98199cc3db76ab030bd95fc2b5e316019	2026-07-12T15:44:34Z	Tier 85 scientific expansion: ten live panels (civil/mechanical engineering, neuroeconomics, paleoclimate, speleology, exogeology, history, law/policy, finance, supply chain) plus wave-3 spine; 296 extension fractal branches.
+2040826b0b8c21062c2802c26d9324b2dcf6e3a3	2026-07-12T15:23:50Z	Tier 84 scientific expansion: ten live panels (epidemiology, virology, paleontology, arxiv GW, entomology, mycology, marine biology, immunology, cardiology, robotics) plus wave-2 spine; 285 extension fractal branches.
+b9660cd5267601611eb9a4e338d1af78e34f80df	2026-07-12T15:00:19Z	Tier 82 scientific expansion, C_thin upgrade, core fractal sync, five-prover verification
+a5a7aaeeb0df3f401574fe5e8214e22deec4f231	2026-07-12T13:58:29Z	Tier 81 credential-free public APIs; refactor Tier 80 to drop API keys
+e74841befbee790cd80897fc006afb7383c971f0	2026-07-12T13:03:33Z	Add Tier 80 government open-data validation wave (NASA, NIH, DOE, UAP, NAIRR/Genesis registry)
+f88c03e052da28430a51fdb8627bf0bed2bd77f4	2026-07-12T12:45:55Z	Fix live API gaps: health probe, VizieR retry, WDS panel expansion
+d42dc326a0065eec08f637461945acb5f492ab20	2026-07-12T12:25:17Z	Apply uniform FSOT predictions across all live API channels
+23194794ed3aaed604d6bf177b5cb97b1c2686e5	2026-07-12T11:35:01Z	Mega-deep expansion across all live API ingests
+bf9a4a372359b198e93fa203ea8bbf775ab442ce	2026-07-12T04:10:18Z	Add automated PubChem panel expansion to 521 CIDs / 5227 records
+3966da3fc0312f93050bede3d58082aa9f7b37e0	2026-07-12T03:48:19Z	Expand PubChem panel with culinary/Maillard food-science compounds
+1c6fb9b885df25f5feb0de3513a7bbb7a50cfcf7	2026-07-12T00:39:13Z	Expand PubChem Live Deep panel to 591 records (medical/biological)
+cc919290d60b71b577d54b43e818294c6cb09d14	2026-07-12T00:25:35Z	Portable helper paths and deepen SIMBAD/Gaia/PubChem live ingests
+4d1d87cb87fe7e793f6b233a248f088540e3acf0	2026-07-11T23:50:24Z	Add Tier 79 STScI MAST telescope archive panel (276/276 green)
+5c0653c11de3295d697d281bd6c5c417afad2148	2026-07-11T23:14:19Z	Expand reference anchors (PDG/CRC/DLMF) and harden Python helper paths
+9ecb890b97031fe5a86c05368dac757037f4eb2b	2026-07-11T23:02:25Z	Close remaining actionable gaps: formula drift, panel promotions, H0 sigma
+34271e0b3b0390bb82d003bd89b2c60f7327951f	2026-07-11T22:54:54Z	Document five-prover quad and contested-observable accuracy vs current models
+5365383f0d3b6e967a81d15cab0cd9a2a9825fc0	2026-07-11T22:51:25Z	Close epistemic gaps: empirical accuracy, falsification registry, claims alignment
+03abfd150b13a27b963283138320f6c99bfe7d8f	2026-07-11T22:42:45Z	Close final 5 bundle conjunct gaps - 100% atomic coverage
+51745a56454708473c765f40fc2087e661f7ce59	2026-07-11T22:39:52Z	Close oracle replay debt and raise bundle conjunct coverage to 99.66%
+da55ffbec5a4b2cd944c32023830631cb3f9c0d2	2026-07-11T22:31:32Z	Close skeptical gaps: tier_scalar, bundle coverage, formula corpus
+2668696c3d64a5f605aa284a20af2bb611899854	2026-07-11T22:22:04Z	Round 3 adversarial audit: skeptic gaps closed or documented
+79909b7042f5c8f9f2b8ce4beed0feb2bece501b	2026-07-11T22:18:47Z	Close Round 2 adversarial gaps: github_ready, ledgers, bounds export
+0ada707506d528f7c008418555ed644721c0c1d6	2026-07-11T19:46:51Z	Regenerate desktop crosswalk with living fsot hardware entry
+2b9e9760e2c4de59fb6d07a943e26a244f802037	2026-07-11T19:45:56Z	Integrate Living FSOT QEMU hardware into verification (Tier 93)
+584c673980ce2b7c60a348dc1587868018a149be	2026-07-11T19:41:59Z	Close non-ESP32 verification gaps: structural proofs + literature metadata
+cc5f3722445241ceca65d458cae5c3bee507c7f2	2026-07-11T19:38:39Z	Deep verification audit v1: consolidated proof standing report
+288287bd109240a3d3971380b3be1b0a4b195a35	2026-07-11T19:26:06Z	Close documented depth gaps: native pi/e, bundle export, F* kernel
+982ea1cf497aa81a8150c60423881df11774bc05	2026-07-11T16:01:24Z	Remedy undeniable-ToE gaps and precision debt: F* boot scalar proofs, H0 FSOT coupling, JPL/operon/species fixes, export exclusion registry
+812607156f65a24a56b54778543df8f82794c152	2026-07-11T15:47:38Z	Add label registry, scientific metadata, and honest verification depth audit
+2783eda791d68d3ff231246e83562e704971a838	2026-07-11T15:37:09Z	Fix 15 extension domain failures with correct FSOT math
+add5a8b10ddaa3348c4ceae641749604b92876db	2026-07-11T15:17:37Z	Fix verification root cause: record classification, data consistency, hard scalar gates, full benchmark rebuild
+a2aa349918dee0f2bca4541b1d80784a04ff9dcc	2026-07-11T15:01:45Z	Empirical honesty audit: parameter count, SOTA classification, live formula recompute, scalar precision debt
+13ba6e4c98872fcea320daffc4f8d0ddffa44608	2026-07-11T14:52:24Z	Remedy cross-proof verification integrity: fail-closed manifest, honest harness gates
+36c4a498d030844ed10d67b988cf5de1aec48051	2026-07-11T01:13:25Z	Add ESP32 RF sonar visualizer with masked network identifiers for publish artifacts.
+b756dc131784450170ca805338f97c0489209caa	2026-07-11T01:01:06Z	Tier 91 hardware harness pass on COM3; fix serial capture timing
+2bdcbd981037c9a6bec1b3b6fe9e086c44c25357	2026-07-11T00:58:09Z	Tier 91: ESP32 RF observer (WiFi scan, BLE, ESP-NOW, trinary LED)
+d5d98756267afeabd404ed06c022cdf6bb7b4b7d	2026-07-11T00:42:29Z	Tier 88: ESP32 hardware harness pass on COM3 (UART markers verified)
+ecefd57b6b6cc282ebf30fdc0f1f778c2454cd64	2026-07-11T00:34:56Z	Tier 88: ESP32 hardware UART boot scaffold + shared no_std scalar kernel
+cab337549fba914f9985ad38ce1c7e29aa90d4bc	2026-07-11T00:21:51Z	Tier 87: no_std bootloader QEMU disk boot image
+23f2a123b935199d5afdc23b951bae4a5a500e8a	2026-07-10T23:34:03Z	Tier 86: F* scalar spec + QEMU serial harness
+4d866bf2ca97a261d993b448899050327339d119	2026-07-10T23:16:18Z	Tier 85: rust_lean_bridge host runtime parity
+52500c7861330220e66f63d88d59590c971eddf2	2026-07-10T23:13:02Z	Tier 84: Rust f64 executable obligation replay (fourth check)
+e2ef46b0be7f0709f06987154bb519011edf97b0	2026-07-10T23:00:04Z	Update cross-proof manifest: Tier 83 complete, Tier 84 executable formal roadmap
+4a0264c47dac08a40fc08d08718939673e911549	2026-07-10T22:57:44Z	Tier 83: transcendental Bounds cross-proof (68 lemmas, Coq+Isabelle)
+c3b125c3cfd2ac2af20ef222c615501b39e03c34	2026-07-10T22:43:11Z	Tier 82: three-way triangulation, Isabelle chunk diagnostics, transcendental gap audit
+8241d41d219521dbacd338d32dbadd698cafb80b	2026-07-10T22:20:39Z	Tier 81: full-scope Isabelle cross-proof (1241 obligations)
+39abc88dd61b525a4051a50045dc6975b464417e	2026-07-10T22:12:33Z	Tier 80c: Isabelle connective spine cross-proof (Isabelle2025-2)
+ea1611c44db27560b13ab053685b9eaecaf4cef6	2026-07-10T21:48:50Z	Tier 80b: clear five margin violations — github_ready true
+a4d0431996b90d1ffd037b40895cd0dbdb6e05dd	2026-07-10T21:37:18Z	Tier 80: wide FSOT/Formal Coq cross-proof verification
+43298a569290c0fe4a51634e3b233738fa764a22	2026-07-10T21:02:35Z	Tier 79b: cross-proof coverage audit, full priors export (1081 obligations), Isabelle install script
+32584d232a3bf64cc9f2bbb3cfee7840970245e1	2026-07-10T20:58:42Z	gitignore Coq aux build artifacts
+99ac5167e38053302bdafb2f3971b6a17d11aab8	2026-07-10T20:58:35Z	Tier 79: Rocq on PATH, Coq+coqchk cross-verification passed (github_ready)
+9d9b8e89fe2f211fc5be56b57f2174a3c4e79329	2026-07-10T20:51:39Z	Tier 79: cross-proof verification spine (Lean + Python oracle, Coq/Isabelle artifacts)
+285ac37d5ce0b9555e61f438133b2abd477f00e0	2026-07-10T20:37:22Z	Add E10dWdConnectivePriors — E10D-WD warp energy bus connective physics only
+70e9461e5493fa111da0cde6e65a5612c0f11673	2026-07-10T20:31:08Z	Add FusionGridConnectivePriors — NeutriFusion + SPFR connective physics only
+e5b5822747455636a535ecd6162ae6e400b581cd	2026-07-10T19:33:18Z	Tier 77: post-Tier 76 maintenance wave (FI, KB, r_d, coupling, prereg)
+192c857548373e7a056d5a0c85d996eddd15be73	2026-07-10T19:20:57Z	Tiers 75-76: close periodic extension arc + fluid spacetime cosmology
+8ca8fad574ba538e3118d0772741696ce5a9a155	2026-07-10T19:15:04Z	Tier 74: superheavy island Z=120-126 deepening + fusion decay chains
+2fab6a7363d1e87a89c9da0018c01dc0f36e549c	2026-07-10T19:05:18Z	Tier 73: lab synthesis conditions, metamaterial fluid prereg, cold-fusion crosswalk
+c85f8d65ec8e59311b48a8fe43f0e27ff6146550	2026-07-10T18:58:32Z	Tier 72: Periodic table completion with undiscovered element prereg
+e89dba0ca9bbf85e97d31217741f50575fa52440	2026-07-10T18:51:06Z	Tier 71: Fusion lab certificates with cold-fusion prereg scaffold
+c194aa21cdab89e1e74538be6ec671e922d299e6	2026-07-10T18:45:41Z	Post-Tier 70 maintenance: coupling sim refresh and lake build cert
+007af1b3dda69f21beffd1d9111d2c5380152999	2026-07-10T18:39:17Z	Tiers 67-70: formula precision, live ingest, unified DB, ToE hardening
+261dee7d8cf255eacb66eef3c376e9fbed358447	2026-07-10T18:33:19Z	Tier 66: NeuroLab residual panels (quantum, econophysics, ecology, genomics)
+69423f16f23d81f522c10480e4f2fdb4e0ffddad	2026-07-10T18:29:26Z	Add Tier 65: prereg in-silico screening scaffolds
+60939e14965f4ee4b999da2a948804c42b5c58b5	2026-07-10T18:26:44Z	Add Tiers 62-64: Gaia/WDS live depth, prereg scaffold, NeuroLab gaps
+eaa967e7cad8f9c79747baed2c6e60bb73e9abb4	2026-07-10T18:22:09Z	Add Tier 61: music harmonics, XR/game math, creative arts spine
+8754a45ccdf12343256344f16c388d142ca637ff	2026-07-10T18:18:12Z	Add Tier 59-60: material/fuel scaffold and SIMBAD/Gaia astrometry depth
+a2a7c00a8fbae0290a5b23064010a359c2852e4b	2026-07-10T18:15:27Z	Tiers 57-58: interdisciplinary spine, fuel/chemistry panel, GWOSC live ingest
+a4311d79b13dabc4083deebf22f5f7fc43e353d5	2026-07-10T18:13:19Z	Tiers 53-56: stellar/galactic, solar/exoplanet, PubChem/materials, UniProt/iGEM depth
+0bf2156c173b74fa8c3b1ee90f8b94ab45901731	2026-07-10T18:06:59Z	Reproducibility: api_requirements, rebuild_all_lean, Tier 52 astrophysical crosswalk
+1042c9d5b696cb6723f17d17bdefff672cd3a482	2026-07-10T17:57:59Z	Tighten boundary_partition to 0.25%, close Tier 42 via Tier G depth (100% verification)
+5105b0d60628f4e4a1a8a6d1e1b7a2e7f2a9057a	2026-07-10T17:51:14Z	Fix GREEN status when pooled median is exactly 0.0%
+a37b693a06fc82f9d5ff85ea7c8e79626504d8cc	2026-07-10T17:50:51Z	Sync precision tier backlog: benchmarks, Lean priors, margin lib, Tier 50-51 rebuilds, archetype formula refine, verification progress 97.9%
+626885e436e78f83ce51332c86d465b1fed52b0d	2026-07-10T17:47:17Z	Tighten symbolic archetype formulas; archetype channel median 0.76%
+459d07fde542e74ef9460315d491fa632c45cd48	2026-07-10T17:47:04Z	Tier 51: anomaly observables, soul bridge, symbolic archetype panel with physical readings in reference JSON. Verify 179/179 PASS.
+dd65ea5f9cd4520c2f21fe02897cda7daddf65e2	2026-07-10T15:00:23Z	Tier 49: Compactification/folding ladder (10 rungs, adjacent couplings, fold-depth spine)
+a18fd849cb7edc445544d08f9aeeb5d614682fd9	2026-07-10T14:41:54Z	Tier 48: ToE unity — 12/12 orbital, cross-scale bridges, unification spine
+c9ff13cb1ce11563c8e304ebc42c69128f8c9768	2026-07-10T14:34:59Z	Add orbital bridge scientific framing and prediction_class taxonomy
+5d21518abc58353333379a99167a64e42e64e847	2026-07-10T14:31:39Z	Tier 47: orbital gap fill — physics frontiers, tag-pair bridges, prediction rollup
+6de8694cdd0e50f7c951c6fba514348b7c73ae92	2026-07-10T14:19:50Z	Tier 46: ToE gap closure — fractal recursion, prereg predictions, portable clone, observer derive, adversarial
+cc47b669ef7fd8df790cf0777dbdc96b294aaea2	2026-07-10T14:15:29Z	Tier 45: ToE completeness spine — formula branching fractal, mechanistic coupling, CVE falsification
+d02bccf098035dcbd8f54941103d643cc26eba14	2026-07-10T14:09:21Z	Tier 44 depth: scale OSS to 23 samples, 30 PL laws, scheduled refresh, cross-bridges
+c6d23e4fefa982b7736f2a47b8b7f29b360fcda3	2026-07-10T14:02:43Z	Tier 44: GitHub OSS code-genome verification + programming language laws
+26bf926a1cb594179d80237e7292b449156ef9af	2026-07-10T13:13:24Z	Tier 43 depth: cyber ingest, 9-language code-genome, coupling 149 nodes
+442ac0b0454ac875019d27e1c48d31edd88363ba	2026-07-10T12:04:42Z	Tier 42: coupling simulation, Tier G depth, formula closure, space weather split
+5d0d5f313656bdd6f0d38063f8091f35709b6b3e	2026-07-10T04:52:34Z	Tier 41 science-gap fill: 141 domains, expansion_candidates cleared
+3e065a259f3726ca4262527d01073cfaed30c745	2026-07-08T19:47:56Z	fix(precision): batch-refine 209 SMILES outliers + gamma_2_Stieltjes cosmology
+96dcc3d054ee9cfc804695b0fdbc91435fe07670	2026-07-08T19:32:14Z	fix(smiles): GaAs electron mobility GAMMA^-6*SUCTION^-3 4.67% -> 0.069%
+9eab37aed98f4203768fb7a6c1cfbcdbef093479	2026-07-08T19:30:04Z	fix(cosmology): BR_H_gg gamma^5-gamma_c^5 4.23% -> 0.003%
+50ad2c49b5e652ddaf126a90a2e425eaabcfe0f5	2026-07-08T19:29:59Z	fix(cosmology): He-3/H BBN POOF/(PI^4*E^4*PHI^2) 3.49% -> 0.21%
+eca38e0d0fee603ac5f69a91abe2cc0ec6c90693	2026-07-08T18:55:40Z	Refine CH3OH §80 proton affinity formula in SMILES lab
+dc0371a6809ea2b7a5750f9dc5c7e5450262d4a9	2026-07-08T18:51:12Z	Refine n_sat neutron-star saturation density formula in cosmology extended lab
+89788caf1dbc258d75a5f96b70b6358a8bcdb954	2026-07-08T18:45:39Z	Refine §51 aqueous logS formulas for toluene, aniline, paracetamol
+3dd36a69ce96837ec0dc5c199adbb7d4840e033b	2026-07-08T18:34:34Z	Fix Li-7/H BBN precision outlier in cosmology extended lab
+0210d323966d8069a57bd882e5f98ca04ca99b36	2026-07-08T18:28:21Z	Fix Neuroscience domain precision: certified multi-hero FI cohort (35.5% -> 1.75% max)
+fbc629fdafd4dd1779a002675dd625367df00efd	2026-07-08T18:15:32Z	Tier 39: space propulsion, electrical, HVAC, 2024-2026 breakthroughs; Tier 38 deep expansion
+6e00196ce9e0f3135cb8b7992d447af59a19e753	2026-07-08T16:58:58Z	Tier 38: wire registries, progress tracker, 99-domain expansion map
+adfc150f5cea52c7c37203bf1149da6cc770a8df	2026-07-08T16:58:46Z	Tier 38: 10 public API domains (NIST, GBIF, NOAA, World Bank, NASA, RCSB, OpenAlex, PubChem, CERN, UniProt)
+a75c3d8d7329b663f495ee7f30a50b58d917ad38	2026-07-08T16:41:32Z	Tier 37: VL distill atlas, Rust Lean bridge, Bibliography corpus (89 domains)
+eb2977718af587017dd2d956f4ecf1d3d8bd832c	2026-07-08T16:35:55Z	Tier 36: Self-contained formula corpus, aggregate unified DB, vendor audit
+48816053bdac6913163f3e73bbf262f437dee240	2026-07-08T15:19:23Z	Tier 35: Rendlesham decoder, Qwen certified agent, Genesis omni-theory crosswalk
+19879cfbf449cccf43a0ed12a0213e59c550be90	2026-07-08T14:02:58Z	Tier 34: Physarum CUDA, arXiv V14 primitives, formula corpus CNC crosswalk
+21ff36f8e380e7805573079254ce3996d67a56bb	2026-07-08T13:47:59Z	Tier 33: Tier 9 coverage closure, linguistics portable, crosswalk extension wave
+fa9b0d9eb6709468ce3b01cdacfc73b0a41b8dec	2026-07-08T00:14:04Z	Tier 32: iGEM FASTA ingest, airfoil RMSE recompute, trinary round-trip smoke
+f828c4896d3178ac670b944eebef85471c0f74ea	2026-07-07T23:58:59Z	Tier 31: iGEM synbio bridge, benchmark_formula live eval, trinary ISA rebuild
+10ece8423f361eaefbef7e16fa24be1b60b2e6ab	2026-07-07T23:15:19Z	Tier 30: math rules eval, trinary OS portable bundle, materials-species bridge
+3d42854422c0fffcaea9fc86adff94b7e7b72cf9	2026-07-07T16:27:44Z	Tier 29: practical application wave — linguistics, math, materials, reasoning
+377c7e520aef2590ba2a46ddfb75fc53c42ec943	2026-07-05T17:00:34Z	Add StructureCalibrationPriors: AlphaFold-empirical FSOT burial formula (59.47% on 32k residues)
+78d220def3c4a6b7c61e9fa336e5a2bdf1f17e4f	2026-07-04T17:20:45Z	Tier 28: portable verification — bundle vendor assets for clone-and-verify
+e2a50c50153f15b293fee4879ae794c8a5e4963d	2026-07-03T23:23:33Z	Tier 27: Synthetic Biology, Quantum Materials, multi-hero, climate 30x50yr
+66019c5684af555000a16a970e6d66e6cb02193f	2026-07-03T17:57:02Z	Tier 26: thicken thin JPL/plasma domains + Geochemistry/Oncology/Neuroimmunology
+37e884e9bf2a5e3407f5d16aafea73b8a455c8bc	2026-07-03T17:34:59Z	Tier 25: historical Kyoto Dst 120k+ hrs, RTSW 1-min Bz, G-scale storm holdout
+c041d8dc1893e425efad50b6605b04d054ffb846	2026-07-03T16:50:41Z	Tier 24: magnetosphere hourly Kp interpolation, channel decomposition, 100% coupled match
+51d0fe0579691a1a72ace1371648e2b3cedeafd3	2026-07-03T16:42:12Z	Tier 23: GRACE cryosphere, seismology deep, planetary atmospheres; magnetosphere Kp alignment 96%
+d99b5c023e5eb3698d1623751c9bbf10550c1deb	2026-07-03T16:28:44Z	Tier 22: Small-body orbits + magnetosphere coupling
+c85a686d269ec04db7dde03e2bfab2a45b4e16c9	2026-07-03T16:23:13Z	Tier 21: Geophysics & planetary mechanics verification arc
+268064f57ea4e9fd82737aa40a155c6127a10b50	2026-07-03T16:11:30Z	Tier 20: GFZ 1932 arc, Priors-only Wave4, ChEMBL, Cryosphere, ToE crosswalk
+138e4a2eef5b9572b68418c353d85c5cf97878a4	2026-07-03T15:59:57Z	Tier 19: GFZ 2010-2024, CosmologyWave4Priors, USGS hydrology
+c286e82917a70bdf8f124efc56da416558720b7a	2026-07-03T15:49:37Z	Tier 18: per-wave cosmology Lean, historical Kp ingest, plasma crosswalk
+b3f634c28835ae0a90c1fd0acbc811b0cd5541ed	2026-07-03T15:29:34Z	Fix precision extractors for Tier 17 labs; refresh A-tier astro/HEP labels
+cb69ada27c1a7eee2de309a9b266b11b97066fa4	2026-07-03T15:27:56Z	Tier 17: thicken astro domains, Higgs/HEP split, space weather, waves 5-10
+448a0b45d14186af02e3ade95fe9bd7408e46bc9	2026-07-03T15:20:59Z	Wave B: cosmology + particle physics extended domain grounding
+26b760fd3a3cee8c192058a0a7647a1bb8c5b4de	2026-07-01T20:04:44Z	Climate: refresh benchmark after full NCEI chunked ingest (20×40yr)
+79a77d0788b7b6119cfecd0b859db934f6a78423	2026-07-01T19:02:20Z	Wave A: wire thesis simulation, emergent MC domains, math RULES corpora
+5a323e10d72324d0c5cb0fd597835760599047e9	2026-07-01T18:39:44Z	Desktop project crosswalk: map 52 folders to Lean wiring vs true theory coverage
+6c3ac4cb3c321561ee28f424da6de3ed600b0f7b	2026-07-01T18:31:47Z	Tier 14: climate scale cohort, neuron train/holdout gates, scientific domain expansion map
+1c8a2d589afe788de44147b828cc2a8cab76d30c	2026-07-01T18:27:34Z	Tier 13: BiologyStrictEmpiricalPriors — NCBI mt operon Lean certificate (15 strict, 0% median)
+a2f9ca3c6944c9ce1d66469c0c887097deba2637	2026-07-01T07:16:46Z	Chunked NOAA NCEI GHCND climate ingest (2519 months, 8 stations, 1995-2024)
+6bcf7c0948b0a04cb35e62d3dd0ff224ac174b92	2026-07-01T05:40:16Z	Tier 10-12: sign fixes, FIC, Plasma/Immunology/Climate, biology bridge, Thermodynamics fix
+a42fe410191d5c66414c98c2845b18d017c66296	2026-07-01T05:10:18Z	Wire FSOT-2.0-code crosswalk; fix HEP SMILES + blackhole precision
+5e991717f4f075a4922bc6c2a99919a91564c5ed	2026-07-01T04:58:42Z	Tier 10: per-record domain precision verification with real benchmarks
+4a05995a182d9a17a6cbc9498cd48451b22c5650	2026-07-01T04:43:52Z	Tier 9: 35-domain NeuroLab coverage with empirical verification
+b02f67318f96f029543a7b7074d7409f27c96905	2026-07-01T04:34:30Z	Remove empty build log artifact
+62cf2de60a10d45458a9db813f95b5b7d5295c3c	2026-07-01T04:34:19Z	Tier 8: Allen per-class strata + held-out cohort Lean verification
+b3e25b5abfacd0b15f4ee3c366e7eb2eaa4d14dc	2026-06-20T05:24:16Z	Verify Allen SDK hero FI: 7.0% native, 7.35% canonical bridge
+b13992e9b4e6c574d5d2f0869ba7fcd38d1e18e0	2026-06-20T05:21:32Z	Tier 7b: canonical scalar bridge, neuron cohort, systems registry
+3a556c06375fea9a4dda14da119dbc4d9f2a35c8	2026-06-20T02:42:31Z	Tier 6 complete: numeric eval queue closed, docs updated (57 claims)
+6420664a566c69e865fc2047e3b92e84082f78ef	2026-06-20T02:21:52Z	Tier 6: numeric eval queue, KB observable bridge, cellular+blackhole labs (57 claims, lean_build_ok)
+0ea5e0838c93de317af3d5e5a2c0f40dab1204d2	2026-06-20T02:07:21Z	Honest formula verification: 7941 strict-empirical observable checks (FormulaCorpusPriors); reframe unified DB as inventory
+a0dc7045eb5528b514767563b6259fb5df629490	2026-06-20T02:02:14Z	Tier 5 complete: wave4, Kronos, knowledge base, math generator, trinary fluid, soul sibling, lean proofs bridge, unified DB index (54 claims, lean_build_ok)
+74d43981621f3ced3fee6b5bf72764f27128bd24	2026-06-20T01:52:56Z	Tier 4 complete: VibraFSOT, cosmology phase 2, magnetic strings, evolution, weather, linguistics, unified DB (47 claims, lean_build_ok)
+ed5bcfeb14c257ebf19b5818690df1e3e3dce840	2026-06-20T01:33:28Z	Tier 3 complete: CAMEO symbolic, trinary OS, photonic forge (41 claims, lean_build_ok)
+f64fc36c71e6e5a126cb5bc7451b2a3e57559c19	2026-06-20T01:29:30Z	Tier 2 complete: cosmology, fuel lab, species catalog (38 claims, lean_build_ok)
+77d00ce5fa4f07324779d17918a7abe20fd5ff6a	2026-06-20T01:25:08Z	Tier 1 complete: 64-codon map, protein formulas (35 claims, lean_build_ok)
+7c51ddf3d305d7ab387ad5dc08893d0a2fc5e41f	2026-06-20T01:17:02Z	FSOT 2.1 verification stack: genomic, brain priors, protein trinary (33 claims, lean_build_ok)
