@@ -25,10 +25,16 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `vendor/bbn-prymordial/prymordial_inputs.json` | 28,379 | `0a440ec5311fc4b63c9e95c90728814596c3e8039c8b1ad0c91ccd7777088514` |
 | `vendor/bbn-prymordial/results.json` | 7,965 | `789cac9ca054ff33a4ac302af7331ce60fd6dc162ad3176ef5facfcd58d53993` |
 | `vendor/bbn-prymordial/run_prym.py` | 1,140 | `b9d468e0857c39c0aeba5431f5b96dd0c7aabfc7c5b20d853dd32fc5c5ba0e57` |
+| `vendor/bbn-prymordial-rebuild/SOURCES.md` | 1,133 | `50a0384b6fce8253887639b351217fa36dcd6d19e2be787b3f3a9f123f7acc1c` |
+| `vendor/bbn-prymordial-rebuild/rebuild_grid.json` | 11,733 | `249c8ad6ceab2362cffa3522120b4b57f220ae9bcd5fa13507e72563f6965d05` |
+| `vendor/bbn-prymordial-rebuild/rebuild_grid.py` | 3,064 | `622594522693421153f0128332d06e345e2d7c60fdadc96dbcdfc0021d8a6a4c` |
 | `vendor/chime-frb/SOURCES.md` | 1,838 | `c2857dc20f6a24f76d12343fd8a0b8922d260ab0caf0261fb4777968d3df1aff` |
 | `vendor/chime-frb/chimefrbcat2_subset.csv.gz` | 385,179 | `6917b07bd48ebb7c8854d24f54609b6c6330bdbc53e79aa3e4eb4cee17d10b4c` |
 | `vendor/desi-dr2/SOURCES.md` | 2,131 | `f453f19f03e5c102d19b2e9ba1f7e320814b34a235d2e79d34d761500fcc2eb5` |
 | `vendor/desi-dr2/desi_dr2_table5_wa.tsv` | 970 | `b7def106447cb1aaf60b9cd0ced12064f03be7fda7fa0dfeaf7f1f139dec4ef5` |
+| `vendor/desi-dr2-bao/SOURCES.md` | 1,203 | `fa808e570c3406ce4e48655b2c61f93965182804a2b501f73daeb4aa9b2878ee` |
+| `vendor/desi-dr2-bao/desi_gaussian_bao_ALL_GCcomb_cov.txt` | 2,547 | `252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509` |
+| `vendor/desi-dr2-bao/desi_gaussian_bao_ALL_GCcomb_mean.txt` | 472 | `9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585` |
 | `vendor/fast-frb20201124a/FRB20201124A_2021AprMay_FAST_BurstInfo.txt.gz` | 102,762 | `eaf3053fdbc8764aef1cdb75f161eb78c40f1d326a4036cb6ebeb777249adf49` |
 | `vendor/fast-frb20201124a/FRB20201124A_2021AprMay_FAST_WaitingTime.txt.gz` | 9,317 | `977529283facd9a6b7a378e6ee2110632d48867d386d80663043a80c2b437d6f` |
 | `vendor/fast-frb20201124a/SOURCES.md` | 1,736 | `71902d86ee43a2df18414218f768d67dd69ca0c665c6da91c8253dc33ddc22c0` |
@@ -37,6 +43,9 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `vendor/fsot-lean-history/SOURCES.md` | 1,534 | `6850f86e1e66d2952293e6acf6f50e0cf4ca112e4464d4f6c97b8329d92ffee2` |
 | `vendor/fsot-lean-history/ba6a828_fsot_compute.patch` | 7,828 | `b3d71f9cdef47f107b018a55f69c1fd6fb31b243172926f7c2d41647197f539c` |
 | `vendor/fsot-lean-history/commits.tsv` | 91,552 | `9fd23bea5e19584be763299a0743a12a5a451a19ed2445c7084f16993e5855ed` |
+| `vendor/fsot-rebuild-sn/SOURCES.md` | 974 | `fc4c0c19d7d5d05a91f67afb3f35f484c7a50770dbe3f51430461fd05c02e6b9` |
+| `vendor/fsot-rebuild-sn/sn_result.json` | 1,073 | `75f332277b760ad3dd6c388f5f4d4a8869596782feb18010c6f7de40b896fdda` |
+| `vendor/fsot-rebuild-sn/sn_shape.py` | 2,599 | `bbe9e5720808346faef40732886c07e0a9119d011de0bfe240bcb908f1afd298` |
 | `vendor/lvk-o3-magnetar/SOURCES.md` | 2,288 | `ed1d328d26de2ac7708b79026a1d997868976b4f638e39011a393a4529b41226` |
 | `vendor/lvk-o3-magnetar/Table12_SGR_1935_burst_2656.txt` | 1,635 | `948d585f9e163c0ce678dd0b57f387dc1a122bfdf34bd3b8d29d16d598c03556` |
 | `vendor/lvk-o3-magnetar/Table13_J1818.txt` | 1,635 | `5b4ea836dcaa9fd0b96d52c54a4f3ab367c6d2727bea58392bde5e0dd84b3149` |
@@ -56,12 +65,27 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `vendor/nufit-6.1/v61.tbl-parameters.pdf` | 67,618 | `a22a4538894dd911f0988831c8a857fc3d3b405806e0ccaa25a4b5d3458bcc61` |
 | `vendor/nufit-6.1/v61.tbl-parameters.txt` | 6,449 | `07f84eeed44d113f9a2e31e0a6592d083192d2373a97e936e0ea4fe347d220e8` |
 | `vendor/nufit-6.1/v61_table_transcription.tsv` | 1,448 | `43167db3fd42f6e7f86dd87f1f245c5f275678146636111b5e8defa6288daf9d` |
+| `vendor/nufit-6.1-chi2/SOURCES.md` | 1,251 | `6fd00e599f471bd64f5aa646c000508edd13eb4e44d787e465bb205328173a18` |
+| `vendor/nufit-6.1-chi2/fsot_point_eval.json` | 627 | `96eaf23d52177e7ba5139658edda33e538d6bb6d34db2cc8ff40fa1605561956` |
+| `vendor/nufit-6.1-chi2/nufit_eval.py` | 2,603 | `17641bd318319763ba992a0e0ca95c1152af1325eeb30f5e8a0178f1373ccf56` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_DCP_1d.tsv` | 1,125 | `8b0d638c6141a970d32167eb36f96add74a87b2da31b124e834a3e7a21e6cc47` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_DMA_1d.tsv` | 2,509 | `7553ed535fad253e4f69cf1e1498c16bcf8efa7257b2661617cea4a6f8e649f1` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_DMS_1d.tsv` | 2,672 | `c0f5e18ad343714f651d871dc9d79e0acc662fd6eec487c0af01787ebad94a8a` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_T12_1d.tsv` | 2,069 | `8e332e6897059ac7b7a791114ea73341499eb01003445bcfd826874e42d73ef0` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_T13_1d.tsv` | 1,618 | `f1021263b5f705be5bf6a5393736e25e564587f39beac9f4a618758a9b8f4c77` |
+| `vendor/nufit-6.1-chi2/v61_TByes_IO_T23_1d.tsv` | 1,494 | `e867177f347038b27d4074831db9c30c156e2c7022c36f7c451be758e430a9fb` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_DCP_1d.tsv` | 1,126 | `ee3a7e406d1b873bf94ad7a89dbefe877c87977893f039b65091801c3e0cd452` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_DMA_1d.tsv` | 2,345 | `3b563b4537d7ab413d77f01bb09752b4c6edae8c04588c893ee30024094de041` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_DMS_1d.tsv` | 2,675 | `a6f7147578634732c3ef8c5d1c28a54f29d34b521ddaeb00e186e9835831edc9` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_T12_1d.tsv` | 2,074 | `1cdd1bde70479f4dec01b0806c5162507931a6b3b91966b319eea0a71e831b8d` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_T13_1d.tsv` | 1,623 | `fe57f32277e8f8ddc3400b1c74424f4a9c7e18fb26f527f4cad2a8ba68975819` |
+| `vendor/nufit-6.1-chi2/v61_TByes_NO_T23_1d.tsv` | 1,489 | `9ea7b9b23eed8a7156f5b4dbfbe3117e69d1fdd627531dc0bbe940d7038755d6` |
 | `vendor/references/SOURCES.md` | 1,468 | `7385dc5ccf01841f3667d110bdd34301650a499d034109ecb1d6fdf3f0ef5aa5` |
-| `vendor/references/fetch_log.jsonl` | 74,687 | `99b13d139d5ec4a3461dfaf5f33cb4d7e3b7a61efc4a0e42954f11f94ca84ac4` |
+| `vendor/references/fetch_log.jsonl` | 78,872 | `fb6b7a5da7a6fae2e50a2aeea2df0bd1833d858e89711009b2e521027a274657` |
 
 ## 2. Cited sources by module
 
-148 cited sources; 0 without a stored copy or reference. Status: **stored** = a copy is committed; **reference with sha256** = fetched, checksum recorded, not committed (size or licence); **not fetchable** = book, paywall or bot check, reason recorded in the fetch log.
+162 cited sources; 0 without a stored copy or reference. Status: **stored** = a copy is committed; **reference with sha256** = fetched, checksum recorded, not committed (size or licence); **not fetchable** = book, paywall or bot check, reason recorded in the fetch log.
 
 | id | citation | DOI | arXiv | printed text kept | status |
 |---|---|---|---|---|---|
@@ -178,6 +202,20 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `fsot_audit:gross_vitells2010` | E. Gross, O. Vitells, Eur. Phys. J. C 70, 525 (2010), 'Trial factors for the look elsewhere effect in high energy physics' | 10.1140/epjc/s10052-010-1470-8 | 1005.1891 | no | reference with sha256 |
 | `fsot_audit:fsot_lean_repo` | FSOT-2.1-Lean commit history (first message lines), https://github.com/dappalumbo91/FSOT-2.1-Lean, fetched Dec 9, 2026; stored in vendor/fsot-lean-history/commi |  |  | no | reference, not fetchable (reason recorded) |
 | `fsot_audit:fsot_lean_ba6a828` | FSOT-2.1-Lean commit ba6a828 (Sep 11, 2026) 'Replace decimal knobs with pi identities' |  |  | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:desi-dr2-bao` | DESI Collaboration (M. Abdul Karim et al.), 'DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints', Phys. Rev. D 112,  |  | 2503.14738 | yes | stored |
+| `fsot_rebuild:pantheon-plus` | D. Scolnic et al., ApJ 938, 113 (2022), 'The Pantheon+ Analysis: The Full Data Set and Light-curve Release' (doi:10.3847/1538-4357/ac8b7a, arXiv:2112.03863); D. | 10.3847/1538-4357/ac8b7a | 2112.03863 | yes | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:nufit61-chi2` | I. Esteban et al., JHEP 12 (2024) 216, NuFIT 6.0 (doi:10.1007/JHEP12(2024)216, arXiv:2410.05380); NuFIT 6.1 (2025), www.nu-fit.org, Delta-chi^2 tables v61.relea | 10.1007/JHEP12(2024)216 | 2410.05380 | yes | reference with sha256 |
+| `fsot_rebuild:pdg2026-vud-vus` | Particle Data Group, Int. J. Mod. Phys. A 41, 2630011 (2026), review 67 'Vud, Vus, the Cabibbo Angle, and CKM Unitarity', eq. (67.17): /Vus///Vud/ = 0.23108(51) |  |  | yes | reference with sha256 |
+| `fsot_rebuild:prymordial` | A.-K. Burns, T. M. P. Tait, M. Valli, Eur. Phys. J. C 84, 86 (2024), PRyMordial (doi:10.1140/epjc/s10052-024-12442-0, arXiv:2307.07061), commit 725d8a8db3ad5ea2 | 10.1140/epjc/s10052-024-12442-0 | 2307.07061 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:aubourg2015` | E. Aubourg et al., Phys. Rev. D 92, 123516 (2015), eq. (16) r_d fit (doi:10.1103/PhysRevD.92.123516, arXiv:1411.1074) | 10.1103/PhysRevD.92.123516 | 1411.1074 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:hu-sugiyama1996` | W. Hu, N. Sugiyama, ApJ 471, 542 (1996), z* fit eq. (E-1) (doi:10.1086/177989, arXiv:astro-ph/9510117) | 10.1086/177989 | astro-ph/9510117 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:planck2018` | Planck Collaboration, A&A 641, A6 (2020), Table 2 TT,TE,EE+lowE+lensing: 100θ* = 1.04110 ± 0.00031, z* = 1089.92, r* = 144.43 Mpc (doi:10.1051/0004-6361/2018339 | 10.1051/0004-6361/201833910 | 1807.06209 | yes | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:cpl` | M. Chevallier, D. Polarski, IJMPD 10, 213 (2001) (doi:10.1142/S0218271801000822, arXiv:gr-qc/0009008); E. V. Linder, PRL 90, 091301 (2003) (doi:10.1103/PhysRevL | 10.1142/S0218271801000822 | gr-qc/0009008 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:knox-millea2020` | L. Knox, M. Millea, PRD 101, 043533 (2020), 'Hubble hunter's guide' (late-time fixes are constrained by BAO+SN) (doi:10.1103/PhysRevD.101.043533, arXiv:1908.036 | 10.1103/PhysRevD.101.043533 | 1908.03663 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:divalentino2016` | E. Di Valentino, A. Melchiorri, J. Silk, PLB 761, 242 (2016), phantom dark energy and H0 from Planck (doi:10.1016/j.physletb.2016.08.043, arXiv:1606.00634) | 10.1016/j.physletb.2016.08.043 | 1606.00634 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:damone2018` | L. Damone et al. (n_TOF), PRL 121, 042701 (2018), 7Be(n,p)7Li cross section and the cosmological lithium problem (doi:10.1103/PhysRevLett.121.042701, arXiv:1803 | 10.1103/PhysRevLett.121.042701 | 1803.05701 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:molaro2024` | P. Molaro et al., A&A 690, A38 (2024), interstellar lithium toward Sk 143 in the SMC (arXiv:2407.10818) |  | 2407.10818 | no | reference, not fetchable (reason recorded) |
+| `fsot_rebuild:gross-vitells2010` | E. Gross, O. Vitells, EPJC 70, 525 (2010), trial factors for the look-elsewhere effect (doi:10.1140/epjc/s10052-010-1470-8, arXiv:1005.1891) | 10.1140/epjc/s10052-010-1470-8 | 1005.1891 | no | reference, not fetchable (reason recorded) |
 | `ledger:bothwell-2022` | Millimetre-scale gravitational redshift. Bothwell et al., Nature 602, 420 (2022) | 10.1038/s41586-021-04349-7 |  | yes | reference with sha256 |
 | `ledger:carullo-2019` | Observational black hole spectroscopy of GW150914. G. Carullo, W. Del Pozzo, and J. Veitch, Phys. Rev. D 99, 123029 (2019). Erratum: Phys. Rev. D 100, 089903 (2 |  | 1902.07527 | yes | reference with sha256 |
 | `ledger:cern-open` | CERN Open Data and PDG cross-section listings. Scattering cross sections are a compilation, not one number. PDG listings plus CERN Open Data. |  |  | yes | reference with sha256 |
@@ -372,3 +410,19 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `ledger:codata-2022` |  |  |  | `` | None |  | vendor/allascii.txt (stored) |
 | `ledger:pantheon` |  |  |  | `` | None |  | vendor/Pantheon+SH0ES.dat and vendor/Pantheon+SH0ES_STAT+SYS.cov (stored) |
 | `ledger:pdg-2026-mc` |  |  |  | `` | None |  | vendor/mass_width_2026.txt (stored) |
+| `fsot_rebuild:desi-dr2-bao` | https://raw.githubusercontent.com/CobayaSampler/bao_data/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt | 200 | 472 | `9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585` | 2026-12-09T22:37:00Z | DESI DR2 measurement (paper CC BY 4.0); repository states no licence | vendor/desi-dr2-bao/desi_gaussian_bao_ALL_GCcomb_mean.txt |
+| `fsot_rebuild:desi-dr2-bao` | https://raw.githubusercontent.com/CobayaSampler/bao_data/master/desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_cov.txt | 200 | 2547 | `252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509` | 2026-12-09T22:37:00Z | same | vendor/desi-dr2-bao/desi_gaussian_bao_ALL_GCcomb_cov.txt |
+| `fsot_rebuild:nufit61-chi2` | https://www.nu-fit.org/sites/default/files/v61.release-TByes-NO.txt.xz | 200 | 3996408 | `c74bd6df84297a8429cd3b9e1239751cd0762756f1ec0c2a31248d78570b26e4` | 2026-12-09T22:37:00Z | NuFIT (cite NuFIT 6.0 paper and NuFIT 6.1) | reference only (size); 1-D projections committed in vendor/nufit-6.1-chi2 |
+| `fsot_rebuild:nufit61-chi2` | https://www.nu-fit.org/sites/default/files/v61.release-TByes-IO.txt.xz | 200 | 4087336 | `d92fbd1886a85738080a394a6af513ec1ac49d5e474a6517cada0c2c6f3b96b2` | 2026-12-09T22:37:00Z | same | reference only (size); 1-D projections committed in vendor/nufit-6.1-chi2 |
+| `fsot_rebuild:pdg2026-vud-vus` | https://pdg.lbl.gov/2026/reviews/rpp2026-rev-vud-vus.pdf | 200 |  | `a0d717b9e0695dd6b8768a430e8b7c971c3cb8fc237e9cb7e677c4619590cd0e` | 2026-12-09T22:37:00Z | PDG | reference with sha256; eq. (67.17) quoted in fsot_rebuild/sources.py |
+| `fsot_rebuild:pantheon-plus` |  |  |  | `` | None |  | vendor/Pantheon+SH0ES.dat and vendor/Pantheon+SH0ES_STAT+SYS.cov (stored) |
+| `fsot_rebuild:prymordial` | https://github.com/vallima/PRyMordial |  |  | `` | None |  | code not vendored (GPL-3.0); outputs in vendor/bbn-prymordial-rebuild (stored); commit 725d8a8 named |
+| `fsot_rebuild:aubourg2015` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:hu-sugiyama1996` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:planck2018` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:cpl` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:knox-millea2020` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:divalentino2016` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:damone2018` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:molaro2024` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
+| `fsot_rebuild:gross-vitells2010` |  |  |  | `` | None |  | cited paper, not fetched; DOI/arXiv recorded in fsot_rebuild/sources.py |
