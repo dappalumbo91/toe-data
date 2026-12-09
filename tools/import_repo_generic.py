@@ -124,7 +124,7 @@ def run(audit: Path, repo: str) -> tuple[int, int]:
         if repo in PRIVATE:
             notes.append("private repository: the link needs the owner's access")
         if not src and not out:
-            notes.append("upstream source not stated next to the file")
+            notes.append("no source named")
         refs.append({"id": f"{slug(repo)}.file.{slug(rel)}", "repo": repo, "title": rel,
                      "kind": "FSOT output file (values are engine or pipeline outputs, not measurements)" if out else "data file",
                      "source": src, "doi": None, "url": f"https://github.com/dappalumbo91/{repo}/blob/{commit}/{rel}",
