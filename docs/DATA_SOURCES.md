@@ -37,7 +37,7 @@ Each folder has a `SOURCES.md` with the citation, licence and download steps.
 | `vendor/desi-dr2-bao/desi_gaussian_bao_ALL_GCcomb_mean.txt` | 472 | `9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585` |
 | `vendor/fast-frb20201124a/FRB20201124A_2021AprMay_FAST_BurstInfo.txt.gz` | 102,762 | `eaf3053fdbc8764aef1cdb75f161eb78c40f1d326a4036cb6ebeb777249adf49` |
 | `vendor/fast-frb20201124a/FRB20201124A_2021AprMay_FAST_WaitingTime.txt.gz` | 9,317 | `977529283facd9a6b7a378e6ee2110632d48867d386d80663043a80c2b437d6f` |
-| `vendor/fast-frb20201124a/SOURCES.md` | 1,736 | `71902d86ee43a2df18414218f768d67dd69ca0c665c6da91c8253dc33ddc22c0` |
+| `vendor/fast-frb20201124a/SOURCES.md` | 1,875 | `af1c80f892258fa709ef64b55bb9304c5ecf469c035c53847343a06502cbde27` |
 | `vendor/fsot-lean-data/SOURCES.md` | 1,024 | `3b2e589196023fe0cf19b97d0601c8b191620aede3ab8688c5c520a3bb8bcdb7` |
 | `vendor/fsot-lean-data/frb_orifice_outgassing_benchmark.json.gz` | 28,414 | `c26b04c9bddc7f94147524bf4ad438c79a06bc791f97623c1a101261943964cb` |
 | `vendor/fsot-lean-history/SOURCES.md` | 1,534 | `6850f86e1e66d2952293e6acf6f50e0cf4ca112e4464d4f6c97b8329d92ffee2` |

@@ -15,4 +15,4 @@ figshare doi:10.6084/m9.figshare.19688818 (CC BY 4.0, "All parameters and waitin
 
 Download steps: `curl -L -o burst-info_and_waiting-time.zip <link>; unzip burst-info_and_waiting-time.zip; gzip -9 -n -c <txt> > <txt>.gz`.
 The column definitions are printed in the file header (BAT @1500 MHz, S/N, peak flux, fluence, equivalent width, bandwidth, DM,
-RM, polarization, scintillation). Used only by `frb_flow/` (report-only hypothesis test); not a ledger input.
+RM, polarization, scintillation). Used only by `frb_flow/` and `symreg/` (report-only hypothesis tests); not a ledger input. symreg reads this table in place (no new data fetched; config symreg/configs/pilot_fast_v1.json pins the BurstInfo sha256).
