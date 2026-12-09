@@ -1,9 +1,9 @@
 {"key": "codata2022.atomic_mass_constant", "measurements": [11], "records": ["lean.codata_full.u_kg"], "basis": "same quantity name in the CODATA listing"}
-{"key": "codata2022.atomic_mass_constant", "measurements": [11], "records": ["lean.nist_codata.atomic_mass_constant"], "basis": "same quantity name in the CODATA listing"}
+{"key": "codata2022.atomic_mass_constant", "measurements": [11], "records": [], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.avogadro_constant", "measurements": [44], "records": ["lean.codata_full.n_a"], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.boltzmann_constant", "measurements": [51], "records": ["lean.codata_full.k_j_k"], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.electron_mass", "measurements": [96], "records": ["lean.codata_full.m_e_kg"], "basis": "same quantity name in the CODATA listing"}
-{"key": "codata2022.electron_mass", "measurements": [96], "records": ["lean.nist_codata.electron_mass"], "basis": "same quantity name in the CODATA listing"}
+{"key": "codata2022.electron_mass", "measurements": [96], "records": [], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.electron_volt", "measurements": [113], "records": ["lean.codata_full.ev_j"], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.elementary_charge", "measurements": [121], "records": ["lean.codata_full.e_c"], "basis": "same quantity name in the CODATA listing"}
 {"key": "codata2022.faraday_constant", "measurements": [123], "records": ["lean.codata_full.f_c_mol"], "basis": "same quantity name in the CODATA listing"}
