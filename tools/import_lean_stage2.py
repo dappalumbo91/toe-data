@@ -78,8 +78,8 @@ def main(root_arg: str) -> None:
                      "origin": O(rel, n)})
     store.write_jsonl(store.SOURCES / f"{REPO}.citations_md.jsonl", srcs)
 
-    have = {r["id"] for r in store.records()}
-    recs, why = [], Counter()
+    have = {r["id"] for path, r in store.files("records") if path.name != "benchmarks_stage2.jsonl"}
+    recs, why, seen_rows = [], Counter(), set()
     for path in sorted((root / "data").rglob("*.json")):
         rp = str(path.relative_to(root))
         if rp in ("data/codata_full_table_open_benchmark.json", "data/nist_codata_constants_benchmark.json"):
@@ -110,6 +110,10 @@ def main(root_arg: str) -> None:
                     why["measured is not a single printed number"] += 1
                     continue
                 nm = str(r.get("name") or r.get("property"))
+                if (rp, nm, m, src) in seen_rows:
+                    why["same row repeated in the file"] += 1
+                    continue
+                seen_rows.add((rp, nm, m, src))
                 line = next((i for i in mlines if f'"measured": {m}' in flines[i - 1]), None)
                 rid = f"lean.{path.stem}.{slug(nm)}"
                 k = 2
@@ -131,6 +135,17 @@ def main(root_arg: str) -> None:
     links = [{"key": "codata2022." + _norm(r["name"].replace("_", " ")).replace(" ", "_"), "measurements": [codata[_norm(r["name"].replace("_", " "))]],
               "records": [r["id"]], "basis": "same quantity name in the CODATA listing"}
              for r in recs if _norm(r["name"].replace("_", " ")) in codata]
+    T = "lean.toe_contested_sector_refresh."
+    curated = [("h0", T + "h0_sh0es"), ("m_h", T + "m_h"), ("bbn.d_h", T + "d_h"),
+               ("codata2022.inverse_fine-structure_constant", T + "alpha_inv"),
+               ("codata2022.newtonian_constant_of_gravitation", T + "g_newton"),
+               ("codata2022.fine-structure_constant", "lean.founding_quantum_vacuum_panel_benchmark.fine_structure_alpha"),
+               ("m_tau", "lean.pdg_particle_properties_benchmark.tau")]
+    ids = {r["id"] for r in recs}
+    for key, rid in curated:
+        assert rid in ids, rid
+        mids = [codata[_norm(key.split(".", 1)[1].replace("_", " "))]] if key.startswith("codata2022.") else []
+        links.append({"key": key, "measurements": mids, "records": [rid], "basis": "same observable (curated); the panel's own label names the source"})
     store.write_jsonl(store.DATA / "links" / "lean_stage2_ledger.jsonl", sorted(links, key=lambda l: (l["key"], l["records"])))
     print(len(links), "links to CODATA ledger rows")
     print(len(refs), "file manifests,", len(srcs), "sources from the citations doc,", len(recs), "records;", dict(why))

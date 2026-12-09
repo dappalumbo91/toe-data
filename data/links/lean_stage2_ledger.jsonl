@@ -1,0 +1,7 @@
+{"key": "bbn.d_h", "measurements": [], "records": ["lean.toe_contested_sector_refresh.d_h"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "codata2022.fine-structure_constant", "measurements": [125], "records": ["lean.founding_quantum_vacuum_panel_benchmark.fine_structure_alpha"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "codata2022.inverse_fine-structure_constant", "measurements": [158], "records": ["lean.toe_contested_sector_refresh.alpha_inv"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "codata2022.newtonian_constant_of_gravitation", "measurements": [253], "records": ["lean.toe_contested_sector_refresh.g_newton"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "h0", "measurements": [], "records": ["lean.toe_contested_sector_refresh.h0_sh0es"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "m_h", "measurements": [], "records": ["lean.toe_contested_sector_refresh.m_h"], "basis": "same observable (curated); the panel's own label names the source"}
+{"key": "m_tau", "measurements": [], "records": ["lean.pdg_particle_properties_benchmark.tau"], "basis": "same observable (curated); the panel's own label names the source"}
