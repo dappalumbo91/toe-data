@@ -22,12 +22,10 @@ jobs:
         run: python -m unittest discover -s tests -t . -v
 
   # rules.verify on the pinned FSOT-2.1-Lean engine in engine/FSOT-2.1-Lean
-  # (AEB2AD, see PROVENANCE.json). continue-on-error is on while the check is
-  # known to fail against the PDG 2026 ledger (see reports/engine_check.md);
-  # remove it once Damian rules on the expected values. The log shows the result.
+  # (AEB2AD, see PROVENANCE.json). Fails the run for real (continue-on-error removed,
+  # Damian, Dec 9, 2026). Expected values re-pinned to PDG 2026, approved by Damian Dec 9, 2026.
   engine-verify:
     runs-on: ubuntu-latest
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

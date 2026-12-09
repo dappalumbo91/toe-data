@@ -32,3 +32,77 @@ compares the fresh rows with `data/ledger/math_*.jsonl`.
   The stored predictions that the replay must equal (m_W, m_Z, m_H, m_t, D_H, Vub, Vcs, Vcb, Vtb) were scored against
   the 2024 prints, so they fail the same way.
 - No tolerance, expected value or rule was changed. Re-pinning those expected values is a ruling for Damian.
+
+## Re-pin to PDG 2026 (approved by Damian Dec 9, 2026)
+
+Expected values re-pinned to PDG 2026, approved by Damian Dec 9, 2026. The values were recomputed by the
+unchanged pinned engine (AEB2AD, `engine/FSOT-2.1-Lean/vendor/fsot_compute.py`) against the current dial rows and
+rounded to 4 decimals by script. The engine, the 5e-4 comparison and the |z| > 1 bar test are unchanged.
+`continue-on-error` was removed from the `engine-verify` CI job, so it fails the run for real.
+
+### Before / after, every leaf (z of the engine leaf against its dial row)
+| Leaf | Dial variant now | Expected before (PDG 2024 era) | Engine z now | Moved? |
+|---|---|---|---|---|
+| m_e | codata_2022 | -0.5183 | -0.5183 | no |
+| m_p | codata_2022 | -0.5505 | -0.5505 | no |
+| m_mu | codata_2022 | -0.2587 | -0.2587 | no |
+| m_tau | pdg_mc_2026 | 0.7960 | 0.7960 | no |
+| G | codata_2022 | 0.0570 | 0.0570 | no |
+| m_W | pdg_mc_2026 | -0.0191 | 0.8440 | yes |
+| m_Z | pdg_mc_2026 | -0.3148 | -0.2648 | yes |
+| m_H | pdg_mc_2026 | 0.1985 | 0.8349 | yes |
+| m_t | pdg_mc_2026 | -0.0341 | -0.1477 | yes |
+| N_eff | planck_plus_bao | 0.3243 | 0.3243 | no |
+| Y_p | pdg_2026_recommended | -0.0730 | -0.0730 | no |
+| D_H | pdg_2026_recommended | -0.0799 (inside) | 1.2649 (outside) | yes, crossed the bar |
+| Omega_L | ttteee_lowE_lensing | -0.2690 | -0.2690 | no |
+| Omega_m | ttteee_lowE_lensing | 0.0040 | 0.0040 | no |
+| omega_c | ttteee_lowE_lensing | 0.4882 | 0.4882 | no |
+| sigma8 | ttteee_lowE_lensing | -0.4530 | -0.4530 | no |
+| tau_re | ttteee_lowE_lensing | -0.0005 | -0.0005 | no |
+| Vus | pdg_2026_magnitude | 0.9877 | 0.9877 | no |
+| Vub | pdg_2026_magnitude | -0.3900 | -0.9250 | yes |
+| Vcs | pdg_2026_magnitude | -0.2628 | 0.8846 | yes |
+| Vcb | pdg_2026_magnitude | 0.6616 | 0.9184 | yes |
+| Vtd | pdg_2026_magnitude | 0.0068 | 0.0068 | no |
+| Vts | pdg_2026_magnitude | -0.3670 | -0.3670 | no |
+| Vtb | pdg_2026_magnitude | -0.4029 | -0.1199 | yes |
+| sin2_12 | with_SK_NO | -0.0941 | -0.0941 | no |
+| sin2_13 | with_SK_NO | -0.2598 | -0.2598 | no |
+| dm2_21 | with_SK_NO | 0.1825 | 0.1825 | no |
+| delta_cp | with_SK_NO | -0.3683 | -0.3683 | no |
+| H0 (Planck) | planck_2018_lcdm | 2.0093 (outside) | 2.0093 (outside) | no |
+| H0 (local) | h0dn_2026_local | -6.2407 (outside) | -6.2407 (outside) | no |
+| Vud | pdg_2026_magnitude | 2.0444 (outside) | 2.0444 (outside) | no |
+| Vcd | pdg_2026_magnitude | 1.0374 (outside) | 0.2043 (inside) | yes, crossed the bar |
+| sin2_23 | with_SK_NO | 4.5262 (outside) | 4.5262 (outside) | no |
+| dm2_3l | with_SK_NO | -3.6284 (outside) | -3.6284 (outside) | no |
+
+### Leaves now OUTSIDE their bar (|z| > 1)
+| Leaf | Engine value | z | Measurement print | Source |
+|---|---|---|---|---|
+| H0 | 68.44499556382667 | 2.0093 | 67.36 ± 0.54 km s^-1 Mpc^-1 | Planck 2018 |
+| H0 | 68.44499556382667 | -6.2407 | 73.50 ± 0.81 km s^-1 Mpc^-1 | H0DN 2026 (local) |
+| Vud | 0.9743242196875099 | 2.0444 | 0.97367 ± 0.00032 | PDG 2026 CKM |
+| sin2_23 | 0.5469460932484744 | 4.5262 | 0.470 +0.017 −0.013 | NuFIT 6.0 |
+| dm2_3l | 0.002444059579688145 | -3.6284 | +2.513 +0.021 −0.019 × 10^-3 eV^2 | NuFIT 6.0 |
+| D_H | 2.5446825859417006e-05 | 1.2649 | (25.08 ± 0.29) × 10^-6 | PDG 2026 |
+
+Vcd (engine 0.22514953904088916) is no longer outside: z 0.2043 against PDG 2026 `0.2247 ± 0.0022`.
+
+### Why the check still fails
+1. Lithium guard. PDG 2026, review 24 "Big Bang Nucleosynthesis" (revised August 2025), section 24.5,
+   https://pdg.lbl.gov/2026/reviews/rpp2026-rev-bbang-nucleosynthesis.pdf, prints: "exceeds the prediction of
+   eq. 24.4 by a factor of 3.3, corresponding to a 4.4σ discrepancy." The 2024 edition printed "a factor 3.1 higher ...
+   which is a 4.4 σ discrepancy." The σ print is unchanged at 4.4, so the guard's quoted value stays 4.4. The ledger
+   residual `fields-lithium` is 4.2904, and |4.2904 − 4.4| = 0.110 < 0.2, so the guard fails. The 0.2 threshold was
+   not changed.
+2. Stored predictions versus the inside/outside lists. The stored D_H prediction (id 15) is still in the ledger, with a
+   note that it is now outside. The check requires outside leaves not to be stored, and the inside count to be 28.
+   With D_H on the outside list: "D_H is outside the bar and was stored", "prediction count 31",
+   "gap-leaf inside-count: recomputed 27.0 stored 28.0".
+3. Vcd. It is on the outside list, but the outside check requires |z| > 1 and Vcd is now 0.20. It is not stored as a
+   prediction, so moving it to the inside list gives "missing Vcd prediction". Either way one of the two checks fails.
+
+Items 2 and 3 need a ruling: retire or re-tag the stored D_H prediction, and decide whether Vcd gets a stored prediction
+or leaves the outside list. No data row was changed here.
