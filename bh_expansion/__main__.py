@@ -43,7 +43,10 @@ CONTEXT = [
     {"row": "TDCOSMO 2025 + Pantheon+ Ω_m", "probe": "lensing", "value": 71.6, "parts": [("68%", 3.9, 3.3)], "src": "tdcosmo2025"},
 ]
 LEDGER_PROBE = {"planck_2018_lcdm": "cmb", "h0dn_2026_local": "local_ladder", "h0dn_quoted_early": "cmb",
-                "desi_dr2_bbn_bao": "bao_bbn", "planck_2018_lensing_bao": "bao_bbn"}
+                "desi_dr2_bbn_bao": "bao_bbn", "planck_2018_lensing_bao": "bao_bbn",
+                # ledger rows added Dec 9, 2026 (Damian, 3:45 PM EST); probe mapping only, no change to the hypothesis logic
+                "tdcosmo_2025_flat_lcdm": "lensing", "h0licow_xiii_2020_flat_lcdm": "lensing", "mcp_2020_fiducial": "masers",
+                "gw170817_bright_siren": "siren", "gwtc3_spectral_with_gw170817": "siren", "gwtc3_galaxy_catalog_gladeplus": "siren"}
 PROBE_NOTE = {
     "cmb": "flat-ΛCDM fit to the acoustic angle θ* with Planck ω_b, ω_c (z ≈ 1090)",
     "bao_bbn": "flat-ΛCDM fit of (Ω_m, H0) to DESI DR2 BAO, ω_b from BBN (0.02218), z 0.3-2.3",

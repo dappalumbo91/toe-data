@@ -620,6 +620,258 @@
    }
   },
   {
+   "row": "#5574 tdcosmo_2025_flat_lcdm",
+   "ledger": true,
+   "dial": false,
+   "probe": "lensing",
+   "measured": "71.6 +3.9 −3.3 km s^-1 Mpc^-1",
+   "value": 71.6,
+   "parts": [
+    [
+     "68pct",
+     3.9,
+     3.3
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.3545432,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.40667497,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.41513306,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.28519961,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.5618805
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68pct": -1.28650206
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68pct": -1.270704553
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68pct": -1.268141496
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68pct": -0.3984243611
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68pct": -0.3145816656
+    }
+   },
+   "z_fsot_leaf": {
+    "68pct": -0.9560619504
+   }
+  },
+  {
+   "row": "#5575 h0licow_xiii_2020_flat_lcdm",
+   "ledger": true,
+   "dial": false,
+   "probe": "lensing",
+   "measured": "73.3 +1.7 −1.8 km s^-1 Mpc^-1",
+   "value": 73.3,
+   "parts": [
+    [
+     "68pct",
+     1.7,
+     1.8
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.3545432,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.40667497,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.41513306,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.28519961,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.5618805
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68pct": -3.303031555
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68pct": -3.274069458
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68pct": -3.269370521
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68pct": -1.674889106
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68pct": -1.521177498
+    }
+   },
+   "z_fsot_leaf": {
+    "68pct": -2.697224687
+   }
+  },
+  {
+   "row": "#5576 mcp_2020_fiducial",
+   "ledger": true,
+   "dial": false,
+   "probe": "masers",
+   "measured": "73.9 ± 3.0 km s^-1 Mpc^-1",
+   "value": 73.9,
+   "parts": [
+    [
+     "68pct",
+     3.0,
+     3.0
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.37336626,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.42677606,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.43515052,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.37871035,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.64680773
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68pct": -2.17554458
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68pct": -2.157741314
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68pct": -2.154949827
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68pct": -1.173763215
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68pct": -1.084397423
+    }
+   },
+   "z_fsot_leaf": {
+    "68pct": -1.818334812
+   }
+  },
+  {
+   "row": "#5577 gw170817_bright_siren",
+   "ledger": true,
+   "dial": false,
+   "probe": "siren",
+   "measured": "70.0 +12.0 −8.0 km s^-1 Mpc^-1",
+   "value": 70.0,
+   "parts": [
+    [
+     "68.3pct_credible",
+     12.0,
+     8.0
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.36369766,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.41771874,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.42617799,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.40219881,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.67258089
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68.3pct_credible": -0.3295377922
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68.3pct_credible": -0.322785157
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68.3pct_credible": -0.3217277512
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68.3pct_credible": 0.03351656762
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68.3pct_credible": 0.05604840734
+    }
+   },
+   "z_fsot_leaf": {
+    "68.3pct_credible": -0.1943755545
+   }
+  },
+  {
+   "row": "#5578 gwtc3_spectral_with_gw170817",
+   "ledger": true,
+   "dial": false,
+   "probe": "siren",
+   "measured": "68 +12 −8 km s^-1 Mpc^-1",
+   "value": 68.0,
+   "parts": [
+    [
+     "68pct_credible",
+     12.0,
+     8.0
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.36369766,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.41771874,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.42617799,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.40219881,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.67258089
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68pct_credible": -0.07953779217
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68pct_credible": -0.07278515698
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68pct_credible": -0.07172775119
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68pct_credible": 0.2001832343
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68pct_credible": 0.222715074
+    }
+   },
+   "z_fsot_leaf": {
+    "68pct_credible": 0.03708296365
+   }
+  },
+  {
+   "row": "#5579 gwtc3_galaxy_catalog_gladeplus",
+   "ledger": true,
+   "dial": false,
+   "probe": "siren",
+   "measured": "68 +8 −6 km s^-1 Mpc^-1",
+   "value": 68.0,
+   "parts": [
+    [
+     "68pct_credible",
+     8.0,
+     6.0
+    ]
+   ],
+   "predicted": {
+    "ΛCDM (no black-hole energy)": 67.36369766,
+    "Ξ = IMF bound, MD14 (Salpeter)": 67.41771874,
+    "Ξ = IMF bound, MF17 (Kroupa)": 67.42617799,
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": 70.40219881,
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": 70.67258089
+   },
+   "z": {
+    "ΛCDM (no black-hole energy)": {
+     "68pct_credible": -0.1060503896
+    },
+    "Ξ = IMF bound, MD14 (Salpeter)": {
+     "68pct_credible": -0.09704687597
+    },
+    "Ξ = IMF bound, MF17 (Kroupa)": {
+     "68pct_credible": -0.09563700159
+    },
+    "Ξ fitted so black holes are all of dark energy, MD14 (Salpeter)": {
+     "68pct_credible": 0.3002748514
+    },
+    "Ξ fitted so black holes are all of dark energy, MF17 (Kroupa)": {
+     "68pct_credible": 0.334072611
+    }
+   },
+   "z_fsot_leaf": {
+    "68pct_credible": 0.05562444548
+   }
+  },
+  {
    "row": "DESI DR2 eq. (20), DESI+BBN+θ*",
    "ledger": false,
    "dial": false,
