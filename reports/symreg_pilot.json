@@ -1,0 +1,354 @@
+{
+ "config": "pilot_fast_v1.json",
+ "config_locked_sha256": "b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d",
+ "config_sha256": "b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d",
+ "config_sha256_on_disk": "b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d",
+ "config_versions": {
+  "pilot_fast_v1.json": {
+   "locked": "2026-12-09 5:23 PM EST, before the first run on the real FAST table",
+   "reason": "first version of the pilot, approved by Damian 2026-12-09 5:08 PM EST",
+   "sha256": "b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d",
+   "supersedes": null
+  }
+ },
+ "design_sha256": "2614d8aa338de04da638d42ccd75860b8c7125ddd366c05d90b31fea27014aae",
+ "software": {
+  "SymbolicRegression.jl": "2.7.2",
+  "julia": "1.13.4",
+  "pysr": "2.7.3",
+  "python": "3.13.5"
+ },
+ "targets": {
+  "fluence_shape": {
+   "analogues": {
+    "agrees_with": [
+     "a size limit: roughly flat per decade of fluence, then a fall-off above a few Jy ms. That rules out a pure power law (self_organised_criticality with no size limit) and fits a release with a capped capacity (relief valve with a finite reservoir); a finite-size stick-slip system (tapered Gutenberg-Richter law) gives the same shape, so the two are not told apart here"
+    ],
+    "disagrees_with": [
+     "self_organised_criticality without a size limit (pure power law)",
+     "relief_valve with a single fixed threshold, as far as it predicts a peak inside the range (the selected formula has none)"
+    ]
+   },
+   "beats_null": true,
+   "cv_by_day": [
+    0.14553,
+    0.16432,
+    0.17499,
+    0.17837,
+    0.19634
+   ],
+   "cv_mean": 0.17191,
+   "front": [
+    {
+     "complexity": 1,
+     "equation": "39.08571345458786",
+     "held_out_skill": -0.21521,
+     "mdl_bic": 1269.1,
+     "units_ok": true
+    },
+    {
+     "complexity": 5,
+     "equation": "(1.6825342801478471 / F) + 33.33272099544646",
+     "held_out_skill": -0.18995,
+     "mdl_bic": 1225.81,
+     "units_ok": true
+    },
+    {
+     "complexity": 7,
+     "equation": "((3.32531022387058 / F) + 30.10637666312235) * 1.032047850442632",
+     "held_out_skill": -0.18305,
+     "mdl_bic": 1217.68,
+     "units_ok": true
+    },
+    {
+     "complexity": 8,
+     "equation": "(exp(F * -0.2490980150526662) * 62.891823147931284) + 5.3555042693093435",
+     "held_out_skill": 0.13914,
+     "mdl_bic": 464.7,
+     "units_ok": true
+    },
+    {
+     "complexity": 9,
+     "equation": "sqrt(exp(F * -0.24430421077472073) * 4508.153491937312) + 0.2419988731157413",
+     "held_out_skill": 0.18816,
+     "mdl_bic": 311.61,
+     "units_ok": true
+    }
+   ],
+   "half_count_fluence_Jyms": 5.76,
+   "held_out_skill": 0.18816,
+   "injection": [],
+   "n_null": 199,
+   "n_null_by_kind": {
+    "synth": 199
+   },
+   "n_test": 434,
+   "n_train": 35,
+   "null_p": 0.005,
+   "null_p_by_kind": {
+    "synth": 0.005
+   },
+   "null_p_holm": 0.015,
+   "null_selected_constant_frac": 0.005,
+   "null_skill_95pct": 0.00128,
+   "null_skill_median": -0.01045,
+   "passes_cv": true,
+   "passes_held_out": true,
+   "peak_Jyms": 0.053,
+   "peak_inside_range": false,
+   "peak_over_completeness": 1.0,
+   "powerlaw_index_train": 1.29,
+   "question": "What shape is the distribution of burst fluence above the completeness limit (counts per 0.1 dex)?",
+   "selected": "sqrt(exp(F * -0.24430421077472073) * 4508.153491937312) + 0.2419988731157413",
+   "selected_complexity": 9,
+   "selected_variables": [
+    "F"
+   ],
+   "survives": true,
+   "units_ok": true
+  },
+  "wait_between": {
+   "analogues": {
+    "agrees_with": [
+     "memoryless_trigger (quiet time does not depend on what came before)"
+    ],
+    "disagrees_with": [
+     "relief_valve refilling one reservoir (quiet time would grow with E_open)"
+    ]
+   },
+   "beats_null": false,
+   "cv_by_day": [],
+   "cv_mean": null,
+   "front": [
+    {
+     "complexity": 1,
+     "equation": "80.21746451726565",
+     "held_out_skill": 0.0,
+     "mdl_bic": 719.87,
+     "units_ok": true
+    },
+    {
+     "complexity": 3,
+     "equation": "W_next + 80.20974099672964",
+     "held_out_skill": -0.0,
+     "mdl_bic": 730.7,
+     "units_ok": true
+    },
+    {
+     "complexity": 5,
+     "equation": "(W_next * 1624.836612770896) + 68.27335078118999",
+     "held_out_skill": 0.00046,
+     "mdl_bic": 745.13,
+     "units_ok": true
+    },
+    {
+     "complexity": 7,
+     "equation": "square((sqrt(W_next) * 14.827810941990105) + 7.713829341823391)",
+     "held_out_skill": 0.00125,
+     "mdl_bic": 755.94,
+     "units_ok": true
+    },
+    {
+     "complexity": 11,
+     "equation": "((sqrt(W_next) + square(W_next * 6.79703616241639)) * 241.81783087387973) + 59.129232598523764",
+     "held_out_skill": 0.00022,
+     "mdl_bic": 784.67,
+     "units_ok": true
+    },
+    {
+     "complexity": 12,
+     "equation": "(sqrt(square(square(W_next) * 322.18761455686337) + W_next) * 241.81783087387973) + 59.129232598523764",
+     "held_out_skill": 0.00078,
+     "mdl_bic": 789.88,
+     "units_ok": true
+    },
+    {
+     "complexity": 14,
+     "equation": "((square(square(1.4374842190063084 * W_next) * 322.18761455686337) + sqrt(W_next)) * 241.81783087387973) + 59.129232598523764",
+     "held_out_skill": 0.0011,
+     "mdl_bic": 807.71,
+     "units_ok": true
+    }
+   ],
+   "held_out_skill": 0.0,
+   "injection": [
+    {
+     "beats_real_nulls_p": 0.005,
+     "found": "E_open * 110.69111703148711",
+     "found_variables": [
+      "E_open"
+     ],
+     "held_out_skill": 0.47948,
+     "planted": "wait = c * E_open * scatter",
+     "share": 0.5
+    },
+    {
+     "beats_real_nulls_p": 0.005,
+     "found": "E_open * 94.84357203173803",
+     "found_variables": [
+      "E_open"
+     ],
+     "held_out_skill": 0.0163,
+     "planted": "wait = c * E_open * scatter",
+     "share": 0.06
+    }
+   ],
+   "n_null": 199,
+   "n_null_by_kind": {
+    "perm": 149,
+    "synth": 50
+   },
+   "n_test": 390,
+   "n_train": 1251,
+   "null_p": 1.0,
+   "null_p_by_kind": {
+    "perm": 1.0,
+    "synth": 1.0
+   },
+   "null_p_holm": 1.0,
+   "null_selected_constant_frac": 1.0,
+   "null_skill_95pct": 0.0,
+   "null_skill_median": 0.0,
+   "passes_cv": false,
+   "passes_held_out": false,
+   "question": "Between openings (wait >= 1 s, same day): does the quiet time depend on the last burst or on the opening that just ended (its total fluence E_open and burst count N_open)?",
+   "selected": "80.21746451726565",
+   "selected_complexity": 1,
+   "selected_variables": [],
+   "survives": false,
+   "units_ok": true
+  },
+  "wait_inside": {
+   "analogues": {
+    "agrees_with": [
+     "choked_flow (no surviving dependence of the wait on burst size)"
+    ],
+    "disagrees_with": [
+     "relief_valve (wait ~ F)",
+     "stick_slip_time_predictable",
+     "stick_slip_slip_predictable"
+    ]
+   },
+   "beats_null": false,
+   "cv_by_day": [],
+   "cv_mean": null,
+   "front": [
+    {
+     "complexity": 1,
+     "equation": "0.045983545852187946",
+     "held_out_skill": 0.0,
+     "mdl_bic": -32.48,
+     "units_ok": true
+    },
+    {
+     "complexity": 3,
+     "equation": "W_prev + 0.03827971114534196",
+     "held_out_skill": 0.04996,
+     "mdl_bic": -24.51,
+     "units_ok": true
+    },
+    {
+     "complexity": 5,
+     "equation": "(F_next * 0.00406820453387079) + 0.039841308897717684",
+     "held_out_skill": 0.02077,
+     "mdl_bic": -12.44,
+     "units_ok": true
+    },
+    {
+     "complexity": 6,
+     "equation": "sqrt(sqrt(sqrt(F_prev)) * 0.002394939658090594)",
+     "held_out_skill": 0.05296,
+     "mdl_bic": -14.39,
+     "units_ok": true
+    },
+    {
+     "complexity": 7,
+     "equation": "((F_next * F_prev) * 0.002085661413897052) + 0.040763856293261805",
+     "held_out_skill": -0.02735,
+     "mdl_bic": -5.58,
+     "units_ok": true
+    },
+    {
+     "complexity": 8,
+     "equation": "(sqrt(F_next * F_prev) * 0.011065302373161747) + 0.0347063002037943",
+     "held_out_skill": 0.03282,
+     "mdl_bic": -3.97,
+     "units_ok": true
+    },
+    {
+     "complexity": 9,
+     "equation": "(sqrt(sqrt(F_next * F_prev)) * 0.02459946817288966) + 0.024248587376586545",
+     "held_out_skill": 0.06997,
+     "mdl_bic": 0.8,
+     "units_ok": true
+    },
+    {
+     "complexity": 11,
+     "equation": "(sqrt(sqrt(F_next * F_prev) + 0.04148375466427093) * 0.025431771232568578) + 0.022766921007341904",
+     "held_out_skill": 0.06672,
+     "mdl_bic": 15.93,
+     "units_ok": true
+    },
+    {
+     "complexity": 13,
+     "equation": "(((F_prev * -0.12714146283626546) + sqrt(sqrt(F_next) * F_prev)) * 0.021390777150634074) + 0.030211062645681436",
+     "held_out_skill": 0.06543,
+     "mdl_bic": 25.69,
+     "units_ok": true
+    },
+    {
+     "complexity": 14,
+     "equation": "(sqrt(F_prev * F_next) * (((W_prev * F_next) * -0.09864952613595879) + 0.016285278376579393)) + 0.03246173385869924",
+     "held_out_skill": 0.02314,
+     "mdl_bic": 30.4,
+     "units_ok": true
+    }
+   ],
+   "held_out_skill": 0.0,
+   "injection": [
+    {
+     "beats_real_nulls_p": 0.005,
+     "found": "F_prev * 0.07418857732750568",
+     "found_variables": [
+      "F_prev"
+     ],
+     "held_out_skill": 0.54245,
+     "planted": "wait = c * F_prev * scatter",
+     "share": 0.5
+    },
+    {
+     "beats_real_nulls_p": 1.0,
+     "found": "0.04453355241800432",
+     "found_variables": [],
+     "held_out_skill": 0.0,
+     "planted": "wait = c * F_prev * scatter",
+     "share": 0.06
+    }
+   ],
+   "n_null": 199,
+   "n_null_by_kind": {
+    "perm": 149,
+    "synth": 50
+   },
+   "n_test": 45,
+   "n_train": 132,
+   "null_p": 1.0,
+   "null_p_by_kind": {
+    "perm": 1.0,
+    "synth": 1.0
+   },
+   "null_p_holm": 1.0,
+   "null_selected_constant_frac": 1.0,
+   "null_skill_95pct": 0.0,
+   "null_skill_median": 0.0,
+   "passes_cv": false,
+   "passes_held_out": false,
+   "question": "Inside an opening (wait < 1 s): does the wait depend on the fluence or width of the burst before or after it?",
+   "selected": "0.045983545852187946",
+   "selected_complexity": 1,
+   "selected_variables": [],
+   "survives": false,
+   "units_ok": true
+  }
+ }
+}

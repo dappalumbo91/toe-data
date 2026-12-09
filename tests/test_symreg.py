@@ -151,3 +151,21 @@ class Lock(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Report(unittest.TestCase):
+    def test_results_match_locked_config_and_data(self):
+        from symreg import report as R
+        from symreg import run_pysr as RP
+        res = R.load_results()
+        self.assertIsNotNone(res)
+        self.assertEqual(res["config_sha256"], C.lock_entries()["pilot_fast_v1.json"]["sha256"])
+        self.assertEqual(res["design_sha256"], RP.design_hash(C.load(CFG)))
+        self.assertEqual(len(res["runs"]), len(RP.tasks(C.load(CFG))))
+
+    def test_report_is_current(self):
+        from symreg import __main__ as M
+        self.assertEqual(M.main(["--check"]), 0, "run `python -m symreg` and commit reports/symreg_pilot.*")
+
+    def test_marked_report_only(self):
+        self.assertIn("REPORT-ONLY", (ROOT / "reports" / "symreg_pilot.md").read_text(encoding="utf-8"))
