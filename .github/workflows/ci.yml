@@ -15,7 +15,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install mpmath
       - name: toe.sqlite matches data/
         run: python build_db.py --check
       - name: tests
         run: python -m unittest discover -s tests -t . -v
+
+  # rules.verify on the pinned FSOT-2.1-Lean engine in engine/FSOT-2.1-Lean
+  # (AEB2AD, see PROVENANCE.json). continue-on-error is on while the check is
+  # known to fail against the PDG 2026 ledger (see reports/engine_check.md);
+  # remove it once Damian rules on the expected values. The log shows the result.
+  engine-verify:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install mpmath
+      - name: rules.verify on the pinned engine
+        run: python engine_check.py

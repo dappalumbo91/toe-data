@@ -1,0 +1,20 @@
+{
+  "origin_repo": "https://github.com/dappalumbo91/FSOT-2.1-Lean",
+  "origin_commit": "b866a5090c1a09799385f8753fcf003d10924fcb",
+  "also_identical_at": [
+    "1864f72c64ef7a54c3bb9e931f397e68d57068f1"
+  ],
+  "authority": "vendor/fsot_compute.py is the AEB2AD edition; sha256 matches authority_sha256 in FSOT-2.1-Lean vendor/fsot_compute_AUTHORITY_PIN.json and in FSOT-2.1-Cpp AUTHORITY_PIN.json",
+  "files_sha256": {
+    "vendor/fsot_compute.py": "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170",
+    "vendor/fsot_seed_flavor.py": "b2e567f5927906fec8e5c4c5245219b458281b4c1860a810d8e24c66cf402021",
+    "scripts/apply_codata_measured_leaves.py": "06b049c6a78f17b5ab1fdd7b6957715662d7341d747f766f5ff30c1e6476b9a2"
+  },
+  "copy_rule": "byte-for-byte copies (CRLF kept; .gitattributes here is '* -text'). Do not edit.",
+  "used_by": [
+    "lean_anchors.py",
+    "lean_more.py",
+    "rules.verify"
+  ],
+  "override": "set FSOT_LEAN_HUB to a FSOT-2.1-Lean checkout (for example C:\\Users\\damia\\Desktop\\FSOT-2.1-Lean) to use that tree instead"
+}

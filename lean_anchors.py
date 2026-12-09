@@ -9,14 +9,30 @@ does not call seed_alpha_inv.
 from __future__ import annotations
 
 import hashlib
+import json
 import math
+import os
 import subprocess
 import sys
 from pathlib import Path
 
 from mpmath import ln
 
-HUB = Path(r"C:\Users\damia\Desktop\FSOT-2.1-Lean")
+WINDOWS_HUB = Path(r"C:\Users\damia\Desktop\FSOT-2.1-Lean")
+VENDORED_HUB = Path(__file__).resolve().parent / "engine" / "FSOT-2.1-Lean"
+
+
+def resolve_hub() -> Path:
+    """FSOT_LEAN_HUB if set, else Damian's Desktop hub if present, else the pinned copy in engine/."""
+    override = os.environ.get("FSOT_LEAN_HUB")
+    if override:
+        return Path(override)
+    if (WINDOWS_HUB / "vendor" / "fsot_compute.py").exists():
+        return WINDOWS_HUB
+    return VENDORED_HUB
+
+
+HUB = resolve_hub()
 ENGINE = HUB / "vendor" / "fsot_compute.py"
 LEAF = HUB / "scripts" / "apply_codata_measured_leaves.py"
 ENGINE_SHA256 = "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170"
@@ -45,6 +61,8 @@ M_P_FORMULA = "m_e*(6*pi^5 + ln2/e^3 + alpha^2*(1 + psi_con/e^3))"
 
 
 def _commit() -> str:
+    if HUB == VENDORED_HUB:
+        return json.loads((HUB / "PROVENANCE.json").read_text(encoding="utf-8"))["origin_commit"]
     try:
         out = subprocess.check_output(
             ["git", "-C", str(HUB), "rev-parse", "HEAD"],

@@ -15,7 +15,7 @@ from pathlib import Path
 
 from mpmath import exp, fabs, log, mpf, power, sin
 
-HUB = Path(r"C:\Users\damia\Desktop\FSOT-2.1-Lean")
+from lean_anchors import HUB  # noqa: E402
 
 # z from the 2026-12-08 survey of the pinned engine. A move past this
 # tolerance means the leaf or the dial moved.

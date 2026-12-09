@@ -28,17 +28,8 @@ DB_PATH = ROOT / "toe.sqlite"
 
 
 def _verify(conn) -> None:
-    try:
-        import lean_anchors
-    except ImportError as exc:
-        print(f"rules.verify skipped: {exc}")
-        return
-    if not lean_anchors.ENGINE.exists():
-        print(f"rules.verify skipped: hub engine not present at {lean_anchors.ENGINE}")
-        return
-    from rules import verify
-    verify(conn)
-    print("rules.verify passed")
+    """rules.verify needs the ledger's stored math_rule/math_check rows set aside; engine_check.py does that."""
+    print("rules.verify not run here: use `python engine_check.py` (pinned engine in engine/, CI job engine-verify)")
 
 
 def summarize(conn) -> None:
