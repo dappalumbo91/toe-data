@@ -16,10 +16,13 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
 from urllib.parse import parse_qs, quote, urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 ROOT = Path(__file__).resolve().parents[1]
 DB_PATH = ROOT / "toe.sqlite"
 STATIC = Path(__file__).resolve().parent / "static"
 HUB_GAPS: list[dict] | None = None
+HUB_ERROR: str | None = None
 SHAPE: dict | None = None
 KPC_M = 3.085677581e19
 MYR_S = 365.25 * 24 * 3600 * 1e6
@@ -47,16 +50,21 @@ def _row(row: sqlite3.Row) -> dict:
 
 def replay_gaps() -> list[dict]:
     """Outside leaves from the pinned engine. Not written to prediction."""
-    global HUB_GAPS
+    global HUB_GAPS, HUB_ERROR
     if HUB_GAPS is not None:
         return HUB_GAPS
     if str(ROOT) not in sys.path:
         sys.path.insert(0, str(ROOT))
-    from lean_more import bundle
-
     conn = connect()
     try:
+        from lean_more import bundle
+
         packed = bundle(conn)
+    except (SystemExit, Exception) as exc:  # engine missing or a survey stop: the board shows stored values only
+        HUB_ERROR = f"engine replay unavailable: {exc}"
+        print(HUB_ERROR, file=sys.stderr, flush=True)
+        HUB_GAPS = []
+        return HUB_GAPS
     finally:
         conn.close()
     HUB_GAPS = [
@@ -583,7 +591,7 @@ class Handler(BaseHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         if path == "/api/health":
-            self._send(200, {"ok": True, "db": str(DB_PATH)})
+            self._send(200, {"ok": True, "db": str(DB_PATH), "engine_replay": HUB_ERROR or "ok"})
             return
         if path == "/api/board":
             self._send(200, board())
@@ -593,6 +601,11 @@ class Handler(BaseHTTPRequestHandler):
             return
         if path == "/api/shape":
             self._send(200, missing_shape())
+            return
+        if path == "/api/audit":
+            from audit import payload
+
+            self._send(200, payload())
             return
         if path == "/api/galaxy":
             name = (parse_qs(parsed.query).get("name") or [""])[0]
@@ -620,6 +633,7 @@ class Handler(BaseHTTPRequestHandler):
             ".html": "text/html; charset=utf-8",
             ".js": "text/javascript; charset=utf-8",
             ".css": "text/css; charset=utf-8",
+            ".json": "application/json; charset=utf-8",
         }.get(file_path.suffix, "application/octet-stream")
         body = file_path.read_bytes()
         self.send_response(200)

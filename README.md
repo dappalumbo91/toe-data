@@ -42,9 +42,9 @@ Pick the measurement by id. Where two dial bars share an observable, both stay. 
 ## What is loaded
 
 - All 355 constants from the NIST CODATA 2022 listing (`vendor/allascii.txt`).
-- All 231 rows of the PDG 2024 Monte Carlo mass and width table.
+- All 231 rows of the PDG 2026 Monte Carlo mass and width table (`vendor/mass_width_2026.txt`).
 - The scalar dial bars named in the spec: anchors, masses, CKM magnitudes, NuFIT 6.0, Planck 2018 base parameters, the muon anomaly, and the Hubble pair.
-- PDG 2024 primordial abundances: helium 0.245 ± 0.003, deuterium (25.47 ± 0.29) × 10⁻⁶, lithium (1.6 ± 0.3) × 10⁻¹⁰, and the neutron lifetime 879.4 ± 0.6 s.
+- PDG 2026 primordial abundances: helium 0.245 ± 0.003, deuterium (25.08 ± 0.29) × 10⁻⁶, lithium (1.45 ± 0.25) × 10⁻¹⁰, and the neutron lifetime 878.4 ± 0.5 s. The PDG 2024 prints they replaced are logged in `reports/discarded.md`.
 - DESI DR2 Table IV baseline distances, thirteen ratios. Each redshift bin is its own observable. Paired distances are correlated, so one row is not the survey likelihood.
 - Super-Kamiokande proton-lifetime limits. The dial bar is τ/B(p → e⁺π⁰) > 2.4 × 10³⁴ yr at 90% CL.
 - The Eöt-Wash 2020 headline, |α| < 1 at 38.6 μm. The exclusion contour is not copied.
@@ -52,7 +52,7 @@ Pick the measurement by id. Where two dial bars share an observable, both stay. 
 - The PDG Z hadronic pole cross section, 41.4802 ± 0.0325 nb. That is the scattering dial bar. An energy-dependent series is not loaded.
 - SPARC rotation curves: 175 galaxies and 3391 velocities from Lelli, McGaugh, and Schombert, Astron. J. 152, 157 (2016). Each point is stored and is not a dial bar. No halo is fit.
 - Pantheon+SH0ES distance moduli: 1701 rows. The STAT+SYS covariance file is stored beside them and hashed. w₀ is not recomputed from it.
-- GW150914 source parameters at 90% credibility, and the Carullo, Del Pozzo, and Veitch 2019 ringdown frequency, 234 +11/−12 Hz, also at 90% credibility. That frequency is not a dial bar. The strain is not loaded.
+- GW150914 source parameters from GWTC-1 (Phys. Rev. X 9, 031040, Table III) at 90% credibility, and the Carullo, Del Pozzo, and Veitch 2019 ringdown frequency, 234 +11/−12 Hz, also at 90% credibility. That frequency is not a dial bar. The strain is not loaded.
 
 Light-quark bars are the printed MS-bar intervals at 2 GeV. The Monte Carlo table's smaller symmetric errors are not those bars. Charm, bottom, top, W, Z, Higgs, and tau use the Monte Carlo table and are marked `pdg_monte_carlo`.
 
@@ -64,7 +64,7 @@ Still not copied in: Planck maps, GWOSC strain, the energy-dependent scattering 
 
 ## Score a candidate
 
-`hypothesis` holds eleven rows from the pinned FSOT-2.1-Lean engine, and `prediction` holds the thirty-one numbers that land inside a dial bar. A row names one break, the assumption it drops, the assumption it uses, and an expression. The break has to be a real miss: `measurement_tension`, `ledger_reading`, `quoted_discrepancy`, `stated_miss`, or `not_derived`. A number enters `prediction` only with `hypothesis_id` set, and only when `|z| ≤ 1`.
+`hypothesis` holds eleven rows from the pinned FSOT-2.1-Lean engine, and `prediction` holds thirty-two numbers. Thirty-one landed inside a dial bar when they were stored, and V_cd was added from engine output against the PDG 2026 print (z = +0.20, Damian, Dec 9, 2026). D/H was stored at z = −0.08 against the PDG 2024 print; against the PDG 2026 print it sits at z = +1.27, outside the bar, and stays stored and flagged (Damian, Dec 9, 2026). `reports/residuals.md` lists every z before and after the PDG 2026 update. A row names one break, the assumption it drops, the assumption it uses, and an expression. The break has to be a real miss: `measurement_tension`, `ledger_reading`, `quoted_discrepancy`, `stated_miss`, or `not_derived`. A number enters `prediction` only with `hypothesis_id` set, and only when `|z| ≤ 1`.
 
 The inverse-alpha leaf is on `qed-alpha`. Its expression is `e^3*phi^4 - psi_con - (POOF*SUCTION)^2*(C_factor^2/P_base)`. The build evaluates that on Desktop `FSOT-2.1-Lean` `vendor/fsot_compute.py`, SHA-256 `aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170`, commit `b866a5090c1a09799385f8753fcf003d10924fcb`. α⁻¹ = 137.03599916594285 against 137.035999177 ± 2.1×10⁻⁸, z = −0.5265311150045212, below the center, inside. α = 1 over that leaf is 0.007297352564920233 against 0.0072973525643 ± 1.1×10⁻¹², z = 0.5638482105461342, above the center, inside. α⁻¹ is the same anchor written as the inverse. `seed_alpha_inv` stays unscored.
 
@@ -181,6 +181,8 @@ A candidate in `prediction` is scored one bar at a time. The stored rows are com
 ## Dashboard
 
 `python dashboard\server.py` serves a read-only view at `http://127.0.0.1:8765/`. It reads `toe.sqlite` and does not insert predictions, fit a halo, or average the Hubble bars. Stop it before a rebuild if Windows reports the database is in use.
+
+`/audit.html` (the Audit link) shows record counts, the label mapping, cross-reference keys whose prints differ side by side, the discard log, old-vs-new residuals and the system trace. It reads `toe.sqlite`, `data/` and `reports/`. Regenerate the reports with `python tools/residuals.py` and `python tools/system_trace.py` (both reporting only; they run the engine replay against `engine/FSOT-2.1-Lean` or `FSOT_LEAN_HUB`). `python dashboard/audit.py --export DIR` writes a static copy (`audit.html` + `audit.json`) for hosting. If the engine replay stops, the dial board still starts and `/api/health` says why.
 
 The dial field draws each published ±1σ bar as a glass column in z. A green bead is a stored leaf inside that bar. An amber bead is a recomputed miss and is not a prediction row. An empty column has no leaf. The two Hubble bars are drawn side by side in km s⁻¹ Mpc⁻¹, with the seed between them.
 

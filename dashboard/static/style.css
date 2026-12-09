@@ -180,3 +180,5 @@ h3 { font-size: 13px; margin: 14px 0 4px; color: var(--muted); font-weight: 600;
   #counts { margin-left: 0; text-align: left; }
   #hint { font-size: 11px; max-width: calc(100% - 16px); }
 }
+
+a.navlink { color: var(--text); text-decoration: none; padding: 4px 10px; border: 1px solid var(--line); border-radius: 4px; }

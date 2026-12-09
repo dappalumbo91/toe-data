@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ToE data audit</title>
+  <link rel="stylesheet" href="audit.css">
+</head>
+<body>
+  <header>
+    <strong>ToE data audit</strong>
+    <span id="head" class="muted">Reading…</span>
+    <nav id="tabs">
+      <a href="#counts">Counts</a>
+      <a href="#mapping">Label mapping</a>
+      <a href="#conflicts">Conflicts</a>
+      <a href="#discards">Discard log</a>
+      <a href="#residuals">Residuals</a>
+      <a href="#trace">Trace</a>
+      <a href="index.html" id="to-dials">Dial board</a>
+    </nav>
+  </header>
+  <main>
+    <section id="counts" data-panel="counts"></section>
+    <section id="mapping" data-panel="mapping"></section>
+    <section id="conflicts" data-panel="conflicts"></section>
+    <section id="discards" data-panel="discards"></section>
+    <section id="residuals" data-panel="residuals"></section>
+    <section id="trace" data-panel="trace"></section>
+  </main>
+  <script src="audit.js"></script>
+</body>
+</html>

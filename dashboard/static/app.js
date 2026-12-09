@@ -27,8 +27,8 @@ const state = {
 const WALK = [
   ["H0", "planck_2018_lcdm"],
   ["H0", "h0dn_2026_local"],
-  ["Vud", "pdg_2024_magnitude"],
-  ["Vcd", "pdg_2024_magnitude"],
+  ["Vud", "pdg_2026_magnitude"],
+  ["Vcd", "pdg_2026_magnitude"],
   ["sin2_23", "with_SK_NO"],
   ["dm2_3l", "with_SK_NO"],
 ];
