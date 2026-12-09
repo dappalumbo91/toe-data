@@ -17,6 +17,9 @@ PGI_LABELS = frozenset({
     "68.3% credible interval", "95% interval", "maximum relative uncertainty, ppm as printed",
     "relative standard uncertainty", "asymmetric, level not stated",
 })
+# Labels toe-data allows: PGI's 22 plus the ones Damian added for toe-data only (PGI itself is unchanged).
+TOE_ONLY_LABELS = frozenset({"uncertainty at CL = 95%"})
+ALLOWED_LABELS = PGI_LABELS | TOE_ONLY_LABELS
 PGI_REPO = "procedural-generated-intelligence"
 
 
@@ -50,12 +53,15 @@ def coffee_label(label: str, unc_text: str | None) -> str | None:
 
 
 def record_label(r: dict) -> str | None:
-    """PGI records already carry PGI labels; fsot-coffee uses its rows; anything else is not in the approved table."""
+    """PGI records already carry PGI labels; fsot-coffee and other repos use their approved rows; anything else stays unmapped."""
     if r["repo"] == PGI_REPO:
         return r["unc_label_source"] if r["unc_label_source"] in PGI_LABELS else None
     if r["repo"] == "fsot-coffee":
         return coffee_label(r["unc_label_source"] or "", r["unc_text"])
-    return None
+    if r["unc_label_source"] is None:
+        return None
+    hits = match("record", r["repo"], r["unc_label_source"], {})
+    return hits[0]["pgi_label"] if len(hits) == 1 else None
 
 
 def table_labels() -> list[dict]:

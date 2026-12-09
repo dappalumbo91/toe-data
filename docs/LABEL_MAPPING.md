@@ -1,10 +1,14 @@
 # Uncertainty label mapping
 
-**Status: Approved by Damian on Dec 9, 2026 (11:54 AM EST).** The machine-readable copy is `data/label_mapping.jsonl`; `tools/apply_labels.py` writes it into `unc_label_pgi`, and the tests check every ledger measurement and record against it. The original label stays in `unc_label_source`. A blank mapped label means the row is left unmapped on purpose.
+**Status: Approved by Damian on Dec 9, 2026** (rows 1–31 at 11:54 AM EST; the `uncertainty at CL = 95%` label for row 20 and row 32 at 12:02 PM EST). The machine-readable copy is `data/label_mapping.jsonl`; `tools/apply_labels.py` writes it into `unc_label_pgi`, and the tests check every ledger measurement and record against it. The original label stays in `unc_label_source`. A blank mapped label means the row is left unmapped on purpose.
+
+## Allowed labels
+
+PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.py` UNCERTAINTY_KINDS), plus one toe-data-only label added by Damian on Dec 9, 2026: `uncertainty at CL = 95%`. The PGI repo is not changed.
 
 ## Approved decisions
 
-| row | scope | source label | applies to | mapped PGI label | decision |
+| row | scope | source label | applies to | mapped label | decision |
 |---|---|---|---|---|---|
 | 1 | measurement | exact | codata-2022 (value_exact_status=ok) | exact | approved as proposed |
 | 2 | measurement | exact | codata-2022 (value_exact_status=printed_truncated) | exact, printed truncated | approved as proposed |
@@ -25,7 +29,7 @@
 | 17 | measurement | 90pct | gw150914 | 90% credible interval | approved as proposed |
 | 18 | measurement | 90pct | carullo-2019 | 90% credible interval | approved as proposed |
 | 19 | measurement | 90pct | sk-proton-2020, sk-proton-2024, sk-proton-2026 (limit=True) | uncertainty at CL = 90% | limit: uncertainty at the stated CL; limit_kind kept |
-| 20 | measurement | 95pct | planck-2018, lee-2020 (limit=True) | (unmapped) | limit at 95% CL: Damian chose 'uncertainty at the stated CL', but PGI has no 95% CL label (only 'uncertainty at CL = 90%'), so it stays unmapped until a label is chosen; limit_kind kept |
+| 20 | measurement | 95pct | planck-2018, lee-2020 (limit=True) | uncertainty at CL = 95% | limit at 95% CL: Damian added the toe-data label 'uncertainty at CL = 95%' (not a PGI label; PGI is unchanged); limit_kind kept |
 | 21 | measurement | 95pct | planck-2018 (limit=False) | 95% interval | approved as proposed |
 | 22 | measurement | as_published | pdg-2024 | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
 | 23 | measurement | pdg_mc | pdg-2024-mc | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
@@ -38,8 +42,9 @@
 | 30 | fsot-coffee |  | all rows (unc_text_blank=True) | no uncertainty printed | no uncertainty printed only where the uncertainty text is also blank; otherwise unmapped |
 | 30 | fsot-coffee |  | all rows (unc_text_blank=False) | (unmapped) | no uncertainty printed only where the uncertainty text is also blank; otherwise unmapped |
 | 31 | fsot-coffee | +/- (type not stated) | all rows | uncertainty as printed, level not stated | approved as proposed |
+| 32 | record | 68% intervals as printed (minus, plus) | FSOT-2.1-Cpp | 68% interval | Cpp CPL (w0, w_a) file header wording; PGI's 68% interval covers asymmetric 68% intervals |
 
-Records imported from procedural-generated-intelligence already carry PGI labels, so their mapped label is the same label. Records from other repos (FSOT-2.1-Cpp, SolCascade) have labels this table does not cover and stay unmapped.
+Records imported from procedural-generated-intelligence already carry PGI labels, so their mapped label is the same label. Records with no label wording in their source (most FSOT-2.1-Cpp rows, whose files give sigma columns only; all SolCascade and FSOT-2.1-Lean rows) stay unmapped.
 
 ## Proposal as reviewed (unchanged text below)
 
