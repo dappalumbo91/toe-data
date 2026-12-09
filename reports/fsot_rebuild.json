@@ -1,0 +1,611 @@
+{
+ "title": "FSOT rebuild toward five data targets (report-only)",
+ "status": "proposal awaiting Damian's review",
+ "engine_sha256": "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170",
+ "sum_z2_baseline": 339.44239650435594,
+ "scored_leaves": 36,
+ "targets": [
+  {
+   "id": "one-baryon-density",
+   "target": 1,
+   "reason": "η is the baryon-to-photon number ratio, fixed by the physical baryon density through a standard definition (η = ω_b × PRyMordial's Omegabh2_to_eta0b). FSOT already has an h-free physical baryon density, the leaf |S_cosm|(1 − S_chem). So η, and through standard BBN D/H, Y_p and Li-7, follow from that one number instead of from separate forms.",
+   "omega_b_leaf": 0.022461621418647423,
+   "eta_from_leaf": 6.148833049405481e-10,
+   "eta_leaf": 6.139749535425553e-10,
+   "eta_leaf_over_from_leaf_minus_1": -0.001477274453045574,
+   "z_omega_b_vs_planck": 0.6108094576494824,
+   "omega_m_sum": 0.1436949740338379,
+   "bbn_primat": {
+    "cfg": {
+     "dN": 0.0007456832,
+     "tau": 878.4,
+     "wb": 0.02246162141864744
+    },
+    "eta0b": 6.148833049405486e-10,
+    "Omegabh2": 0.02246162141864744,
+    "Omegabh2_to_eta0b": 2.7374840554924405e-08,
+    "Neff": 3.045141104785468,
+    "YP_BBN": 0.24696434230745234,
+    "DH": 2.4329315727580335e-05,
+    "He3H": 1.0377147663421212e-05,
+    "Li7H": 5.50562474904879e-10,
+    "Yp": 0.7529756022000307,
+    "YLi7": 2.135722813879345e-11,
+    "YBe7": 3.93202882951447e-10,
+    "YLi6": 8.894058550066003e-15,
+    "Be7_share": 0.9484821921659885,
+    "Li6H": 1.1811881452837916e-14
+   },
+   "bbn_nacreii": {
+    "cfg": {
+     "dN": 0.0007456832,
+     "tau": 878.4,
+     "wb": 0.02246162141864744,
+     "nacre": true
+    },
+    "eta0b": 6.148833049405486e-10,
+    "Omegabh2": 0.02246162141864744,
+    "Omegabh2_to_eta0b": 2.7374840554924405e-08,
+    "Neff": 3.045141104785468,
+    "YP_BBN": 0.24687812319677044,
+    "DH": 2.4852495503322372e-05,
+    "He3H": 1.0803691459533954e-05,
+    "Li7H": 5.21042913241364e-10,
+    "Yp": 0.7530600613357971,
+    "YLi7": 2.314948924183011e-11,
+    "YBe7": 3.692271189622938e-10,
+    "YLi6": 9.154634043395336e-15,
+    "Be7_share": 0.9410018620942174,
+    "Li6H": 1.2156578888484157e-14
+   },
+   "score_primat": {
+    "leaves_moved": [
+     {
+      "leaf": "D_H|pdg_2026_recommended",
+      "measurement_id": 419,
+      "predicted": 2.4329315727580335e-05,
+      "z_before": 1.2649167566103645,
+      "z_after": -2.5885664566195374
+     },
+     {
+      "leaf": "Y_p|pdg_2026_recommended",
+      "measurement_id": 420,
+      "predicted": 0.24696434230745234,
+      "z_before": -0.07300051674767143,
+      "z_after": 0.6547807691507831
+     },
+     {
+      "leaf": "Li7_H|pdg_2026_recommended",
+      "measurement_id": 422,
+      "predicted": 5.50562474904879e-10,
+      "z_before": 16.188011096922796,
+      "z_after": 16.222498996195156
+     }
+    ],
+    "sum_z2_before": 339.44239650435594,
+    "sum_z2_after": 346.0842375911996,
+    "delta_sum_z2": 6.6418410868436695,
+    "inside_broken": []
+   },
+   "score_nacreii": {
+    "leaves_moved": [
+     {
+      "leaf": "D_H|pdg_2026_recommended",
+      "measurement_id": 419,
+      "predicted": 2.4852495503322372e-05,
+      "z_before": 1.2649167566103645,
+      "z_after": -0.7844982644056145
+     },
+     {
+      "leaf": "Y_p|pdg_2026_recommended",
+      "measurement_id": 420,
+      "predicted": 0.24687812319677044,
+      "z_before": -0.07300051674767143,
+      "z_after": 0.6260410655901475
+     },
+     {
+      "leaf": "Li7_H|pdg_2026_recommended",
+      "measurement_id": 422,
+      "predicted": 5.21042913241364e-10,
+      "z_before": 16.188011096922796,
+      "z_after": 15.04171652965456
+     }
+    ],
+    "sum_z2_before": 339.44239650435594,
+    "sum_z2_after": 303.0459508548051,
+    "delta_sum_z2": -36.396445649550856,
+    "inside_broken": []
+   },
+   "trials": 3,
+   "trials_note": "FSOT's three existing baryon routes (ω_b leaf, η leaf, D/H leaf); one chosen, no new form",
+   "look_elsewhere": {
+    "window": [
+     0.02222,
+     0.022520000000000002
+    ],
+    "family_size": 59280,
+    "hits": 28,
+    "random_constants": {
+     "P_at_least_one_hit": 1.0,
+     "mean_hits": 46.565,
+     "n_draws": 200
+    }
+   },
+   "prediction_out_of_sample": {
+    "He3_H": 1.0377147663421212e-05,
+    "Li6_H": 1.1811881452837916e-14,
+    "text": "³He/H = 1.04e-05 and ⁶Li/H = 1.2e-14 from the same ω_b (no ³He or ⁶Li row is scored)."
+   }
+  },
+  {
+   "id": "h0-two-class-fsot-dark-energy",
+   "target": 2,
+   "reason": "The CMB does not measure H0; it measures the acoustic angle θ*. Turning θ* into H0 needs a model of the expansion after recombination. Planck's 67.4 assumes ΛCDM (w = −1). FSOT already has its own dark energy: w0 = −P_new·π/G and w_a = −γeφ/π (engine), not built for H0. That dark energy is phantom (w < −1), so it was weaker in the past; with the same measured θ* and FSOT's h-free densities the true expansion rate today comes out higher than a ΛCDM reading of the same sky.",
+   "inputs": {
+    "omega_b": 0.022461621418647423,
+    "omega_c": 0.12058582009653819,
+    "N_eff": 3.045134203496527,
+    "w0": -1.0299812921372637,
+    "wa": -0.8081097715810811,
+    "theta_star_measured": 0.010411,
+    "T0": 2.7255
+   },
+   "h_lcdm_reading": 67.21384864300491,
+   "h_true_fsot_dark_energy": 73.87565196305515,
+   "gap": 6.661803320050231,
+   "variants": {
+    "w0 only (wa = 0)": 68.09784960001706,
+    "Lean-freeze wa -1.020856": 75.25695767253639,
+    "FSOT θ* leaf P_base·φ − γ² instead of measured θ* (ΛCDM / FSOT dark energy)": [
+     67.00535599142313,
+     73.60530114918946
+    ]
+   },
+   "code_check_planck_densities_lcdm": 67.35085820406677,
+   "r_star": 144.21674512662716,
+   "z_star": 1089.8462093128132,
+   "Omega_m_lcdm_reading": 0.31807098287287294,
+   "Omega_L_lcdm_reading": 0.6818490398170887,
+   "Omega_m_true": 0.2632927648066538,
+   "score": {
+    "leaves_moved": [
+     {
+      "leaf": "H0|planck_2018_lcdm",
+      "measurement_id": 408,
+      "predicted": 67.21384864300491,
+      "z_before": 2.0092510441234563,
+      "z_after": -0.2706506611020203
+     },
+     {
+      "leaf": "H0|h0dn_2026_local",
+      "measurement_id": 409,
+      "predicted": 73.87565196305515,
+      "z_before": -6.240746217497943,
+      "z_after": 0.46376785562363954
+     },
+     {
+      "leaf": "Omega_m|ttteee_lowE_lensing",
+      "measurement_id": 405,
+      "predicted": 0.31807098287287294,
+      "z_before": 0.003998389726936905,
+      "z_after": 0.37958669491409835
+     },
+     {
+      "leaf": "Omega_L|ttteee_lowE_lensing",
+      "measurement_id": 407,
+      "predicted": 0.6818490398170887,
+      "z_before": -0.26903587187971495,
+      "z_after": -0.3905424908097686
+     }
+    ],
+    "sum_z2_before": 339.44239650435594,
+    "sum_z2_after": 296.97093900769977,
+    "delta_sum_z2": -42.47145749665617,
+    "inside_broken": []
+   },
+   "bao_desi_dr2_chi2": {
+    "planck_lcdm": 30.614965927347114,
+    "fsot_lcdm_h_cmb": 37.6104657751899,
+    "fsot_h0_leaf_lcdm": 12.810940871961643,
+    "fsot_cpl_engine": 58.352818953040675,
+    "fsot_w0_only": 30.38944602678963
+   },
+   "bao_points": 13,
+   "sn_pantheon_plus": {
+    "n_sn": 1580,
+    "cuts": "zHD > 0.01, IS_CALIBRATOR == 0",
+    "models": {
+     "planck_lcdm": {
+      "chi2": 1387.3239318020642,
+      "M_offset": -19.440441373393842,
+      "Omega_m": 0.3151996183558361,
+      "h": 0.6736,
+      "w0": -1.0,
+      "wa": 0.0
+     },
+     "fsot_lcdm_h_cmb": {
+      "chi2": 1387.0407824516296,
+      "M_offset": -19.444220634277087,
+      "Omega_m": 0.3180699484887609,
+      "h": 0.67214,
+      "w0": -1.0,
+      "wa": 0.0
+     },
+     "fsot_h0_leaf_lcdm": {
+      "chi2": 1388.4723857156932,
+      "M_offset": -19.408507785858582,
+      "Omega_m": 0.30673170322567544,
+      "h": 0.68445,
+      "w0": -1.0,
+      "wa": 0.0
+     },
+     "fsot_cpl_engine": {
+      "chi2": 1444.581287857145,
+      "M_offset": -19.27482383030528,
+      "Omega_m": 0.2632906135726962,
+      "h": 0.73876,
+      "w0": -1.0299812921372637,
+      "wa": -0.8081097715810811
+     },
+     "fsot_w0_only": {
+      "chi2": 1390.276984103024,
+      "M_offset": -19.423320665937567,
+      "Omega_m": 0.30986563016261953,
+      "h": 0.68098,
+      "w0": -1.0299812921372637,
+      "wa": 0.0
+     }
+    },
+    "lcdm_scan_best": {
+     "chi2": 1386.4021987318993,
+     "Omega_m": 0.33201574821619856
+    }
+   },
+   "trials": 4,
+   "trials_note": "ΛCDM reading; w0 only; w0 + engine w_a; w0 + Lean-freeze w_a (plus the earlier fsot_refine routes)",
+   "look_elsewhere": {
+    "pairs_drawn": 300,
+    "w0_pool": 4952,
+    "wa_pool": 43602,
+    "window": [
+     72.69,
+     74.31
+    ],
+    "fraction_hitting_local_H0": 0.043333333333333335,
+    "fraction_hitting_local_H0_and_BAO_no_worse_than_planck": 0.0
+   }
+  },
+  {
+   "id": "li7-be7-destruction",
+   "target": 3,
+   "reason": "94.8% of primordial mass-7 is made as ⁷Be, so lowering Li-7 means destroying ⁷Be before it decays. Neutron capture ⁷Be(n,p)⁷Li followed by ⁷Li(p,α) does that after deuterium has frozen out, so D/H barely moves. FSOT has no nuclear-rate structure that sets this rate, so the needed factor is a requirement, not a derivation.",
+   "grid": {
+    "wb_leaf": {
+     "DH": 2.4329315727580335e-05,
+     "YP_BBN": 0.24696434230745234,
+     "He3H": 1.0377147663421212e-05,
+     "Li7H": 5.50562474904879e-10
+    },
+    "wb_leaf_nacreii": {
+     "DH": 2.4852495503322372e-05,
+     "YP_BBN": 0.24687812319677044,
+     "He3H": 1.0803691459533954e-05,
+     "Li7H": 5.21042913241364e-10
+    },
+    "eta_leaf": {
+     "DH": 2.4353376125719148e-05,
+     "YP_BBN": 0.24695057954736674,
+     "He3H": 1.0381082873529214e-05,
+     "Li7H": 5.4970027742307e-10
+    },
+    "Be7nLi7p_x2": {
+     "DH": 2.432876793299253e-05,
+     "YP_BBN": 0.24695062359631478,
+     "He3H": 1.037899551210168e-05,
+     "Li7H": 3.2449541703393385e-10
+    },
+    "Be7nLi7p_x3": {
+     "DH": 2.4347703546091545e-05,
+     "YP_BBN": 0.24695059366694908,
+     "He3H": 1.0381798079230178e-05,
+     "Li7H": 2.2514027009542784e-10
+    },
+    "Be7nLi7p_x4": {
+     "DH": 2.4372771157515835e-05,
+     "YP_BBN": 0.24695055109743058,
+     "He3H": 1.0382529868128417e-05,
+     "Li7H": 1.701978187035232e-10
+    },
+    "Be7nLi7p_x6": {
+     "DH": 2.4340977067763598e-05,
+     "YP_BBN": 0.2469505945906202,
+     "He3H": 1.0380892007532992e-05,
+     "Li7H": 1.1276358687962558e-10
+    },
+    "Be7nLi7p_x10": {
+     "DH": 2.4379493551435366e-05,
+     "YP_BBN": 0.24695053064255662,
+     "He3H": 1.0383747385153266e-05,
+     "Li7H": 6.698171292838081e-11
+    },
+    "Be7daap_x10": {
+     "DH": 2.4358086351362644e-05,
+     "YP_BBN": 0.2469505722426772,
+     "He3H": 1.0381250697602534e-05,
+     "Li7H": 5.140904939108457e-10
+    },
+    "Be7naa_x10": {
+     "DH": 2.435346457103108e-05,
+     "YP_BBN": 0.24695057936662107,
+     "He3H": 1.038109132762986e-05,
+     "Li7H": 5.455618827195641e-10
+    },
+    "Be7daap_x100": {
+     "DH": 2.4380101110847787e-05,
+     "YP_BBN": 0.24695053427049865,
+     "He3H": 1.0384152794945481e-05,
+     "Li7H": 3.212735920602768e-10
+    },
+    "Be7naa_x100": {
+     "DH": 2.4367454434716002e-05,
+     "YP_BBN": 0.24695055654003384,
+     "He3H": 1.0382046503730123e-05,
+     "Li7H": 5.076807203505545e-10
+    },
+    "Be7daap_x300": {
+     "DH": 2.4365986745821433e-05,
+     "YP_BBN": 0.24695056433758886,
+     "He3H": 1.0382741697828417e-05,
+     "Li7H": 1.910154141984273e-10
+    },
+    "Be7naa_x300": {
+     "DH": 2.432166085303381e-05,
+     "YP_BBN": 0.2469506307806665,
+     "He3H": 1.0380122001204221e-05,
+     "Li7H": 4.419426230029701e-10
+    },
+    "Be7daap_x1000": {
+     "DH": 2.4339529466039376e-05,
+     "YP_BBN": 0.24695060167751032,
+     "He3H": 1.0377699018425902e-05,
+     "Li7H": 9.374189207602666e-11
+    },
+    "Be7naa_x1000": {
+     "DH": 2.4346079120250218e-05,
+     "YP_BBN": 0.24695059363890778,
+     "He3H": 1.0379621817596196e-05,
+     "Li7H": 3.078587280133979e-10
+    },
+    "He3aBe7g_x0.5": {
+     "DH": 2.4327303173836346e-05,
+     "YP_BBN": 0.24695062436317844,
+     "He3H": 1.0377203458821543e-05,
+     "Li7H": 2.8255926245656074e-10
+    },
+    "He3aBe7g_x0.3": {
+     "DH": 2.4362301165846027e-05,
+     "YP_BBN": 0.24695056597458215,
+     "He3H": 1.0381760726309072e-05,
+     "Li7H": 1.7450427626038204e-10
+    },
+    "He3aBe7g_x0.25": {
+     "DH": 2.4376868885844806e-05,
+     "YP_BBN": 0.2469505339740726,
+     "He3H": 1.0383882706669008e-05,
+     "Li7H": 1.4745352861599234e-10
+    }
+   },
+   "Be7nLi7p_factor_needed": 4.68379081203126,
+   "Be7nLi7p_factor_1sigma": [
+    4.0045843848963765,
+    5.643465775129491
+   ],
+   "DH_spread_over_Be7nLi7p_runs": [
+    2.432876793299253e-05,
+    2.4379493551435366e-05
+   ],
+   "score_if_factor_applied": {
+    "leaves_moved": [
+     {
+      "leaf": "Li7_H|pdg_2026_recommended",
+      "measurement_id": 422,
+      "predicted": 1.45e-10,
+      "z_before": 16.188011096922796,
+      "z_after": 0.0
+     },
+     {
+      "leaf": "D_H|pdg_2026_recommended",
+      "measurement_id": 419,
+      "predicted": 2.4353376125719148e-05,
+      "z_before": 1.2649167566103645,
+      "z_after": -2.505599566485698
+     }
+    ],
+    "sum_z2_before": 339.44239650435594,
+    "sum_z2_after": 82.06870801667998,
+    "delta_sum_z2": -257.37368848767596,
+    "inside_broken": []
+   },
+   "trials": 16,
+   "trials_note": "rate multipliers on ⁷Be(n,p), ⁷Be(d,p)2α, ⁷Be(n,α), ³He(α,γ)",
+   "look_elsewhere": {
+    "window": [
+     4.0045843848963765,
+     5.643465775129491
+    ],
+    "family_size": 59280,
+    "hits": 2249,
+    "random_constants": {
+     "P_at_least_one_hit": 1.0,
+     "mean_hits": 1849.36,
+     "n_draws": 200
+    }
+   },
+   "prediction_out_of_sample": "If primordial ⁷Be is destroyed (not stars depleting Li), interstellar Li in very metal-poor gas sits at the plateau, A(Li) ≈ 2.2 (Molaro et al. 2024 report this for one SMC sightline), not at 2.74. The lab ⁷Be(n,p) rate (n_TOF, Damone et al. 2018) already excludes a factor ≈ 4.7 for the nuclear reaction itself."
+  },
+  {
+   "id": "ckm-exactly-unitary",
+   "target": 4,
+   "reason": "FSOT builds the whole CKM matrix from four seeds (λ, A, ρ̄, η̄). Any 3×3 matrix built that way in PDG's exact parametrisation is unitary to all orders, so FSOT implies an exactly unitary first row (no fourth generation, no leak).",
+   "row1_sum_exact": 0.9999999999999999,
+   "Vud": 0.974317401731479,
+   "Vus": 0.22514796352872746,
+   "Vub": 0.0037410161836790214,
+   "score": {
+    "leaves_moved": [
+     {
+      "leaf": "Vud|pdg_2026_magnitude",
+      "measurement_id": 356,
+      "predicted": 0.974317401731479,
+      "z_before": 2.044436523468418,
+      "z_after": 2.02313041087164
+     },
+     {
+      "leaf": "Vus|pdg_2026_magnitude",
+      "measurement_id": 357,
+      "predicted": 0.22514796352872746,
+      "z_before": 0.9876929892813571,
+      "z_after": 0.9858394455617034
+     }
+    ],
+    "sum_z2_before": 339.44239650435594,
+    "sum_z2_after": 339.3520744366078,
+    "delta_sum_z2": -0.09032206774816132,
+    "inside_broken": []
+   },
+   "Vus_over_Vud": 0.23108276946363937,
+   "Vus_over_Vud_measured": {
+    "value": 0.23108,
+    "unc": 0.00051,
+    "source": "pdg2026-vud-vus eq. (67.17)"
+   },
+   "z_Vus_over_Vud": 0.005430320861495493,
+   "floor_any_unitary_row": 5.0171338143204816,
+   "trials": 1,
+   "trials_note": "no new form; the seeds are the engine's",
+   "prediction_out_of_sample": "PIONEER pion β decay and new neutron-decay data must give |V_ud| = 0.97432 (unitary); the superallowed nuclear extraction (0.97367) must move up. PDG 2026 notes that unitarity points to τn near 878.5 s."
+  },
+  {
+   "id": "normal-ordering",
+   "target": 5,
+   "reason": "FSOT's adopted atmospheric reading Δm²31 = Δm²32 + Δm²21 (both FSOT splittings positive, approved Dec 9) is the normal-ordering definition, and the engine's own mass ratio m3/m2 is written for the normal hierarchy. FSOT has no negative splitting and no formula for the lightest mass, so the spectrum is m1 < m2 < m3.",
+   "nufit_eval": {
+    "fsot_point": {
+     "sin2_23": 0.546946,
+     "dm2_NO_31_e3": 2.519306,
+     "dm2_IO_32_e3": -2.44406,
+     "delta_deg": -163.099
+    },
+    "tables": {
+     "NO": {
+      "dchi2_joint_T23_DMA_DCP_at_fsot": 1.2942636946632244,
+      "global_min_in_file": 0.0,
+      "dchi2_1d_T23_at_fsot": 0.8343900369999999,
+      "dchi2_1d_DCP_at_fsot": 0.5266627381399993,
+      "dchi2_1d_DMA_at_fsot": 0.05886302863199778
+     },
+     "IO": {
+      "dchi2_joint_T23_DMA_DCP_at_fsot": 19.040767487208637,
+      "global_min_in_file": 5.908214,
+      "dchi2_1d_T23_at_fsot": 5.9934651884,
+      "dchi2_1d_DCP_at_fsot": 16.585834113999997,
+      "dchi2_1d_DMA_at_fsot": 9.535058423999992
+     }
+    }
+   },
+   "dchi2_IO_minus_NO_at_fsot": 17.74650379254541,
+   "sum_m_nu_if_m1_zero": 0.058867177914168026,
+   "trials": 2,
+   "trials_note": "two orderings",
+   "look_elsewhere_theta23": {
+    "window": [
+     0.46,
+     0.555
+    ],
+    "family_size": 59280,
+    "hits": 1497,
+    "random_constants": {
+     "P_at_least_one_hit": 1.0,
+     "mean_hits": 1095.015,
+     "n_draws": 200
+    }
+   },
+   "theta23_NO_1d_dchi2_le_1_range": [
+    0.46,
+    0.555
+   ],
+   "prediction_out_of_sample": "JUNO: normal ordering. DUNE/Hyper-K: θ23 in the upper octant (sin²θ23 = 0.547) and δ_CP ≈ 197°. Σm_ν ≥ 0.059 eV (equal to it if m1 = 0)."
+  }
+ ],
+ "combined_1_2_4": {
+  "leaves_moved": [
+   {
+    "leaf": "H0|planck_2018_lcdm",
+    "measurement_id": 408,
+    "predicted": 67.21384864300491,
+    "z_before": 2.0092510441234563,
+    "z_after": -0.2706506611020203
+   },
+   {
+    "leaf": "H0|h0dn_2026_local",
+    "measurement_id": 409,
+    "predicted": 73.87565196305515,
+    "z_before": -6.240746217497943,
+    "z_after": 0.46376785562363954
+   },
+   {
+    "leaf": "Omega_m|ttteee_lowE_lensing",
+    "measurement_id": 405,
+    "predicted": 0.31807098287287294,
+    "z_before": 0.003998389726936905,
+    "z_after": 0.37958669491409835
+   },
+   {
+    "leaf": "Omega_L|ttteee_lowE_lensing",
+    "measurement_id": 407,
+    "predicted": 0.6818490398170887,
+    "z_before": -0.26903587187971495,
+    "z_after": -0.3905424908097686
+   },
+   {
+    "leaf": "D_H|pdg_2026_recommended",
+    "measurement_id": 419,
+    "predicted": 2.4329315727580335e-05,
+    "z_before": 1.2649167566103645,
+    "z_after": -2.5885664566195374
+   },
+   {
+    "leaf": "Y_p|pdg_2026_recommended",
+    "measurement_id": 420,
+    "predicted": 0.24696434230745234,
+    "z_before": -0.07300051674767143,
+    "z_after": 0.6547807691507831
+   },
+   {
+    "leaf": "Li7_H|pdg_2026_recommended",
+    "measurement_id": 422,
+    "predicted": 5.50562474904879e-10,
+    "z_before": 16.188011096922796,
+    "z_after": 16.222498996195156
+   },
+   {
+    "leaf": "Vud|pdg_2026_magnitude",
+    "measurement_id": 356,
+    "predicted": 0.974317401731479,
+    "z_before": 2.044436523468418,
+    "z_after": 2.02313041087164
+   },
+   {
+    "leaf": "Vus|pdg_2026_magnitude",
+    "measurement_id": 357,
+    "predicted": 0.22514796352872746,
+    "z_before": 0.9876929892813571,
+    "z_after": 0.9858394455617034
+   }
+  ],
+  "sum_z2_before": 339.44239650435594,
+  "sum_z2_after": 303.52245802679533,
+  "delta_sum_z2": -35.919938477560606,
+  "inside_broken": []
+ }
+}

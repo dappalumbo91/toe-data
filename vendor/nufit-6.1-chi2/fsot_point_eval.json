@@ -1,0 +1,24 @@
+{
+ "fsot_point": {
+  "sin2_23": 0.546946,
+  "dm2_NO_31_e3": 2.519306,
+  "dm2_IO_32_e3": -2.44406,
+  "delta_deg": -163.099
+ },
+ "tables": {
+  "NO": {
+   "dchi2_joint_T23_DMA_DCP_at_fsot": 1.2942636946632244,
+   "global_min_in_file": 0.0,
+   "dchi2_1d_T23_at_fsot": 0.8343900369999999,
+   "dchi2_1d_DCP_at_fsot": 0.5266627381399993,
+   "dchi2_1d_DMA_at_fsot": 0.05886302863199778
+  },
+  "IO": {
+   "dchi2_joint_T23_DMA_DCP_at_fsot": 19.040767487208637,
+   "global_min_in_file": 5.908214,
+   "dchi2_1d_T23_at_fsot": 5.9934651884,
+   "dchi2_1d_DCP_at_fsot": 16.585834113999997,
+   "dchi2_1d_DMA_at_fsot": 9.535058423999992
+  }
+ }
+}
