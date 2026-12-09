@@ -1,0 +1,371 @@
+{
+ "title": "FRB tears and flaps as gravitational-wave ripples, and the sub-burst damping test (hypothesis test)",
+ "status": "HYPOTHESIS TEST / PROPOSAL awaiting Damian's review (report-only; nothing stored, engine/freezes/rules untouched)",
+ "engine_terms": {
+  "Poof": 0.1534822149,
+  "1-Poof": 0.8465177851,
+  "Suction": 0.1470339854,
+  "A_bleed": 1.046973631,
+  "engine_has_gw_term": false,
+  "note": "fsot_compute.py defines no gravitational-wave quantity, no FRB energy fraction and no radiation efficiency; its FRB content is the orifice/outgassing panel (e·Poof threshold on width_ms × fluence). So the GW energy fraction ε = E_GW/E_radio is FREE."
+ },
+ "data": {
+  "file": "vendor/chime-frb/chimefrbcat2_subset.csv.gz",
+  "sha256": "6917b07bd48ebb7c8854d24f54609b6c6330bdbc53e79aa3e4eb4cee17d10b4c"
+ },
+ "energy_column_check": {
+  "multi_component_events_all_rows": 340,
+  "events_where_fluence_differs_between_sub_rows": 0
+ },
+ "damping": {
+  "repeater": {
+   "width_fitb (intrinsic sub-burst width)": {
+    "n_events": 165,
+    "n_pairs": 274,
+    "median_ratio": 0.992105171,
+    "ratio_95ci_cluster_bootstrap": [
+     0.9122931431,
+     1.080897866
+    ],
+    "iqr_ratio": [
+     0.5633872876,
+     1.693698792
+    ],
+    "frac_decreasing": 0.5072992701,
+    "sign_test_p": 0.8562239141,
+    "targets_inside_ci": [
+     "1 (no change)"
+    ],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 70,
+     "within_event_var": 1.832014061,
+     "total_var": 1.302196839,
+     "within_over_total": 1.406864159,
+     "p_one_sided_fixed_ratio": 1.0
+    }
+   },
+   "peak frequency": {
+    "n_events": 165,
+    "n_pairs": 274,
+    "median_ratio": 0.9416232798,
+    "ratio_95ci_cluster_bootstrap": [
+     0.9324340013,
+     0.9521997772
+    ],
+    "iqr_ratio": [
+     0.9025565474,
+     0.9729368905
+    ],
+    "frac_decreasing": 0.8455882353,
+    "sign_test_p": 1.449172993e-32,
+    "targets_inside_ci": [],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 70,
+     "within_event_var": 0.009897360688,
+     "total_var": 0.009141253931,
+     "within_over_total": 1.082713681,
+     "p_one_sided_fixed_ratio": 0.8055972014
+    }
+   },
+   "gap between sub-bursts": {
+    "n_events": 66,
+    "n_pairs": 101,
+    "median_ratio": 0.9830589358,
+    "ratio_95ci_cluster_bootstrap": [
+     0.8792761184,
+     1.175816458
+    ],
+    "iqr_ratio": [
+     0.6289004697,
+     2.054664915
+    ],
+    "frac_decreasing": 0.5148514851,
+    "sign_test_p": 0.8423820985,
+    "targets_inside_ci": [
+     "1 (no change)"
+    ],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 22,
+     "within_event_var": 2.607915766,
+     "total_var": 1.724926457,
+     "within_over_total": 1.511899685,
+     "p_one_sided_fixed_ratio": 1.0
+    }
+   }
+  },
+  "nonrepeater": {
+   "width_fitb (intrinsic sub-burst width)": {
+    "n_events": 138,
+    "n_pairs": 185,
+    "median_ratio": 1.436363191,
+    "ratio_95ci_cluster_bootstrap": [
+     1.329022281,
+     1.757646213
+    ],
+    "iqr_ratio": [
+     0.6576727424,
+     2.870241721
+    ],
+    "frac_decreasing": 0.3891891892,
+    "sign_test_p": 0.003165809258,
+    "targets_inside_ci": [],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 31,
+     "within_event_var": 3.586286645,
+     "total_var": 2.999235017,
+     "within_over_total": 1.195733787,
+     "p_one_sided_fixed_ratio": 0.9445277361
+    }
+   },
+   "peak frequency": {
+    "n_events": 138,
+    "n_pairs": 185,
+    "median_ratio": 0.977045782,
+    "ratio_95ci_cluster_bootstrap": [
+     0.9683015168,
+     0.9937137704
+    ],
+    "iqr_ratio": [
+     0.9237334645,
+     1.028487297
+    ],
+    "frac_decreasing": 0.6464088398,
+    "sign_test_p": 9.995331947e-05,
+    "targets_inside_ci": [],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 31,
+     "within_event_var": 0.02441515391,
+     "total_var": 0.0175127924,
+     "within_over_total": 1.394132549,
+     "p_one_sided_fixed_ratio": 0.9990004998
+    }
+   },
+   "gap between sub-bursts": {
+    "n_events": 31,
+    "n_pairs": 46,
+    "median_ratio": 1.047015091,
+    "ratio_95ci_cluster_bootstrap": [
+     0.8799764482,
+     1.321555738
+    ],
+    "iqr_ratio": [
+     0.7544884346,
+     1.536427415
+    ],
+    "frac_decreasing": 0.5,
+    "sign_test_p": 1.0,
+    "targets_inside_ci": [
+     "1 (no change)"
+    ],
+    "fixed_ratio_test": {
+     "n_events_with_2plus_ratios": 7,
+     "within_event_var": 1.011220695,
+     "total_var": 1.019334393,
+     "within_over_total": 0.9920401999,
+     "p_one_sided_fixed_ratio": 0.4592703648
+    }
+   }
+  }
+ },
+ "gw": {
+  "per_class": {
+   "repeater": {
+    "n_events_with_distance": 516,
+    "n_dropped_no_positive_distance": 297,
+    "median_DL_Mpc": 1070.340387,
+    "p10_DL_Mpc": 284.4976745,
+    "median_E_radio_erg": 6.234512864e+38,
+    "median_E_radio_nearest10pct_erg": 2.988220784e+35,
+    "median_DL_nearest10pct_Mpc": 23.15533333,
+    "median_boxcar_width_ms": 8.847358637,
+    "f_tear_Hz_1_over_width": 113.0280845,
+    "median_sub_separation_ms": 8.611148223,
+    "f_flap_Hz_1_over_separation": 116.1285318
+   },
+   "nonrepeater": {
+    "n_events_with_distance": 2902,
+    "n_dropped_no_positive_distance": 40,
+    "median_DL_Mpc": 2871.836256,
+    "p10_DL_Mpc": 672.2231734,
+    "median_E_radio_erg": 5.529480977e+39,
+    "median_E_radio_nearest10pct_erg": 9.758307375e+37,
+    "median_DL_nearest10pct_Mpc": 371.6438861,
+    "median_boxcar_width_ms": 3.932159394,
+    "f_tear_Hz_1_over_width": 254.3131902,
+    "median_sub_separation_ms": 5.574803799,
+    "f_flap_Hz_1_over_separation": 179.3785102
+   }
+  },
+  "flap_Q_readings": {
+   "r = Poof": 1.676257584,
+   "r = 1 - Poof": 18.85437501
+  },
+  "detectability_O4a_allsky": {
+   "tear (non-repeater)": {
+    "o4a_row": [
+     "SG",
+     235.0,
+     9,
+     6e-23
+    ],
+    "class_median": {
+     "D_L_Mpc": 2871.836256,
+     "E_GW_needed_erg": 2.488139843e+55,
+     "E_GW_needed_Msun_c2": 13.92240736,
+     "E_radio_erg": 5.529480977e+39,
+     "epsilon_needed_E_GW_over_E_radio": 4499771052000000.0
+    },
+    "nearest_10pct": {
+     "D_L_Mpc": 371.6438861,
+     "E_GW_needed_erg": 4.166864929e+53,
+     "E_GW_needed_Msun_c2": 0.2331572766,
+     "E_radio_erg": 9.758307375e+37,
+     "epsilon_needed_E_GW_over_E_radio": 4270069357000000.0
+    }
+   },
+   "flap (repeater), r = Poof": {
+    "o4a_row": [
+     "SG",
+     70.0,
+     3,
+     1.4e-22
+    ],
+    "class_median": {
+     "D_L_Mpc": 1070.340387,
+     "E_GW_needed_erg": 1.669602896e+54,
+     "E_GW_needed_Msun_c2": 0.9342277008,
+     "E_radio_erg": 6.234512864e+38,
+     "epsilon_needed_E_GW_over_E_radio": 2678000563000000.0
+    },
+    "nearest_10pct": {
+     "D_L_Mpc": 23.15533333,
+     "E_GW_needed_erg": 7.813964574e+50,
+     "E_GW_needed_Msun_c2": 0.000437231043,
+     "E_radio_erg": 2.988220784e+35,
+     "epsilon_needed_E_GW_over_E_radio": 2614922102000000.0
+    }
+   },
+   "flap (repeater), r = 1 - Poof": {
+    "o4a_row": [
+     "SG",
+     235.0,
+     9,
+     6e-23
+    ],
+    "class_median": {
+     "D_L_Mpc": 1070.340387,
+     "E_GW_needed_erg": 3.456203163e+54,
+     "E_GW_needed_Msun_c2": 1.933921378,
+     "E_radio_erg": 6.234512864e+38,
+     "epsilon_needed_E_GW_over_E_radio": 5543661933000000.0
+    },
+    "nearest_10pct": {
+     "D_L_Mpc": 23.15533333,
+     "E_GW_needed_erg": 1.617549247e+51,
+     "E_GW_needed_Msun_c2": 0.0009051010378,
+     "E_radio_erg": 2.988220784e+35,
+     "epsilon_needed_E_GW_over_E_radio": 5413084789000000.0
+    }
+   }
+  },
+  "m81_repeater_energy_needed": {
+   "D_L_Mpc": 3.6,
+   "f0_Hz": 235.0,
+   "hrss50_O4a": 6e-23,
+   "E_GW_needed_erg": 3.909853088e+49
+  },
+  "frb20190425a": {
+   "z_from_DM": null,
+   "D_L_Mpc_from_DM": null,
+   "E_radio_at_DM_distance_erg": null,
+   "E_radio_at_12.6Mpc_erg": 2.531400229e+36,
+   "fluence_Jyms": 33.26814469,
+   "bandwidth_MHz": 399.9755859,
+   "O3a_70Hz_limit_over_E_radio": 98759570760000.0
+  },
+  "distance_host_sensitivity": {
+   "host0=0": {
+    "median_DL_nonrepeater_Mpc": 3136.273177
+   },
+   "host0=150": {
+    "median_DL_nonrepeater_Mpc": 2721.436038
+   }
+  },
+  "o3a_printed_limits_erg": {
+   "FRB 20190425A SG-A 70 Hz (D_L ≥ 12.6 Mpc)": 2.5e+50,
+   "FRB 20190425A SG-H 1995 Hz": 7.9e+54,
+   "FRB 20190425A WNB (low end)": 4.8e+50,
+   "FRB 20190531B DS2P (low end)": 5.8e+54,
+   "repeater FRB 20190825A SG 1600 Hz (148.1 Mpc)": 5.83e+55
+  },
+  "assumptions": {
+   "cosmology": "flat ΛCDM, Planck 2018 H0 67.4, Ω_m 0.315, Ω_b h² 0.0224",
+   "f_d": 0.844,
+   "electrons_per_baryon": 0.875,
+   "DM_halo": 50.0,
+   "DM_host_rest_frame": 50.0,
+   "radio_energy": "E = 4π D_L² F Δν / (1+z), Δν = event bandwidth, no k-correction, isotropic",
+   "tear_frequency": "f ≈ 1/(boxcar width): order-of-magnitude band, not derived from FSOT",
+   "flap_frequency": "f ≈ 1/(sub-burst separation): period = spacing of the flaps, not derived from FSOT"
+  }
+ },
+ "sources": {
+  "lvk-o3a-frb": {
+   "cite": "LIGO, Virgo and KAGRA Collaborations (R. Abbott et al.), 'Search for Gravitational Waves Associated with Fast Radio Bursts Detected by CHIME/FRB During the LIGO-Virgo Observing Run O3a', ApJ 955, 155 (2023), arXiv:2203.12038",
+   "url": "https://arxiv.org/abs/2203.12038",
+   "printed": "Abstract: 'Triggers from 22 FRBs were analyzed with a search that targets compact binary coalescences ... A targeted search for generic gravitational-wave transients was conducted on 40 FRBs. We find no significant evidence ... values of order 10^51-10^57 erg ... central gravitational wave frequencies in the range 70-3560 Hz.' Sec. 5.5: 'For SG models, the most constraining estimate was 2.5 × 10^50 erg for the 70 Hz SG-A model and for the highest frequency model considered, SG-H at 1995 Hz, the upper limit was 7.9 × 10^54 erg. These values were obtained for the closest inferred burst in the sample, FRB 20190425A. The same burst yielded upper limit values in the range 4.8 − 470 × 10^50 erg for the WNB model. The DS2P model gave the best constraints, 5.8 − 6.4 × 10^54 erg, for FRB 20190531B.' Repeaters: 'A subset of 11 of the FRBs ... have been' repeaters (FRB 20180916B 7 events, FRB 20180814A 2, FRB 20190303A 2); 'The SG injection centered at 1600 Hz ... recovered 90% of the time at hrss = 2.62 × 10^−22. The distance to this event is 148.1 Mpc to 149.9 Mpc. This corresponds to an energy upper limit range of 5.83 × 10^55 erg to 5.98 × 10^55 erg' (FRB 20190825A). Eq. (5): E_GW = (2π²c³/5G) D_L² f0² h_rss² (Sutton 2013). FRB 20190425A distance: 'median distance of 133 Mpc and a range [13–386] Mpc at 90% confidence'; Table 4 lower bound 12.6 Mpc. FRB 20200120E (M81, 3.6 Mpc): only H1 data, RAVEN coincidence search only, no significant coincidence. 'No event can be fully excluded from any of the models we have considered'."
+  },
+  "lvk-o3-magnetar": {
+   "cite": "LIGO, Virgo and KAGRA Collaborations (R. Abbott et al.), 'Search for gravitational-wave transients associated with magnetar bursts in Advanced LIGO and Advanced Virgo data from the third observing run', arXiv:2210.10931 (ApJ 2024)",
+   "url": "https://arxiv.org/abs/2210.10931",
+   "printed": "'upper bounds on the root-sum-square of the integrated gravitational-wave strain that reach 2.2 × 10^-23 /√Hz at 100 Hz for the short-duration search ... upper bounds on the emitted gravitational-wave energy of 3.2 × 10^43 erg ... for SGR 1935+2154 ... The lowest of these ratios [E_GW/E_EM] is 3 × 10^3.' (X-ray/gamma bursts of the FRB 200428 magnetar during O3; FRB 200428 itself, 28 Apr 2020, is after O3 ended.)"
+  },
+  "lvk-o4a-allsky-burst": {
+   "cite": "LIGO, Virgo and KAGRA Collaborations, 'All-sky search for short gravitational-wave bursts in the first part of the fourth LIGO-Virgo-KAGRA observing run', LIGO-P2400601 (submitted to PRD Aug 2025); data files LIGO-P2500636",
+   "url": "https://dcc.ligo.org/LIGO-P2400601/public",
+   "data_url": "https://dcc.ligo.org/public/0203/P2500636/001/Table1_all_waveforms.csv",
+   "data_sha256": "c5aaed59eef736c5244e713bbd0ca57cc043e7bcabcb4a015ad10f6178b644c4",
+   "printed": "'we find improvements over previous searches by factors of 2 to 10 in terms of sensitivity to strain amplitude'. Table I h_rss50 (best pipeline, false-alarm rate 1/100 yr): SG f0=70 Hz Q=3 1.4e-22; SG 235 Hz Q=9 6e-23; SG 235 Hz Q=100 9e-23; SG 554 Hz Q=9 9e-23; SG 849 Hz Q=3 1.4e-22; SG 1304 Hz Q=9 1.7e-22; WNB 100 Hz 6e-23; WNB 250 Hz 6e-23; WNB 750 Hz 8e-23. All-sky (untriggered) values; an FRB-triggered search would be more sensitive."
+  },
+  "moroianu2023": {
+   "cite": "A. Moroianu et al., 'An assessment of the association between a fast radio burst and binary neutron star merger', Nature Astronomy 7, 579-589 (2023), doi:10.1038/s41550-023-01917-x",
+   "url": "https://www.nature.com/articles/s41550-023-01917-x",
+   "printed": "'The FRB is located within the gravitational wave sky localization area, occurred 2.5 h after the gravitational wave event ... The chance probability ... is estimated to be 0.0052 (2.8σ).'"
+  },
+  "bhardwaj2023-bns": {
+   "cite": "M. Bhardwaj, A. Palmese, I. Magaña Hernandez, V. D'Emilio et al., 'Challenges for Fast Radio Bursts as Multi-Messenger Sources from Binary Neutron Star Mergers', arXiv:2306.00948",
+   "url": "https://arxiv.org/abs/2306.00948",
+   "printed": "'the GW data strongly support a highly off-axis configuration, with a probability ... p(θv > 30°) to be ≈99.99% ... Hence, we conclude that GW190425 is not related to FRB20190425A.'"
+  },
+  "maganahernandez2024": {
+   "cite": "I. Magaña Hernandez, V. D'Emilio, S. Morisaki, M. Bhardwaj et al., 'On the association of GW190425 with its potential electromagnetic counterpart FRB 20190425A', arXiv:2404.02496 (LIGO-P2100449)",
+   "url": "https://arxiv.org/abs/2404.02496",
+   "printed": "'the odds for a coincident association are O(5) ... m_total = 3.42 (+0.34 −0.11) M⊙, leading to an increase on the probability of prompt collapse ... the association between GW190425 and FRB 20190425A is disfavoured'."
+  },
+  "smartt2023": {
+   "cite": "S. J. Smartt et al., 'GW190425: Pan-STARRS and ATLAS coverage of the skymap and limits on optical emission associated with FRB190425', arXiv:2309.11340",
+   "url": "https://arxiv.org/abs/2309.11340",
+   "printed": "'UGC 10667 at a distance of 141 +/- 10 Mpc ... magnetar enhanced kilonova emission is ruled out by optical upper limits. The lack of detected optical emission ... disfavours, but does not disprove, the FRB-GW link'."
+  },
+  "macquart2020": {
+   "cite": "J.-P. Macquart et al., 'A census of baryons in the Universe from localized fast radio bursts', Nature 581, 391 (2020), arXiv:2005.13161",
+   "url": "https://arxiv.org/abs/2005.13161",
+   "printed": "Mean cosmic DM-redshift relation <DM_cosmic>(z) used for distances (form only; the adopted f_d, halo and host values below are this module's stated assumptions)."
+  },
+  "chime-r3-period": {
+   "cite": "CHIME/FRB Collaboration, 'Periodic activity from a fast radio burst source', Nature 582, 351 (2020), arXiv:2001.10275",
+   "url": "https://arxiv.org/abs/2001.10275",
+   "printed": "FRB 20180916B activity period '16.35 ± 0.18 day'."
+  },
+  "lisa-l3": {
+   "cite": "P. Amaro-Seoane et al., 'Laser Interferometer Space Antenna' (LISA L3 mission proposal), arXiv:1702.00786",
+   "url": "https://arxiv.org/abs/1702.00786",
+   "printed": "LISA measurement band 0.1 mHz to 1 Hz."
+  },
+  "nanograv15": {
+   "cite": "G. Agazie et al. (NANOGrav), 'The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background', ApJL 951, L8 (2023), arXiv:2306.16213",
+   "url": "https://arxiv.org/abs/2306.16213",
+   "printed": "PTA band is nanohertz (lowest frequency 1/T for T ≈ 15 yr ≈ 2 nHz)."
+  }
+ }
+}
