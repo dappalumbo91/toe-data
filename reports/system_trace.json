@@ -1,0 +1,157 @@
+{
+ "head": "7d4d8dd",
+ "sources": {
+  "ledger_source_rows": 28,
+  "source_registry": 1750,
+  "reference_manifests": 12414
+ },
+ "records": {
+  "active": 5979,
+  "by_repo": {
+   "fsot-coffee": 3298,
+   "procedural-generated-intelligence": 2097,
+   "FSOT-2.1-Lean": 303,
+   "FSOT-2.1-Cpp": 173,
+   "SolCascade": 50,
+   "FSOT-FatBurn": 48,
+   "FSOT-Monte-Carlo-Intelligence": 10
+  },
+  "discarded_records": 31,
+  "replaced_ledger_prints": 30,
+  "replaced_pdg_particle_rows": 49
+ },
+ "links": {
+  "link_rows": 222,
+  "xref_classes": {
+   "agree, identical print": 42,
+   "agree, same central value": 79,
+   "agree, same value in different units": 1,
+   "single": 1,
+   "values differ": 23
+  },
+  "dangling_link_members": []
+ },
+ "ledger": {
+  "tables": {
+   "source": 28,
+   "domain": 5,
+   "criterion": 4,
+   "dial_step": 3,
+   "limit_check": 5,
+   "correspondence": 4,
+   "observable": 76,
+   "measurement": 5554,
+   "pdg_particle": 231,
+   "dataset": 13,
+   "checklist": 22,
+   "theory_run": 1,
+   "prediction": 32,
+   "sparc_galaxy": 175,
+   "sparc_point": 3391,
+   "sparc_baryon": 3391,
+   "pantheon_sn": 1701,
+   "pantheon_cov": 1,
+   "theory": 8,
+   "pathway": 27,
+   "solution": 83,
+   "constant_account": 355,
+   "particle_account": 231,
+   "closure_check": 17,
+   "paper": 19,
+   "theory_quote": 36,
+   "failure": 39,
+   "failure_paper": 34,
+   "hypothesis": 11,
+   "dial_target": 16,
+   "math_rule": 14,
+   "math_check": 90
+  },
+  "measurement_by_source": {
+   "sparc": 3391,
+   "pantheon": 1701,
+   "codata-2022": 355,
+   "nufit-6.0": 24,
+   "planck-2018": 17,
+   "desi-dr2": 13,
+   "pdg-ckm-2026": 9,
+   "pdg-2026": 8,
+   "pdg-2026-mc": 7,
+   "gw150914": 6,
+   "carullo-2019": 4,
+   "h0dn-2026": 3,
+   "muon-g2-2025": 3,
+   "llr-2026": 3,
+   "sk-proton-2020": 2,
+   "sk-proton-2024": 2,
+   "sk-proton-2026": 2,
+   "fixsen-2009": 1,
+   "lee-2020": 1,
+   "takamoto-2020": 1,
+   "bothwell-2022": 1
+  },
+  "dial_bars": 71,
+  "label_mapping_rows": 34,
+  "sources_without_rows": [
+   "cern-open",
+   "clocks",
+   "desi",
+   "eotwash",
+   "llr"
+  ],
+  "stale_text": []
+ },
+ "solutions": {
+  "solution": 83,
+  "failure": 39,
+  "closure_check": 17,
+  "math_check": 90
+ },
+ "rules_verify": {
+  "engine_present": true,
+  "ran_to_end": true,
+  "failures": [],
+  "error": null
+ },
+ "predictions": {
+  "ledger_prediction_rows": 32,
+  "v_score_bars": {
+   "inside": 31,
+   "outside": 1
+  },
+  "store": {
+   "main": 1268,
+   "bulk": 215842,
+   "compares_to": {
+    "no compares_to": 1132,
+    "record": 397,
+    "not a record (by design)": 31,
+    "reference manifest": 215550
+   }
+  }
+ },
+ "engine_replay": {
+  "engine_present": true,
+  "leaves": 34,
+  "notes_new": []
+ },
+ "ui": {
+  "server": "dashboard/server.py (http://127.0.0.1:8765/)",
+  "endpoints": [
+   "/api/health",
+   "/api/board",
+   "/api/galaxies",
+   "/api/shape",
+   "/api/audit",
+   "/api/galaxy"
+  ],
+  "audit_page": true
+ },
+ "issues": [
+  {
+   "stage": "predictions",
+   "severity": "info",
+   "what": "v_score D_H (pdg_2026_recommended) z=+1.265 is outside",
+   "fix": "kept stored and flagged outside (Damian, Dec 9, 2026; README says so)"
+  }
+ ]
+}
