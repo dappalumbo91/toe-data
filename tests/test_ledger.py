@@ -5,7 +5,7 @@ import unittest
 
 from tests.helpers import ROOT, built, connect
 from tools.parity import compare, tables
-from toedata import store
+from toedata import labels, store
 
 
 class Ledger(unittest.TestCase):
@@ -31,7 +31,7 @@ class Ledger(unittest.TestCase):
     def test_measurement_labels_kept_and_mapping_not_applied(self):
         for r in store.ledger_rows("measurement"):
             self.assertEqual(r["unc_label_source"], r["confidence"])
-            self.assertIsNone(r["unc_label_pgi"], "label mapping is not approved yet")
+            self.assertEqual(r["unc_label_pgi"], labels.ledger_label(r), r["id"])
 
     def test_disagreements_stay_side_by_side(self):
         conn = connect()

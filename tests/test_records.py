@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 from tests.helpers import ROOT, connect
-from toedata import store
+from toedata import labels, store
 from toedata.exact import as_text, parse_printed
 
 ROLES = {"measured", "definition", "bound", "measured_reference", "accepted_value", "catalog_row", "fit_coefficient",
@@ -27,7 +27,7 @@ class Records(unittest.TestCase):
                 self.assertEqual(r["origin"]["repo"], r["repo"])
                 self.assertEqual(path.parent.name, r["repo"])
                 self.assertIn(r["role"], ROLES)
-                self.assertIsNone(r["unc_label_pgi"], "label mapping is not approved yet")
+                self.assertEqual(r["unc_label_pgi"], labels.record_label(r), "approved label mapping")
                 self.assertTrue(r["source"], "every record names its source")
                 if r["role"] == "bound":
                     self.assertTrue(r["lower_text"] or r["upper_text"] or r["value_text"])
@@ -40,6 +40,16 @@ class Records(unittest.TestCase):
             if r["value_exact_status"] == "parse_mismatch":
                 continue
             self.assertEqual((r["value_exact"], r["value_exact_status"]), (as_text(value), status), r["id"])
+
+    def test_label_mapping_is_the_approved_table(self):
+        rows = labels.mapping()
+        self.assertTrue(all(r["approved"] == "Approved by Damian, Dec 9, 2026" for r in rows))
+        self.assertTrue(all(r["pgi_label"] is None or r["pgi_label"] in labels.PGI_LABELS for r in rows), "no invented labels")
+        self.assertEqual(sorted({r["row"] for r in rows}), list(range(1, 32)))
+        doc = (ROOT / "docs" / "LABEL_MAPPING.md").read_text(encoding="utf-8")
+        self.assertIn("Approved by Damian on Dec 9, 2026", doc)
+        for r in rows:
+            self.assertIn(f"| {r['row']} |", doc)
 
     def test_rules_are_documented_only(self):
         seen = set()

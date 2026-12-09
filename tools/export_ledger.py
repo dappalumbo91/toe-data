@@ -6,7 +6,7 @@ Every table in schema.sql is written row by row in rowid order. measurement is
 split by source_id. Each measurement also gets four fields that the old build
 did not have: value_exact (parsed from value_text), value_exact_status,
 unc_label_source (the ledger's own label, copied from confidence) and
-unc_label_pgi (left empty until the label mapping is approved).
+unc_label_pgi (left empty here; tools/apply_labels.py fills it from the approved mapping).
 """
 
 from __future__ import annotations

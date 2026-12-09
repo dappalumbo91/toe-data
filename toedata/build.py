@@ -71,6 +71,8 @@ def build(db_path: Path) -> sqlite3.Connection:
             out.append(row)
         out.sort(key=lambda x: x["id"])
         _insert(conn, table, out)
+    from . import labels
+    _insert(conn, "table_label", labels.table_labels())
     bad = conn.execute("PRAGMA foreign_key_check").fetchall()
     if bad:
         raise SystemExit(f"foreign key check failed: {[tuple(b) for b in bad[:5]]}")

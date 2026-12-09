@@ -1,0 +1,102 @@
+# Uncertainty label mapping
+
+**Status: Approved by Damian on Dec 9, 2026 (11:54 AM EST).** The machine-readable copy is `data/label_mapping.jsonl`; `tools/apply_labels.py` writes it into `unc_label_pgi`, and the tests check every ledger measurement and record against it. The original label stays in `unc_label_source`. A blank mapped label means the row is left unmapped on purpose.
+
+## Approved decisions
+
+| row | scope | source label | applies to | mapped PGI label | decision |
+|---|---|---|---|---|---|
+| 1 | measurement | exact | codata-2022 (value_exact_status=ok) | exact | approved as proposed |
+| 2 | measurement | exact | codata-2022 (value_exact_status=printed_truncated) | exact, printed truncated | approved as proposed |
+| 3 | measurement | 1sigma | codata-2022 | standard uncertainty | approved as proposed |
+| 4 | measurement | 1sigma | nufit-6.0 | 68% interval | approved as proposed |
+| 5 | measurement | 1sigma | desi-dr2 | standard uncertainty | approved as proposed |
+| 6 | measurement | 1sigma | pdg-2024 | standard uncertainty | approved as proposed |
+| 7 | measurement | 1sigma | pdg-ckm-2024 | standard uncertainty | approved as proposed |
+| 8 | measurement | 1sigma | planck-2018 | 68% interval | maps to 68% interval like the other Planck rows |
+| 9 | measurement | 1sigma | fixsen-2009 | uncertainty as printed, level not stated | approved as proposed |
+| 10 | measurement | 1sigma | muon-g2-2025 | uncertainty as printed, level not stated | approved as proposed |
+| 11 | measurement | 1sigma | takamoto-2020, bothwell-2022 | uncertainty as printed, level not stated | approved as proposed |
+| 12 | measurement | 1sigma | llr-2026 | standard uncertainty | standard uncertainty (Damian) |
+| 13 | measurement | 1sigma | sparc | (unmapped) | left unmapped: random error only, systematics excluded; source label kept |
+| 14 | measurement | 1sigma | pantheon | (unmapped) | left unmapped: covariance diagonal; source label kept |
+| 15 | measurement | 68pct | planck-2018 | 68% interval | approved as proposed |
+| 16 | measurement | 68pct | h0dn-2026 | standard uncertainty | standard uncertainty (Damian) |
+| 17 | measurement | 90pct | gw150914 | 90% credible interval | approved as proposed |
+| 18 | measurement | 90pct | carullo-2019 | 90% credible interval | approved as proposed |
+| 19 | measurement | 90pct | sk-proton-2020, sk-proton-2024, sk-proton-2026 (limit=True) | uncertainty at CL = 90% | limit: uncertainty at the stated CL; limit_kind kept |
+| 20 | measurement | 95pct | planck-2018, lee-2020 (limit=True) | (unmapped) | limit at 95% CL: Damian chose 'uncertainty at the stated CL', but PGI has no 95% CL label (only 'uncertainty at CL = 90%'), so it stays unmapped until a label is chosen; limit_kind kept |
+| 21 | measurement | 95pct | planck-2018 (limit=False) | 95% interval | approved as proposed |
+| 22 | measurement | as_published | pdg-2024 | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
+| 23 | measurement | pdg_mc | pdg-2024-mc | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
+| 24 | table | (none) | pdg_particle | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian); applies to the whole table, which has no label column |
+| 25 | fsot-coffee | SD | all rows | (unmapped) | left unmapped: sample spread |
+| 26 | fsot-coffee | SE | all rows | standard uncertainty | approved as proposed |
+| 27 | fsot-coffee | range | all rows | (unmapped) | left unmapped: range |
+| 28 | fsot-coffee | none | all rows (unc_text_blank=True) | no uncertainty printed | approved as proposed |
+| 29 | fsot-coffee | none | all rows (unc_text_blank=False) | (unmapped) | left unmapped: type none but uncertainty text present |
+| 30 | fsot-coffee |  | all rows (unc_text_blank=True) | no uncertainty printed | no uncertainty printed only where the uncertainty text is also blank; otherwise unmapped |
+| 30 | fsot-coffee |  | all rows (unc_text_blank=False) | (unmapped) | no uncertainty printed only where the uncertainty text is also blank; otherwise unmapped |
+| 31 | fsot-coffee | +/- (type not stated) | all rows | uncertainty as printed, level not stated | approved as proposed |
+
+Records imported from procedural-generated-intelligence already carry PGI labels, so their mapped label is the same label. Records from other repos (FSOT-2.1-Cpp, SolCascade) have labels this table does not cover and stay unmapped.
+
+## Proposal as reviewed (unchanged text below)
+
+
+Prepared 2026-12-09. Nothing below is applied. In toe-data every record keeps its source's original label in `unc_label_source`, and `unc_label_pgi` stays empty until you approve this table.
+
+Target vocabulary: the 22 labels in PGI `pgi/corpus/measured.py` `UNCERTAINTY_KINDS` (pgi-0.189). No new label is proposed. Where nothing fits cleanly, the row says **NO CLEAN MATCH** and stays unmapped until you rule.
+
+"PGI precedent" means the label PGI already uses for the same publication.
+
+## A. toe-data `measurement.confidence` (7 labels, 5,554 rows)
+
+toe-data does not define these labels in a glossary. The definitions below come from how `build_db.py` and `experiments.py` assign them, and from the stored `uncertainty_text`. The label `1sigma` covers sources that describe their errors in different ways, so the proposal goes one source at a time.
+
+| # | toe-data label | Source (rows) | What the source states | Proposed PGI label | Justification |
+|---|---|---|---|---|---|
+| 1 | `exact` | CODATA 2022, not truncated (19) | NIST allascii prints "(exact)" | `exact` | Same meaning; PGI precedent (Mohr: `exact`) |
+| 2 | `exact` | CODATA 2022, printed with "..." (62) | "(exact)", digits truncated with "..." | `exact, printed truncated` | PGI precedent for the same CODATA rows |
+| 3 | `1sigma` | CODATA 2022 (274) | NIST "Uncertainty" column, the CODATA standard uncertainty | `standard uncertainty` | PGI precedent (Mohr: 57 rows) |
+| 4 | `1sigma` | NuFIT 6.0 (24, asymmetric) | Table prints "bfp ±1σ" | `68% interval` | PGI precedent (NuFIT: 15 rows `68% interval`) |
+| 5 | `1sigma` | DESI DR2 Table IV (13) | ± errors on distance ratios | `standard uncertainty` | PGI precedent (DESI: 19 rows `standard uncertainty`; its 8 `68% interval` rows are w0/wa limits) |
+| 6 | `1sigma` | PDG 2024: D/H, Y_p, 7Li/H, τ_n, σ0_had (5) | PDG review ± errors | `standard uncertainty` | PGI precedent (PDG: 90 rows) |
+| 7 | `1sigma` | PDG CKM 2024 magnitudes (9) | ± errors, PDG CKM review | `standard uncertainty` | Same as row 6 |
+| 8 | `1sigma` | Planck 2018: A_φ, σ8 Ω_m^0.25 (2) | Planck prints 68% limits | `68% interval` | PGI precedent (Planck: 16 rows). **Review:** toe-data stored these 2 as `1sigma` but Planck's other rows as `68pct` |
+| 9 | `1sigma` | Fixsen 2009 T_CMB (1) | "2.72548 ± 0.00057 K", level not printed | `uncertainty as printed, level not stated` | PGI precedent (Fixsen) |
+| 10 | `1sigma` | Muon g-2 2025 experiment + SM (3) | Concise "(14.5)", "(148)", "(62)" notation | `uncertainty as printed, level not stated` | PGI precedent (Muon g-2: 2 rows) |
+| 11 | `1sigma` | Takamoto 2020 (1), Bothwell 2022 (1) | ± / concise, level not printed | `uncertainty as printed, level not stated` | PGI precedent for both |
+| 12 | `1sigma` | LLR 2026, Ke et al. (3) | "(0.900 ± 3.183) × 10^-14" | `uncertainty as printed, level not stated` | No PGI precedent. Conservative choice; switch to `standard uncertainty` if the paper states 1σ (not checked) |
+| 13 | `1sigma` | SPARC e_Vobs (3,391) | MRT Note (1): "Random error due to non-circular motions and/or kinematic asymmetries. It does not include systematic uncertainties due to inclination corrections." | `uncertainty as printed, level not stated` | **Partial match.** Level not stated, and the source says systematics are excluded. Keep the note verbatim |
+| 14 | `1sigma` | Pantheon+SH0ES `MU_SH0ES_ERR_DIAG` (1,701) | Column name: diagonal error of the distance modulus; full covariance in a separate file | **NO CLEAN MATCH** | Square root of the covariance diagonal, not the full uncertainty. Nearest is `uncertainty as printed, level not stated`. Your call |
+| 15 | `68pct` | Planck 2018 (11 symmetric, 1 asymmetric) | Planck "68% limits" | `68% interval` | PGI precedent |
+| 16 | `68pct` | H0DN 2026 (3) | ± errors on H0 | `68% interval` | Keeps toe-data's own reading. No PGI precedent. If the paper says "1σ", `standard uncertainty` is the alternative |
+| 17 | `90pct` | GW150914 parameters, Abbott 2016 (6) | "90% credible interval" (printed in uncertainty_text) | `90% credible interval` | PGI precedent (Abbott: 9 rows) |
+| 18 | `90pct` | Carullo 2019 ringdown (4) | 90% credible | `90% credible interval` | Same as row 17 |
+| 19 | `90pct` | Super-K proton-decay lower limits (6) | "90% CL lower limit" | **NO CLEAN MATCH (limit)** | These are bounds, not uncertainties. PGI stores bounds as `Bound` records with no uncertainty label. Proposal: no label, keep `limit_kind` + "90% CL" text. `uncertainty at CL = 90%` would be the label alternative |
+| 20 | `95pct` | Planck Σm_ν < 0.12 eV, r < 0.06 (2); Lee 2020 \|α\| < 1 (1) | "95% upper limit" / "95% CL" | **NO CLEAN MATCH (limit)** | As row 19 |
+| 21 | `95pct` | Planck Y_p 0.239 +0.024 −0.025 (95% CL) (1) | Asymmetric, 95% CL | `95% interval` | PGI precedent (Planck: 1 row `95% interval`) |
+| 22 | `as_published` | PDG 2024 MS-bar m_u, m_d, m_s at 2 GeV (3) | Asymmetric "+0.49 −0.26 MeV", printed as-is | `asymmetric, level not stated` | Keeps toe-data's deliberate "as published" choice. `asymmetric standard uncertainty` is the alternative (PGI uses it for 13 PDG rows) |
+| 23 | `pdg_mc` | PDG 2024 Monte Carlo mass/width table, c b t W Z H τ (7) | File header: "positive error", "negative error" columns | `asymmetric standard uncertainty` | Two-sided error columns. The file does not state a level, so `asymmetric, level not stated` is the stricter alternative. Your call |
+| 24 | (no label column) | `pdg_particle` table (231) | Same file and columns as row 23 | Same decision as row 23 | Table has no label today. The same ruling would be applied |
+
+## B. fsot-coffee `uncertainty_type` (ALL_MEASUREMENTS.csv, 3,324 rows)
+
+Definitions come from `03_green_bean_chemistry/README.md` and `sources/SOURCING_RULES.md` rule 6.
+
+| # | coffee label | Rows | Source definition | Proposed PGI label | Justification |
+|---|---|---|---|---|---|
+| 25 | `SD` | 488 | "standard deviation: typical scatter of individual samples" | **NO CLEAN MATCH** | An SD describes sample scatter, not the uncertainty of the reported value. No PGI label means "sample standard deviation". Nearest is `uncertainty as printed, level not stated`, which would hide that it is an SD. Your call |
+| 26 | `SE` | 7 | "standard error: how sure we are of the average" | `standard uncertainty` | A standard error of the mean is a standard uncertainty of the stated mean |
+| 27 | `range` | 367 (293 with text, 74 blank) | "lowest and highest seen"; ranges also appear as "a-b" in value | **NO CLEAN MATCH** | `PDG estimated range` is PDG-specific and `acceptance interval` means something else. A min-max range is not an uncertainty. Your call |
+| 28 | `none` (no text) | 2,121 | No uncertainty reported | `no uncertainty printed` | Same meaning |
+| 29 | `none` (uncertainty text present) | 21 | Inconsistent row: type `none` but the uncertainty cell has text | **FLAG** | Needs a row-by-row look before any label |
+| 30 | `` (blank type, blank uncertainty) | 275 | Not stated. Mostly sensory panel means (BL-*) | `no uncertainty printed` | Nothing printed. Flagged so you can confirm blank means "not printed" and not "not recorded" (coffee rule 3: blank is never zero) |
+| 31 | `+/- (type not stated)` | 45 | "±" printed, type not stated | `uncertainty as printed, level not stated` | Direct match |
+
+## Summary of what needs a ruling
+
+- **Clean, precedent-backed:** rows 1-11, 15, 17-18, 21, 26, 28, 31.
+- **Proposed, but an alternative exists:** rows 12, 16, 22, 23/24, 30.
+- **No clean match (left unmapped until you decide):** 13 (SPARC, partial), 14 (Pantheon diagonal), 19-20 (limits), 25 (SD), 27 (range), 29 (inconsistent rows).

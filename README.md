@@ -21,7 +21,7 @@ Since 2026-12-09 the data lives in plain JSONL files under `data/`, one record p
 
 `python build_db.py` builds `toe.sqlite` from those files. `python build_db.py --check` fails if the committed database differs from `data/`. `reports/parity_c348c89.md` shows that the JSONL build reproduces the earlier module-built database exactly. The old modules are frozen in `legacy/`.
 
-Every ledger measurement keeps its original label in `unc_label_source`, which is the old `confidence` value. `unc_label_pgi` stays empty until the label mapping to PGI's uncertainty kinds is approved. The exact value is in `measurement_exact.value_exact`. A print with `...` is a truncated exact value and has no single fraction, so it is marked `printed_truncated`.
+Every ledger measurement keeps its original label in `unc_label_source`, which is the old `confidence` value. `unc_label_pgi` holds the mapped PGI label from the approved mapping in `docs/LABEL_MAPPING.md` (approved by Damian on Dec 9, 2026); it is blank where the mapping leaves a label unmapped. The exact value is in `measurement_exact.value_exact`. A print with `...` is a truncated exact value and has no single fraction, so it is marked `printed_truncated`.
 
 `toedata/` is a stdlib-only loader:
 

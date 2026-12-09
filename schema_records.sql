@@ -78,3 +78,11 @@ CREATE TABLE conflict_record (
   origin_path TEXT NOT NULL,
   origin_line INTEGER
 );
+
+-- Mapped uncertainty label for a whole ledger table that has no label column
+-- (approved mapping, data/label_mapping.jsonl scope "table").
+CREATE TABLE table_label (
+  table_name TEXT PRIMARY KEY,
+  unc_label_pgi TEXT,
+  mapping_row INTEGER NOT NULL
+);
