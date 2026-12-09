@@ -1,0 +1,355 @@
+{"measurement_id": 1, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 2, "pathway_id": "measured-masses", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 3, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 4, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 5, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 6, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 7, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 8, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 9, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 10, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 11, "pathway_id": "si-2019", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 12, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 13, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 14, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 15, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 16, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 17, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 18, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 19, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 20, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 21, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 22, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 23, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 24, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 25, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 26, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 27, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 28, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 29, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 30, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 31, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 32, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 33, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 34, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 35, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 36, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 37, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 38, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 39, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 40, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 41, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 42, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 43, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 44, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 45, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 46, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 47, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 48, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 49, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 50, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 51, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 52, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 53, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 54, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 55, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 56, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 57, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 58, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 59, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 60, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 61, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 62, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 63, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 64, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 65, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 66, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 67, "pathway_id": "electrical-1990", "role": "conventional", "note": "An agreed reference for calibration, not a law. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 68, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 69, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 70, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 71, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 72, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 73, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 74, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 75, "pathway_id": "measured-masses", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 76, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 77, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 78, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 79, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 80, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 81, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 82, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 83, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 84, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 85, "pathway_id": "qed-rydberg", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 86, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 87, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 88, "pathway_id": "qed-anomaly", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 89, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 90, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 91, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 92, "pathway_id": "qed-anomaly", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 93, "pathway_id": "qed-anomaly", "role": "adjusted", "note": "A recommended value that already includes the theoretical relation."}
+{"measurement_id": 94, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 95, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 96, "pathway_id": "electroweak-higgs", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 97, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 98, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 99, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 100, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 101, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 102, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 103, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 104, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 105, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 106, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 107, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 108, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 109, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 110, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 111, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 112, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 113, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 114, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 115, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 116, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 117, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 118, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 119, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 120, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 121, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 122, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 123, "pathway_id": "si-2019", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 124, "pathway_id": "electroweak-bosons", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 125, "pathway_id": "qed-alpha", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 126, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 127, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 128, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 129, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 130, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 131, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 132, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 133, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 134, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 135, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 136, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 137, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 138, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 139, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 140, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 141, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 142, "pathway_id": "measured-masses", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 143, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 144, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 145, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 146, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 147, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 148, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 149, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 150, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 151, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 152, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 153, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 154, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 155, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 156, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 157, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 158, "pathway_id": "qed-alpha", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 159, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 160, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 161, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 162, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 163, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 164, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 165, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 166, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 167, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 168, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 169, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 170, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 171, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 172, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 173, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 174, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 175, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 176, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 177, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 178, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 179, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 180, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 181, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 182, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 183, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 184, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 185, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 186, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 187, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 188, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 189, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 190, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 191, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 192, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 193, "pathway_id": "conventional-reference", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 194, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 195, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 196, "pathway_id": "si-2019", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 197, "pathway_id": "si-2019", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 198, "pathway_id": "si-2019", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 199, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 200, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 201, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 202, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 203, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 204, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 205, "pathway_id": "muon-gminus2", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 206, "pathway_id": "muon-gminus2", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 207, "pathway_id": "muon-gminus2", "role": "adjusted", "note": "A recommended value that already includes the theoretical relation."}
+{"measurement_id": 208, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 209, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 210, "pathway_id": "electroweak-higgs", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 211, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 212, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 213, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 214, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 215, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 216, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 217, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 218, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 219, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 220, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 221, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 222, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 223, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 224, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 225, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 226, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 227, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 228, "pathway_id": "atomic-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 229, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 230, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 231, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 232, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 233, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 234, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 235, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 236, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 237, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 238, "pathway_id": "nucleon-mass", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 239, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 240, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 241, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 242, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 243, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 244, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 245, "pathway_id": "nucleon-mass", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 246, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 247, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 248, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 249, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 250, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 251, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 252, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 253, "pathway_id": "gr-newton", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 254, "pathway_id": "gr-newton", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 255, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 256, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 257, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 258, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 259, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 260, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 261, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 262, "pathway_id": "planck-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 263, "pathway_id": "planck-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 264, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 265, "pathway_id": "planck-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 266, "pathway_id": "planck-units", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 267, "pathway_id": "nucleon-mass", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 268, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 269, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 270, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 271, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 272, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 273, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 274, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 275, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 276, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 277, "pathway_id": "nucleon-mass", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 278, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 279, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 280, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 281, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 282, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 283, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 284, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 285, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 286, "pathway_id": "length-metrology", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 287, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 288, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 289, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 290, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 291, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 292, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 293, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 294, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 295, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 296, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 297, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 298, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 299, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 300, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 301, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 302, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 303, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 304, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 305, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 306, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 307, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 308, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 309, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 310, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 311, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 312, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 313, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 314, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 315, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 316, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 317, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 318, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 319, "pathway_id": "si-2019", "role": "definition", "note": "Fixed by definition. Changing the digits changes the unit system."}
+{"measurement_id": 320, "pathway_id": "conventional-reference", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 321, "pathway_id": "conventional-reference", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 322, "pathway_id": "conventional-reference", "role": "conventional", "note": "An agreed reference for calibration, not a law."}
+{"measurement_id": 323, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 324, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 325, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 326, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 327, "pathway_id": "electroweak-higgs", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 328, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 329, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 330, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 331, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 332, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 333, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 334, "pathway_id": "qed-rydberg", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 335, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 336, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 337, "pathway_id": "nuclear-moments", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 338, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 339, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 340, "pathway_id": "measured-masses", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 341, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 342, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 343, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 344, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 345, "pathway_id": "mass-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 346, "pathway_id": "unit-bridge", "role": "conversion", "note": "The same fact in another unit, through E=mc², E=hν, or E=kT."}
+{"measurement_id": 347, "pathway_id": "moment-ratios", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 348, "pathway_id": "si-2019", "role": "measured_input", "note": "Measured. The incumbent theory uses this number and does not produce it."}
+{"measurement_id": 349, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 350, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger."}
+{"measurement_id": 351, "pathway_id": "qed-alpha", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 352, "pathway_id": "electroweak-bosons", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}
+{"measurement_id": 353, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 354, "pathway_id": "thermal", "role": "derived", "note": "Computed from a defining relation. A match checks the ledger. The ASCII listing truncates this exact value, so the stored float is short of the full expansion."}
+{"measurement_id": 355, "pathway_id": "electroweak-bosons", "role": "relation", "note": "Tied to other measured rows by a definition of the theory, not by a new observation."}

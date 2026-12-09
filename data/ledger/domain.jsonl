@@ -1,0 +1,5 @@
+{"id": "constants", "name": "Fundamental constants", "why": "The geometry has to land on the measured baselines, starting with the dimensionless ratios.", "sort_order": 1}
+{"id": "particle", "name": "Quantum and particle physics", "why": "Electromagnetism, the strong force, and the weak force, including the known mixing matrices.", "sort_order": 2}
+{"id": "early", "name": "Early universe and cosmology", "why": "The regime where quantum mechanics and gravity overlap: CMB, BAO, and primordial abundances.", "sort_order": 3}
+{"id": "late", "name": "Late-universe expansion and gravity", "why": "Dark matter, dark energy, the Hubble tension, rotation curves, lensing, and black-hole ringdown.", "sort_order": 4}
+{"id": "precision", "name": "Precision gravity and equivalence", "why": "Sub-millimeter inverse-square tests, lunar laser ranging, and gravitational redshift.", "sort_order": 5}

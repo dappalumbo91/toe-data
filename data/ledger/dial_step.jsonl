@@ -1,0 +1,3 @@
+{"id": "anchors", "name": "Lock the anchor ratios", "statement": "Score dimensionless ratios first. The proton-to-electron mass ratio and the fine-structure constant do not depend on the choice of meter or second.", "sort_order": 1}
+{"id": "limits", "name": "Run the limit checks", "statement": "Take h to 0, speed far below c, and radius toward 0. Classical mechanics, general relativity, and a finite density each have to appear on their own.", "sort_order": 2}
+{"id": "cross-domain", "name": "Cross-domain stress test", "statement": "One adjustment is scored against the particle table and the cosmological parameters together. A fit that fixes quarks and tears up galaxies is a miss.", "sort_order": 3}

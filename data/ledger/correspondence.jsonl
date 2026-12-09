@@ -1,0 +1,4 @@
+{"id": "newton", "regime": "Planets and laboratories", "must_recover": "Newtonian inverse-square gravity.", "breaks_if": "Orbits or the Cavendish experiment move off the measured G."}
+{"id": "einstein", "regime": "Massive slow bodies and light deflection", "must_recover": "Einstein gravity.", "breaks_if": "Light deflection, perihelion, or gravitational redshift misses the measured effect."}
+{"id": "standard-model", "regime": "Collider energies with gravity negligible", "must_recover": "The Standard Model particle content, masses, and mixings.", "breaks_if": "A cross section, a mass, or a mixing angle leaves its published bar."}
+{"id": "chemistry", "regime": "Atoms and molecules", "must_recover": "The Rydberg structure and ordinary chemistry.", "breaks_if": "The electron mass or the fine-structure constant is off its bar."}

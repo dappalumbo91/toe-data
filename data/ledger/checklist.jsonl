@@ -1,0 +1,22 @@
+{"id": "anchors", "section": "Dial", "item": "Dimensionless anchors α, α⁻¹, m_p/m_e", "status": "loaded", "detail": "CODATA 2022."}
+{"id": "si", "section": "Constants", "item": "h and c", "status": "loaded", "detail": "Exact SI definitions. Stored, not scored on a zero-width bar."}
+{"id": "G", "section": "Constants", "item": "G", "status": "loaded", "detail": "CODATA 2022."}
+{"id": "masses", "section": "Constants", "item": "Electron, muon, proton, tau, quarks, W, Z, Higgs", "status": "loaded", "detail": "Metrology masses from CODATA. Quarks, tau, W, Z, and Higgs from PDG. Light quarks use the printed MS-bar interval, not the Monte Carlo error."}
+{"id": "g2", "section": "Particle", "item": "Muon magnetic anomaly", "status": "loaded", "detail": "2025 world average is the bar. Fermilab-only and the Standard Model value are stored beside it."}
+{"id": "ckm", "section": "Particle", "item": "CKM magnitudes", "status": "loaded", "detail": "Nine direct PDG 2024 magnitudes. Not a unitarity refit."}
+{"id": "pmns", "section": "Particle", "item": "PMNS angles and splittings", "status": "partial", "detail": "NuFIT 6.0 with-SK normal ordering is the unique dial, including sin²θ13 = 0.02215 +0.00056/−0.00058 and δCP = 212 +26/−41 degrees. Without-SK rows are stored at use_for_dial = 0. θ13 in degrees was not given an observable. NuFIT 6.1 was not loaded."}
+{"id": "cross", "section": "Particle", "item": "Scattering cross sections", "status": "partial", "detail": "PDG Z hadronic pole cross section is the dial bar. The energy-dependent series is not loaded."}
+{"id": "cmb-scalar", "section": "Early", "item": "Planck 2018 base parameters and T_CMB", "status": "loaded", "detail": "Six base parameters, three derived densities, Fixsen temperature."}
+{"id": "cmb-maps", "section": "Early", "item": "CMB maps and polarization", "status": "registered", "detail": "Planck Legacy Archive. Not copied in."}
+{"id": "bao", "section": "Early", "item": "Baryon acoustic oscillations", "status": "partial", "detail": "DESI DR2 Table IV baseline distances are loaded. Spectra and correlation functions are not."}
+{"id": "bbn", "section": "Early", "item": "Helium, deuterium, lithium", "status": "loaded", "detail": "PDG 2024 recommended abundances. No separate standard-BBN yield center."}
+{"id": "h0", "section": "Late", "item": "Hubble tension", "status": "loaded", "detail": "Planck 2018 ΛCDM inference and the 2026 local ladder are both dial bars. Two further comparison values are stored and not dial bars."}
+{"id": "snia", "section": "Late", "item": "Type Ia supernova catalog", "status": "partial", "detail": "1701 Pantheon+SH0ES distance moduli are loaded. The STAT+SYS covariance file is stored and hashed. w0 is not recomputed."}
+{"id": "rotation", "section": "Late", "item": "Galaxy rotation curves", "status": "loaded", "detail": "SPARC: 175 galaxies and 3391 curve points. Points are not dial bars."}
+{"id": "lensing", "section": "Late", "item": "Gravitational lensing maps", "status": "partial", "detail": "Planck 2018 lensing amplitude is loaded. Maps are not copied."}
+{"id": "ringdown", "section": "Late", "item": "Black-hole ringdown", "status": "partial", "detail": "Carullo et al. 2019 report f = 234 +11/−12 Hz at 90% credibility. That row is not a dial bar. The strain is not loaded."}
+{"id": "isl", "section": "Precision", "item": "Sub-millimeter inverse-square tests", "status": "partial", "detail": "Lee et al. 2020 headline limit is loaded. The α(λ) contour is not."}
+{"id": "llr", "section": "Precision", "item": "Lunar laser ranging", "status": "partial", "detail": "2026 Earth-Moon mass-ratio results are loaded. Normal points are not."}
+{"id": "clocks", "section": "Precision", "item": "Atomic-clock redshift", "status": "partial", "detail": "Tokyo Skytree α and the JILA millimetre gradient are loaded."}
+{"id": "novel", "section": "Falsifiability", "item": "Proton decay and primordial r", "status": "loaded", "detail": "r_0.002 < 0.06 and the Super-Kamiokande p→e+π0 lifetime limit are loaded. Other channels are stored and are not the dial bar."}
+{"id": "incumbent", "section": "Reasoning", "item": "Formulas, pathways, results, and chain of thought", "status": "loaded", "detail": "Incumbent theories are in theory, pathway, solution, constant_account, and particle_account. Candidate equations stay in theory_run and prediction."}

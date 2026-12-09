@@ -1,0 +1,1 @@
+{"id": "stat+sys", "n": 1701, "n_entries": 2893401, "nbytes": 33284960, "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc", "layout": "First line N, then N*N row-major entries from Pantheon+SH0ES_STAT+SYS.cov. GitHub git blob d1a1498154e7ba826df14bdbef35ebcb7f5efba1 is the contents API id, not this SHA-256. The matrix was not used to recompute w0."}

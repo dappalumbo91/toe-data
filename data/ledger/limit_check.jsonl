@@ -1,0 +1,5 @@
+{"id": "h-to-0", "name": "Classical limit", "variable": "h", "limit_description": "Planck constant taken to 0.", "must_recover": "Classical mechanics.", "criterion_id": "correspondence"}
+{"id": "slow", "name": "Weak slow motion", "variable": "v/c", "limit_description": "Speeds far below c and weak fields.", "must_recover": "Newtonian gravity and, at the next order, general relativity.", "criterion_id": "correspondence"}
+{"id": "high-energy", "name": "Particle limit", "variable": "energy", "limit_description": "Gravity negligible against the Standard Model scales.", "must_recover": "The Standard Model, including chemistry.", "criterion_id": "correspondence"}
+{"id": "r-to-0", "name": "Short-distance gravity", "variable": "r", "limit_description": "Radius taken toward 0 inside a horizon.", "must_recover": "Density and curvature stay finite. No divide-by-zero.", "criterion_id": "consistency"}
+{"id": "unitarity", "name": "Probability sum", "variable": "probabilities", "limit_description": "Every outcome of one event.", "must_recover": "The probabilities sum to 1.", "criterion_id": "consistency"}

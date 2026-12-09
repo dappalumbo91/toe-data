@@ -8,7 +8,30 @@ Licensed under the Apache License, Version 2.0. See `LICENSE`. The catalogs in `
 
 Published numbers live in `measurement` and `pdg_particle`. A candidate equation is written to `theory_run` and `prediction`. The view `v_score` compares them. It does not change the published rows.
 
-Rebuild with `python build_db.py`.
+Rebuild with `python build_db.py` (see below).
+
+## Source of truth and build
+
+Since 2026-12-09 the data lives in plain JSONL files under `data/`, one record per line:
+
+- `data/ledger/` holds every table of the calibration ledger. `measurement` is split by source. `TABLES.json` gives the load order.
+- `data/records/<repo>/` holds sourced numbers carried over from the other repos. Each keeps its printed text, an exact fraction parsed from that text, and the source's own uncertainty label. Its `origin` gives the repo, commit, path, and line it came from.
+- `data/rules/` holds rules, gates, tolerances, freezes, and conventions copied verbatim from the repos, with `status: documented`. This repo records them and does not set them.
+- `data/conflicts/` holds disagreements recorded as found, with nothing resolved.
+
+`python build_db.py` builds `toe.sqlite` from those files. `python build_db.py --check` fails if the committed database differs from `data/`. `reports/parity_c348c89.md` shows that the JSONL build reproduces the earlier module-built database exactly. The old modules are frozen in `legacy/`.
+
+Every ledger measurement keeps its original label in `unc_label_source`, which is the old `confidence` value. `unc_label_pgi` stays empty until the label mapping to PGI's uncertainty kinds is approved. The exact value is in `measurement_exact.value_exact`. A print with `...` is a truncated exact value and has no single fraction, so it is marked `printed_truncated`.
+
+`toedata/` is a stdlib-only loader:
+
+```python
+import toedata
+toedata.by_observable("H0")      # every stored H0 value, side by side
+toedata.value(toedata.get(id))   # exact Fraction parsed from the printed text
+```
+
+Tests: `python -m unittest discover -s tests -t .`. CI runs the check and the tests on every push.
 
 ## How a row passes
 
