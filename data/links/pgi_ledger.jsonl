@@ -1,0 +1,129 @@
+{"key": "a_mu.experiment", "measurements": [416, 417], "records": ["pgi.fnal2025.a_mu_world_average", "pgi.fnal2025.a_mu", "pgi.pdg2026.a_mu", "pgi.codata2022.a_mu"], "basis": "muon anomaly, experimental values; Standard Model value is a separate key"}
+{"key": "a_mu.standard_model", "measurements": [418], "records": [], "basis": "muon anomaly, Standard Model value (not an experimental bar)"}
+{"key": "bbn.d_h", "measurements": [419], "records": ["pgi.pdg2026.bbn.d_h"], "basis": "primordial D/H, PDG BBN review (2024 vs 2026 editions)"}
+{"key": "bbn.li_h", "measurements": [422], "records": ["pgi.pdg2026.bbn.li_h"], "basis": "primordial 7Li/H, PDG BBN review (2024 vs 2026 editions)"}
+{"key": "bbn.y_p", "measurements": [420], "records": ["pgi.pdg2026.bbn.y_p"], "basis": "primordial helium-4 mass fraction, PDG BBN review (2024 vs 2026 editions)"}
+{"key": "bothwell.gradient", "measurements": [435], "records": ["pgi.bothwell2022.aam_weighted_mean"], "basis": "same source (Bothwell 2022)"}
+{"key": "ckm.v_cb", "measurements": [361], "records": ["pgi.pdg2026.ckm_direct.v_cb_average", "pgi.pdg2026.ckm.v_cb"], "basis": "|V_cb|"}
+{"key": "ckm.v_cd", "measurements": [359], "records": ["pgi.pdg2026.ckm.v_cd"], "basis": "|V_cd|"}
+{"key": "ckm.v_cs", "measurements": [360], "records": ["pgi.pdg2026.ckm.v_cs"], "basis": "|V_cs|"}
+{"key": "ckm.v_tb", "measurements": [364], "records": ["pgi.pdg2026.ckm.v_tb"], "basis": "|V_tb|"}
+{"key": "ckm.v_td", "measurements": [362], "records": ["pgi.pdg2026.ckm.v_td"], "basis": "|V_td|"}
+{"key": "ckm.v_ts", "measurements": [363], "records": ["pgi.pdg2026.ckm.v_ts"], "basis": "|V_ts|"}
+{"key": "ckm.v_ub", "measurements": [358], "records": ["pgi.pdg2026.ckm_direct.v_ub_average", "pgi.pdg2026.ckm.v_ub"], "basis": "|V_ub|"}
+{"key": "ckm.v_ud", "measurements": [356], "records": ["pgi.pdg2026.ckm_direct.v_ud_superallowed", "pgi.pdg2026.ckm.v_ud"], "basis": "|V_ud|: direct (superallowed) and global-fit values stay separate"}
+{"key": "ckm.v_us", "measurements": [357], "records": ["pgi.pdg2026.ckm_direct.v_us_average", "pgi.pdg2026.ckm.v_us"], "basis": "|V_us|: direct average and global-fit values"}
+{"key": "codata2022.alpha_particle_mass", "measurements": [2], "records": ["pgi.codata2022.m_alpha"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.alpha_particle_mass_energy_equivalent_in_mev", "measurements": [4], "records": ["pgi.codata2022.m_alpha_c2_mev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.alpha_particle_mass_in_u", "measurements": [5], "records": ["pgi.codata2022.m_alpha_u"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.avogadro_constant", "measurements": [44], "records": ["pgi.codata2022.n_a"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.bohr_magneton", "measurements": [45], "records": ["pgi.codata2022.mu_b"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.bohr_radius", "measurements": [50], "records": ["pgi.codata2022.a_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.boltzmann_constant", "measurements": [51], "records": ["pgi.codata2022.k"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.characteristic_impedance_of_vacuum", "measurements": [55], "records": ["pgi.codata2022.z_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.conductance_quantum", "measurements": [58], "records": ["pgi.codata2022.g_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.conventional_value_of_josephson_constant", "measurements": [63], "records": ["pgi.codata2022.k_j_90"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.conventional_value_of_von_klitzing_constant", "measurements": [66], "records": ["pgi.codata2022.r_k_90"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.deuteron_mass", "measurements": [75], "records": ["pgi.codata2022.m_d"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.deuteron_mass_energy_equivalent_in_mev", "measurements": [77], "records": ["pgi.codata2022.m_d_c2_mev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.deuteron_mass_in_u", "measurements": [78], "records": ["pgi.codata2022.m_d_u"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.electron_mag._mom._anomaly", "measurements": [93], "records": ["pgi.codata2022.a_e"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.electron_mass", "measurements": [96], "records": ["pgi.codata2022.m_e"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.electron_mass_energy_equivalent_in_mev", "measurements": [98], "records": ["pgi.codata2022.m_e_c2_mev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.elementary_charge", "measurements": [121], "records": ["pgi.codata2022.e"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.faraday_constant", "measurements": [123], "records": ["pgi.codata2022.f_faraday"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.fermi_coupling_constant", "measurements": [124], "records": ["pgi.codata2022.g_f"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.fine-structure_constant", "measurements": [125], "records": ["pgi.codata2022.alpha"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.first_radiation_constant", "measurements": [126], "records": ["pgi.codata2022.c1"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.hyperfine_transition_frequency_of_cs-133", "measurements": [157], "records": ["pgi.codata2022.delta_nu_cs"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.inverse_fine-structure_constant", "measurements": [158], "records": ["pgi.codata2022.alpha_inverse"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.inverse_of_conductance_quantum", "measurements": [166], "records": ["pgi.codata2022.g_0_inverse"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.josephson_constant", "measurements": [167], "records": ["pgi.codata2022.k_j"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.lattice_parameter_of_silicon", "measurements": [189], "records": ["pgi.codata2022.a_si"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.lattice_spacing_of_ideal_si_(220)", "measurements": [190], "records": ["pgi.codata2022.d220_si"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.loschmidt_constant_(273.15_k,_100_kpa)", "measurements": [191], "records": ["pgi.codata2022.n0_100kpa"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.loschmidt_constant_(273.15_k,_101.325_kpa)", "measurements": [192], "records": ["pgi.codata2022.n0_101kpa"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.luminous_efficacy", "measurements": [193], "records": ["pgi.codata2022.k_cd"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.mag._flux_quantum", "measurements": [194], "records": ["pgi.codata2022.phi_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.molar_gas_constant", "measurements": [195], "records": ["pgi.codata2022.r_gas"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.molar_volume_of_ideal_gas_(273.15_k,_100_kpa)", "measurements": [199], "records": ["pgi.codata2022.v_m_100kpa"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.molar_volume_of_ideal_gas_(273.15_k,_101.325_kpa)", "measurements": [200], "records": ["pgi.codata2022.v_m_101kpa"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.molar_volume_of_silicon", "measurements": [201], "records": ["pgi.codata2022.vm_si"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.muon_mag._mom._anomaly", "measurements": [207], "records": ["pgi.codata2022.a_mu"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.neutron-proton_mag._mom._ratio", "measurements": [244], "records": ["pgi.codata2022.mu_n_over_mu_p"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.neutron_mag._mom.", "measurements": [235], "records": ["pgi.codata2022.mu_n"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.neutron_mag._mom._to_nuclear_magneton_ratio", "measurements": [237], "records": ["pgi.codata2022.mu_n_over_mu_n_nuclear"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.neutron_mass", "measurements": [238], "records": ["pgi.codata2022.m_n"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.neutron_mass_energy_equivalent_in_mev", "measurements": [240], "records": ["pgi.codata2022.m_n_c2_mev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.newtonian_constant_of_gravitation", "measurements": [253], "records": ["pgi.codata2022.g"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.nuclear_magneton", "measurements": [255], "records": ["pgi.codata2022.mu_n_nuclear"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.planck_constant", "measurements": [260], "records": ["pgi.codata2022.h"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton-electron_mass_ratio", "measurements": [269], "records": ["pgi.codata2022.m_p_over_m_e"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton_mag._mom.", "measurements": [273], "records": ["pgi.codata2022.mu_p"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton_mag._mom._to_nuclear_magneton_ratio", "measurements": [275], "records": ["pgi.codata2022.mu_p_over_mu_n_nuclear"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton_mass", "measurements": [277], "records": ["pgi.codata2022.m_p"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton_mass_energy_equivalent_in_mev", "measurements": [279], "records": ["pgi.codata2022.m_p_c2_mev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.proton_rms_charge_radius", "measurements": [286], "records": ["pgi.codata2022.r_p"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.rydberg_constant", "measurements": [298], "records": ["pgi.codata2022.r_inf"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.rydberg_constant_times_hc_in_ev", "measurements": [300], "records": ["pgi.codata2022.ryd_hc_ev"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.second_radiation_constant", "measurements": [304], "records": ["pgi.codata2022.c2"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.speed_of_light_in_vacuum", "measurements": [319], "records": ["pgi.codata2022.c"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.standard_acceleration_of_gravity", "measurements": [320], "records": ["pgi.codata2022.g_n"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.standard_atmosphere", "measurements": [321], "records": ["pgi.codata2022.std_atm"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.stefan-boltzmann_constant", "measurements": [323], "records": ["pgi.codata2022.sigma"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.vacuum_electric_permittivity", "measurements": [349], "records": ["pgi.codata2022.epsilon_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.vacuum_mag._permeability", "measurements": [350], "records": ["pgi.codata2022.mu_0"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.von_klitzing_constant", "measurements": [351], "records": ["pgi.codata2022.r_k"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.wien_frequency_displacement_law_constant", "measurements": [353], "records": ["pgi.codata2022.b_prime_wien"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "codata2022.wien_wavelength_displacement_law_constant", "measurements": [354], "records": ["pgi.codata2022.b_wien"], "basis": "same quantity name in the CODATA 2022 listing (NIST abbreviations expanded)"}
+{"key": "desi_dr2.bgs.dv_rd", "measurements": [439], "records": ["pgi.desi_dr2.bao.bgs.dv_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.elg2.dh_rd", "measurements": [447], "records": ["pgi.desi_dr2.bao.elg2.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.elg2.dm_rd", "measurements": [446], "records": ["pgi.desi_dr2.bao.elg2.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg1.dh_rd", "measurements": [441], "records": ["pgi.desi_dr2.bao.lrg1.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg1.dm_rd", "measurements": [440], "records": ["pgi.desi_dr2.bao.lrg1.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg2.dh_rd", "measurements": [443], "records": ["pgi.desi_dr2.bao.lrg2.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg2.dm_rd", "measurements": [442], "records": ["pgi.desi_dr2.bao.lrg2.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg3_elg1.dh_rd", "measurements": [445], "records": ["pgi.desi_dr2.bao.lrg3_elg1.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lrg3_elg1.dm_rd", "measurements": [444], "records": ["pgi.desi_dr2.bao.lrg3_elg1.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lya.dh_rd", "measurements": [451], "records": ["pgi.desi_dr2.bao.lya.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.lya.dm_rd", "measurements": [450], "records": ["pgi.desi_dr2.bao.lya.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.qso.dh_rd", "measurements": [449], "records": ["pgi.desi_dr2.bao.qso.dh_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "desi_dr2.qso.dm_rd", "measurements": [448], "records": ["pgi.desi_dr2.bao.qso.dm_rd"], "basis": "same DESI DR2 Table IV entry"}
+{"key": "gw150914.d_l", "measurements": [456], "records": ["pgi.gw150914.luminosity_distance"], "basis": "GW150914 luminosity distance"}
+{"key": "gw150914.m1", "measurements": [452], "records": ["pgi.gw150914.m1_source"], "basis": "GW150914 primary mass (PRL 2016 vs GWTC-1)"}
+{"key": "gw150914.m2", "measurements": [453], "records": ["pgi.gw150914.m2_source"], "basis": "GW150914 secondary mass"}
+{"key": "gw150914.m_final", "measurements": [454], "records": ["pgi.gw150914.final_mass_source"], "basis": "GW150914 final mass"}
+{"key": "gw150914.spin_final", "measurements": [455], "records": ["pgi.gw150914.final_spin"], "basis": "GW150914 final spin"}
+{"key": "gw150914.z", "measurements": [457], "records": ["pgi.gw150914.redshift"], "basis": "GW150914 redshift"}
+{"key": "h0", "measurements": [408, 409, 410, 411, 438], "records": ["pgi.planck2018.h0", "pgi.sh0es2022.h0"], "basis": "Hubble constant; different sources and data combinations stay side by side"}
+{"key": "m_b", "measurements": [369], "records": ["pgi.pdg2026.m_b"], "basis": "b quark mass"}
+{"key": "m_c", "measurements": [368], "records": ["pgi.pdg2026.m_c"], "basis": "c quark mass (PDG 2024 Monte Carlo table vs PDG 2026)"}
+{"key": "m_d", "measurements": [366], "records": ["pgi.pdg2026.m_d"], "basis": "d quark mass"}
+{"key": "m_h", "measurements": [371], "records": ["pgi.pdg2026.m_h"], "basis": "Higgs boson mass"}
+{"key": "m_s", "measurements": [367], "records": ["pgi.pdg2026.m_s"], "basis": "s quark mass"}
+{"key": "m_t", "measurements": [370], "records": ["pgi.pdg2026.m_t"], "basis": "top quark mass"}
+{"key": "m_tau", "measurements": [374], "records": ["pgi.pdg2026.m_tau"], "basis": "tau lepton mass"}
+{"key": "m_u", "measurements": [365], "records": ["pgi.pdg2026.m_u"], "basis": "u quark mass (PDG 2024 MS-bar interval vs PDG 2026)"}
+{"key": "m_w", "measurements": [372], "records": ["pgi.pdg2026.m_w"], "basis": "W boson mass"}
+{"key": "m_z", "measurements": [373], "records": ["pgi.pdg2026.m_z"], "basis": "Z boson mass"}
+{"key": "nufit.delta_cp", "measurements": [387, 388, 389, 390], "records": ["pgi.nufit60.ic24.no.delta_cp", "pgi.nufit60.ic24.io.delta_cp", "pgi.nufit60.ic19.no.delta_cp"], "basis": "CP phase"}
+{"key": "nufit.dm2_21", "measurements": [391, 392, 393, 394], "records": ["pgi.nufit60.ic24.no.dm2_21", "pgi.nufit60.ic24.io.dm2_21", "pgi.pdg2026.nu.dm2_21"], "basis": "solar splitting"}
+{"key": "nufit.dm2_3l", "measurements": [395, 396, 397, 398], "records": ["pgi.nufit60.ic24.no.dm2_3l", "pgi.nufit60.ic24.io.dm2_3l", "pgi.pdg2026.nu.dm2_32_no", "pgi.pdg2026.nu.dm2_32_io"], "basis": "atmospheric splitting (NuFIT dm2_3l vs PDG dm2_32 are different definitions)"}
+{"key": "nufit.sin2_12", "measurements": [375, 376, 377, 378], "records": ["pgi.nufit60.ic24.no.sin2_theta12", "pgi.nufit60.ic24.io.sin2_theta12", "pgi.pdg2026.nu.sin2_theta12"], "basis": "NuFIT 6.0 (with/without SK, NO/IO) and PDG 2026"}
+{"key": "nufit.sin2_13", "measurements": [383, 384, 385, 386], "records": ["pgi.nufit60.ic24.no.sin2_theta13", "pgi.nufit60.ic24.io.sin2_theta13", "pgi.pdg2026.nu.sin2_theta13"], "basis": "reactor mixing"}
+{"key": "nufit.sin2_23", "measurements": [379, 380, 381, 382], "records": ["pgi.nufit60.ic24.no.sin2_theta23", "pgi.nufit60.ic24.io.sin2_theta23", "pgi.nufit60.ic19.no.sin2_theta23", "pgi.pdg2026.nu.sin2_theta23_no", "pgi.pdg2026.nu.sin2_theta23_io"], "basis": "atmospheric mixing"}
+{"key": "planck2018.ln_as", "measurements": [403], "records": ["pgi.planck2018.ln_as"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.n_eff", "measurements": [412], "records": ["pgi.planck2018.n_eff"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.n_s", "measurements": [404], "records": ["pgi.planck2018.n_s"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.omega_b_h2", "measurements": [399], "records": ["pgi.planck2018.omega_b_h2"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.omega_c_h2", "measurements": [400], "records": ["pgi.planck2018.omega_c_h2"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.omega_lambda", "measurements": [407], "records": ["pgi.planck2018.omega_lambda"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.omega_m", "measurements": [405], "records": ["pgi.planck2018.omega_m"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.sigma_8", "measurements": [406], "records": ["pgi.planck2018.sigma_8"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.tau", "measurements": [402], "records": ["pgi.planck2018.tau"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "planck2018.theta_mc", "measurements": [401], "records": ["pgi.planck2018.theta_mc"], "basis": "same Planck 2018 VI Table 2 entry"}
+{"key": "proton.e_pi0", "measurements": [424], "records": ["pgi.bound.superk2020.proton_e_pi0"], "basis": "same Super-K 2020 limit"}
+{"key": "sigma0_had", "measurements": [5550], "records": ["pgi.pdg2026.sigma_had0"], "basis": "Z hadronic pole cross section"}
+{"key": "skytree.alpha", "measurements": [434], "records": ["pgi.takamoto2020.redshift_alpha"], "basis": "same source (Takamoto 2020)"}
+{"key": "t_cmb", "measurements": [415], "records": ["pgi.fixsen2009.t_cmb"], "basis": "same source (Fixsen 2009)"}
+{"key": "tau_n", "measurements": [423], "records": ["pgi.pdg2026.neutron_lifetime", "pgi.ucntau2021.neutron_lifetime", "pgi.ucntau2025.neutron_lifetime"], "basis": "free neutron lifetime; different sources and editions"}

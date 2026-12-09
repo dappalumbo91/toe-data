@@ -11,7 +11,7 @@ import re
 from fractions import Fraction
 
 _SUPERSCRIPT = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺", "0123456789-+")
-_NUMBER = re.compile(r"(?<![\w.^])([-+]?)(\d{1,3}(?: \d{3})+|\d+)(\.\d+(?: \d+)*)?")
+_NUMBER = re.compile(r"(?<![\w.^])([-+]?)(\d+(?: \d+)*)(\.\d+(?: \d+)*)?")
 _E_EXP = re.compile(r"\s*[eE]\s*([-+]?\d+)\b")
 _TIMES_EXP = re.compile(r"(?:×|\*|\bx)\s*10\s*\^\s*\(?([-+]?\d+)\)?")
 _SUP_EXP = re.compile(r"10([⁻⁺]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)")
