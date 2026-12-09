@@ -1,0 +1,11 @@
+{
+ "note": "sha256 of each config file, recorded before that config ran on real data. Never edit a locked config; add a new version with its reason.",
+ "locked": {
+  "pilot_fast_v1.json": {
+   "sha256": "b58702734b89c0d1bb8613422aa0b85f30c1ffd9d4295158abdd2f20919ae05d",
+   "locked": "2026-12-09 5:23 PM EST, before the first run on the real FAST table",
+   "reason": "first version of the pilot, approved by Damian 2026-12-09 5:08 PM EST",
+   "supersedes": null
+  }
+ }
+}

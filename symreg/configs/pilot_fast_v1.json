@@ -1,0 +1,110 @@
+{
+ "name": "pilot_fast_v1",
+ "version": 1,
+ "written": "2026-12-09 (EST), before the search touched the real FAST table",
+ "approved": "Damian Arthur Palumbo approved the guarded symbolic-regression pipeline on 2026-12-09, 5:08 PM EST (t1088u)",
+ "purpose": "Pilot of the guarded symbolic-regression pipeline on FRB 20201124A (FAST): look for equations linking wait times to burst fluence and width, and for the shape of the fluence distribution. Report-only; touches no toe-data ledger, rule, gate, tolerance, score, mapping or freeze.",
+ "data": {
+  "table": "vendor/fast-frb20201124a/FRB20201124A_2021AprMay_FAST_BurstInfo.txt.gz",
+  "table_sha256": "eaf3053fdbc8764aef1cdb75f161eb78c40f1d326a4036cb6ebeb777249adf49",
+  "cite": "H. Xu et al., Nature 609, 685 (2022), doi:10.1038/s41586-022-05071-8, arXiv:2111.11764; data figshare doi:10.6084/m9.figshare.19688818 (CC BY 4.0)",
+  "opening_cut_s": 1.0,
+  "opening_cut_source": "same cut as frb_flow (SHORT_WAIT_S): the two wait-time peaks are 51 ms and 10 s (Y.-K. Zhang et al., Res. Astron. Astrophys. 22, 124002 (2022), doi:10.1088/1674-4527/ac98f7, as sourced in frb_flow/sources.py); waits < 1 s on the same day are inside one opening",
+  "fluence_lo_Jyms": 0.053,
+  "fluence_lo_source": "95% completeness fluence 53 mJy ms (Atlas of dynamic spectra of FRB 20201124A, arXiv:2301.01429, printed '95% completeness fluence threshold is 53 mJy ms'; as sourced in frb_flow/sources.py)",
+  "bin_width_dex": 0.1,
+  "n_bins": 35,
+  "wait_definition": "difference of consecutive barycentric arrival times on the same MJD day, in seconds; widths converted from ms to s"
+ },
+ "targets": {
+  "wait_inside": {
+   "kind": "regression",
+   "question": "Inside an opening (wait < 1 s): does the wait depend on the fluence or width of the burst before or after it?",
+   "inputs": {"F_prev": "fluence", "F_next": "fluence", "W_prev": "time", "W_next": "time"},
+   "y_unit": "time",
+   "loss": "log_gauss",
+   "baseline": "a constant wait (geometric mean of the training waits)"
+  },
+  "wait_between": {
+   "kind": "regression",
+   "question": "Between openings (wait >= 1 s, same day): does the quiet time depend on the last burst or on the opening that just ended (its total fluence E_open and burst count N_open)?",
+   "inputs": {"F_prev": "fluence", "F_next": "fluence", "W_prev": "time", "W_next": "time", "E_open": "fluence", "N_open": "none"},
+   "y_unit": "time",
+   "loss": "log_gauss",
+   "baseline": "a constant wait (geometric mean of the training waits)"
+  },
+  "fluence_shape": {
+   "kind": "shape",
+   "question": "What shape is the distribution of burst fluence above the completeness limit (counts per 0.1 dex)?",
+   "inputs": {"F": "fluence"},
+   "y_unit": "none",
+   "loss": "poisson",
+   "baseline": "a truncated power law dN/dF ~ F^-a fitted by maximum likelihood on the training bursts (the scale-free, stick-slip / self-organised-criticality default)",
+   "held_out_metric": "mean log-likelihood per held-out burst of the formula (read as dN/dlog10F, normalised on the locked range) minus that of the power law, in nats",
+   "norm_grid": 4001
+  }
+ },
+ "split": {
+  "type": "time: first 60% of observing days train, remaining days held out (never seen by the search or the selection)",
+  "train_frac_days": 0.6,
+  "cv_folds_by_day": 5,
+  "cv_note": "5 contiguous blocks of days over the whole run; the selected formula's constants are refitted on 4 blocks and scored on the 5th"
+ },
+ "search": {
+  "engine": "PySR 2.7.3 (SymbolicRegression.jl backend), CPU only",
+  "binary_operators": ["+", "-", "*", "/"],
+  "unary_operators": ["exp", "log", "sqrt", "square"],
+  "maxsize": 15,
+  "maxdepth": 8,
+  "niterations": 40,
+  "populations": 8,
+  "population_size": 33,
+  "parsimony": 0.0,
+  "nested_constraints": {"exp": {"exp": 0, "log": 0}, "log": {"exp": 0, "log": 0}},
+  "dimensional_constraint_penalty": 1000.0,
+  "dimensionless_constants_only": false,
+  "precision": 64,
+  "deterministic": true,
+  "parallelism": "serial",
+  "seed": 20261209
+ },
+ "units": {
+  "pysr": {"fluence": "kg/s", "time": "s", "none": ""},
+  "note": "Jy ms = 1e-29 kg/s, so fluence has dimension M T^-1; values stay in Jy ms and the scale goes into the constants. Constants may carry units (PySR default), so the check forbids adding unlike quantities and putting quantities with units inside exp/log/sqrt-of-mixed terms, not single power-law products. Every Pareto-front formula is re-checked independently with symreg.expr.dims and rejected if it fails."
+ },
+ "selection": {
+  "criterion": "MDL-BIC = -2 ln L(train) + k ln n + 2 C ln A",
+  "terms": "k = number of fitted constants, n = training points, C = formula size (node count), A = alphabet size = binary ops + unary ops + inputs + 1 (constant)",
+  "likelihood": "log_gauss: Gaussian scatter in ln(y), -2 ln L = n ln(SSE/n); poisson: Poisson counts per bin",
+  "on": "training data only; the lowest score on the Pareto front is the pipeline's one answer per run"
+ },
+ "nulls": {
+  "regression": {"within_day_permutation": 149, "synthetic": 50, "synthetic_kind": "independent log-normal waits with the training mean and spread of ln(wait)"},
+  "shape": {"synthetic": 199, "synthetic_kind": "fluences drawn from the power law fitted to the training bursts (same counts, same days)"},
+  "seed_base": 7770000,
+  "statistic": "held-out skill of the selected formula (regression: 1 - SSE/SSE_baseline in ln wait on the held-out days; shape: held-out log-likelihood gain over the power law per burst)",
+  "p_value": "(1 + number of null runs with skill >= real) / (1 + number of null runs)",
+  "multiple_testing": "Holm over the 3 targets",
+  "alpha": 0.05
+ },
+ "survival_rule": "a formula survives only if (1) its held-out skill > 0, (2) its mean day-cross-validation skill > 0, and (3) its Holm-adjusted null p < 0.05",
+ "constant_rule": "for the two wait targets a selected formula with no inputs (a bare constant) means 'no law found': its held-out skill is recorded as exactly 0 (not the round-off of the baseline) and it cannot survive",
+ "injection": {
+  "purpose": "power check: plant a known relief-valve law y = c * X * scatter in the real inputs and see if the same locked pipeline finds it",
+  "seed": 8880000,
+  "wait_inside": {"var": "F_prev", "shares": [0.5, 0.06]},
+  "wait_between": {"var": "E_open", "shares": [0.5, 0.06]},
+  "share_note": "share = fraction of the ln-wait variance carried by the planted law; 0.06 is about the strength of the rho ~ 0.24 link frb_flow measured"
+ },
+ "llm": {"used": false, "proposals": [], "rule": "a language model may only propose mechanisms or operator sets, written into a new locked config before a run; it never judges results"},
+ "analogue_signatures": {
+  "relief_valve": "accumulate-then-release with steady inflow R: wait grows with the size of the burst it pays for (wait ~ F/R, before or after); a characteristic burst size (peaked, not power-law, fluence distribution)",
+  "choked_flow": "rate pinned at a maximum: constant wait inside an opening, independent of burst size; abrupt end",
+  "stick_slip_time_predictable": "wait after a slip grows with that slip's size (wait ~ F_prev)",
+  "stick_slip_slip_predictable": "slip size grows with the wait before it (wait ~ F_next)",
+  "self_organised_criticality": "power-law fluence distribution down to the completeness limit; no characteristic size",
+  "stable_cavitation_bubble": "clock-like constant wait with very small scatter",
+  "single_cavitation_collapse": "width grows with energy (W ~ E^(1/3)); one flash per event",
+  "memoryless_trigger": "between openings the quiet time does not depend on what came before (selected formula is a constant)"
+ }
+}
