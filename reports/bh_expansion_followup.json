@@ -1,0 +1,1315 @@
+{
+ "title": "Black-hole expansion follow-up: the Ω_m clue, multi-scale Poof variant, FRB repeater test (hypothesis test)",
+ "status": "HYPOTHESIS TEST / PROPOSAL awaiting Damian's review (report-only; nothing stored, engine/freezes/rules untouched)",
+ "clue": {
+  "definitions": {
+   "S_cosm": {
+    "value": -0.5023773182,
+    "definition": "domain_scalar('Cosmology'): S = K·(T1 + T2 + T3), Cosmology rung D_eff = 25, look δψ = 1, hits 0, observed = False (bulk medium). T2 = 1; T3 ∝ β ≈ 2.6e-17 ≈ 0."
+   },
+   "A_bleed": {
+    "value": 1.046973631,
+    "definition": "sin(π/e)·φ/√2 (engine 3.2)"
+   },
+   "A_in": {
+    "value": 1.666853845,
+    "definition": "A_bleed·(1 + cos θ_S/φ) (engine 3.5)"
+   },
+   "A_bleed/A_in": {
+    "value": 0.6281136368,
+    "definition": "= φ/(φ + cos θ_S), exact from 3.5"
+   },
+   "Poof": {
+    "value": 0.1534822149,
+    "definition": "exp[(−ln π/e)/(η_eff·ln φ)], η_eff = 1/(π − 1) (engine 2.8)"
+   },
+   "suction": {
+    "value": 0.1470339854,
+    "definition": "Poof·(−cos(θ_S − π)) = Poof·cos θ_S (engine 3.6)"
+   },
+   "Omega_m (engine)": {
+    "value": 0.3153291882,
+    "definition": "C_eff·C_factor·ln π (engine validation suite)"
+   }
+  },
+  "product_|S_cosm|·A_bleed/A_in": 0.3155500444,
+  "Omega_m_engine": 0.3153291882,
+  "difference": 0.0002208561167,
+  "relative_difference": 0.0007003985833,
+  "planck_Omega_m": {
+   "value": 0.3153,
+   "unc": 0.0073,
+   "label": "68%, Planck 2018 TT,TE,EE+lowE+lensing (ledger #405)"
+  },
+  "difference_in_planck_sigma": 0.03025426257,
+  "H0_rewrite": {
+   "H0": 68.44499556,
+   "form": "H0 = 100·(1 + S_cosm·A_bleed/A_in) = 100·(1 − |S_cosm|·φ/(φ + cos θ_S))",
+   "note": "S_cosm < 0, so the bracket is 1 minus a positive term. The term equals the engine Ω_m to 0.07%."
+  },
+  "poof_in_S_cosm": {
+   "S_cosm": -0.5023773182,
+   "S_cosm_with_Poof_removed_from_C_eff_and_B_in": -0.558015556,
+   "fractional_change": -0.09970732401,
+   "product_without_Poof": 0.3504971803,
+   "T3_valve_scale_beta_times_poof_factor": 2.346034972e-17
+  },
+  "nest_scan": [
+   {
+    "generation": 0,
+    "domain": "Particle_Physics",
+    "D_eff": 5,
+    "bulk_medium": false,
+    "S": 0.9501974702,
+    "|S|·A_bleed/A_in": 0.5968319887,
+    "rel_to_Omega_m": 0.8927267469
+   },
+   {
+    "generation": 1,
+    "domain": "Quantum_Mechanics",
+    "D_eff": 5,
+    "bulk_medium": false,
+    "S": 0.9501974702,
+    "|S|·A_bleed/A_in": 0.5968319887,
+    "rel_to_Omega_m": 0.8927267469
+   },
+   {
+    "generation": 2,
+    "domain": "Atomic_Physics",
+    "D_eff": 6,
+    "bulk_medium": false,
+    "S": 0.7587603803,
+    "|S|·A_bleed/A_in": 0.4765877419,
+    "rel_to_Omega_m": 0.5113974846
+   },
+   {
+    "generation": 2,
+    "domain": "High_Energy_Physics",
+    "D_eff": 6,
+    "bulk_medium": false,
+    "S": 0.8873295224,
+    "|S|·A_bleed/A_in": 0.5573437733,
+    "rel_to_Omega_m": 0.7674982022
+   },
+   {
+    "generation": 3,
+    "domain": "Physical_Chemistry",
+    "D_eff": 6,
+    "bulk_medium": false,
+    "S": 0.9552893401,
+    "|S|·A_bleed/A_in": 0.6000302616,
+    "rel_to_Omega_m": 0.9028693948
+   },
+   {
+    "generation": 3,
+    "domain": "Chemistry",
+    "D_eff": 6,
+    "bulk_medium": false,
+    "S": 0.9552893401,
+    "|S|·A_bleed/A_in": 0.6000302616,
+    "rel_to_Omega_m": 0.9028693948
+   },
+   {
+    "generation": 4,
+    "domain": "Electromagnetism",
+    "D_eff": 7,
+    "bulk_medium": false,
+    "S": 0.9557285701,
+    "|S|·A_bleed/A_in": 0.6003061479,
+    "rel_to_Omega_m": 0.9037443102
+   },
+   {
+    "generation": 4,
+    "domain": "Molecular_Chemistry",
+    "D_eff": 7,
+    "bulk_medium": false,
+    "S": 0.9557285701,
+    "|S|·A_bleed/A_in": 0.6003061479,
+    "rel_to_Omega_m": 0.9037443102
+   },
+   {
+    "generation": 5,
+    "domain": "Optics",
+    "D_eff": 8,
+    "bulk_medium": false,
+    "S": 0.9536594523,
+    "|S|·A_bleed/A_in": 0.5990065069,
+    "rel_to_Omega_m": 0.8996227726
+   },
+   {
+    "generation": 5,
+    "domain": "Acoustics",
+    "D_eff": 8,
+    "bulk_medium": false,
+    "S": 0.9536594523,
+    "|S|·A_bleed/A_in": 0.5990065069,
+    "rel_to_Omega_m": 0.8996227726
+   },
+   {
+    "generation": 5,
+    "domain": "Materials_Science",
+    "D_eff": 8,
+    "bulk_medium": false,
+    "S": 0.9536594523,
+    "|S|·A_bleed/A_in": 0.5990065069,
+    "rel_to_Omega_m": 0.8996227726
+   },
+   {
+    "generation": 6,
+    "domain": "Quantum_Computing",
+    "D_eff": 8,
+    "bulk_medium": true,
+    "S": -0.6526335205,
+    "|S|·A_bleed/A_in": 0.4099280141,
+    "rel_to_Omega_m": 0.30000022
+   },
+   {
+    "generation": 6,
+    "domain": "Quantum_Optics",
+    "D_eff": 8,
+    "bulk_medium": false,
+    "S": 0.9536594523,
+    "|S|·A_bleed/A_in": 0.5990065069,
+    "rel_to_Omega_m": 0.8996227726
+   },
+   {
+    "generation": 7,
+    "domain": "Biology",
+    "D_eff": 9,
+    "bulk_medium": true,
+    "S": -0.6456637056,
+    "|S|·A_bleed/A_in": 0.4055501783,
+    "rel_to_Omega_m": 0.2861168372
+   },
+   {
+    "generation": 8,
+    "domain": "Biochemistry",
+    "D_eff": 10,
+    "bulk_medium": false,
+    "S": 0.9459440806,
+    "|S|·A_bleed/A_in": 0.5941603767,
+    "rel_to_Omega_m": 0.884254293
+   },
+   {
+    "generation": 9,
+    "domain": "Neuroscience",
+    "D_eff": 11,
+    "bulk_medium": false,
+    "S": 0.9412706272,
+    "|S|·A_bleed/A_in": 0.5912249168,
+    "rel_to_Omega_m": 0.8749451014
+   },
+   {
+    "generation": 9,
+    "domain": "Condensed_Matter",
+    "D_eff": 11,
+    "bulk_medium": false,
+    "S": 0.9412706272,
+    "|S|·A_bleed/A_in": 0.5912249168,
+    "rel_to_Omega_m": 0.8749451014
+   },
+   {
+    "generation": 10,
+    "domain": "Thermodynamics",
+    "D_eff": 12,
+    "bulk_medium": false,
+    "S": 0.9363875641,
+    "|S|·A_bleed/A_in": 0.5881577983,
+    "rel_to_Omega_m": 0.865218382
+   },
+   {
+    "generation": 10,
+    "domain": "Fluid_Dynamics",
+    "D_eff": 12,
+    "bulk_medium": true,
+    "S": -0.6179071389,
+    "|S|·A_bleed/A_in": 0.3881159002,
+    "rel_to_Omega_m": 0.2308277022
+   },
+   {
+    "generation": 10,
+    "domain": "Nuclear_Physics",
+    "D_eff": 12,
+    "bulk_medium": false,
+    "S": 0.9363875641,
+    "|S|·A_bleed/A_in": 0.5881577983,
+    "rel_to_Omega_m": 0.865218382
+   },
+   {
+    "generation": 10,
+    "domain": "Ecology",
+    "D_eff": 12,
+    "bulk_medium": true,
+    "S": -0.6179071389,
+    "|S|·A_bleed/A_in": 0.3881159002,
+    "rel_to_Omega_m": 0.2308277022
+   },
+   {
+    "generation": 11,
+    "domain": "Meteorology",
+    "D_eff": 13,
+    "bulk_medium": true,
+    "S": -0.6079341915,
+    "|S|·A_bleed/A_in": 0.3818517559,
+    "rel_to_Omega_m": 0.2109622901
+   },
+   {
+    "generation": 11,
+    "domain": "Psychology",
+    "D_eff": 13,
+    "bulk_medium": false,
+    "S": 0.9314273112,
+    "|S|·A_bleed/A_in": 0.5850421959,
+    "rel_to_Omega_m": 0.8553379062
+   },
+   {
+    "generation": 12,
+    "domain": "Atmospheric_Physics",
+    "D_eff": 14,
+    "bulk_medium": true,
+    "S": -0.5979722302,
+    "|S|·A_bleed/A_in": 0.3755945122,
+    "rel_to_Omega_m": 0.1911187616
+   },
+   {
+    "generation": 12,
+    "domain": "Oceanography",
+    "D_eff": 14,
+    "bulk_medium": true,
+    "S": -0.5979722302,
+    "|S|·A_bleed/A_in": 0.3755945122,
+    "rel_to_Omega_m": 0.1911187616
+   },
+   {
+    "generation": 13,
+    "domain": "Seismology",
+    "D_eff": 15,
+    "bulk_medium": true,
+    "S": -0.5881253441,
+    "|S|·A_bleed/A_in": 0.3694095488,
+    "rel_to_Omega_m": 0.1715044549
+   },
+   {
+    "generation": 13,
+    "domain": "Sociology",
+    "D_eff": 15,
+    "bulk_medium": false,
+    "S": 0.921574969,
+    "|S|·A_bleed/A_in": 0.5788538053,
+    "rel_to_Omega_m": 0.835712731
+   },
+   {
+    "generation": 14,
+    "domain": "Geophysics",
+    "D_eff": 16,
+    "bulk_medium": true,
+    "S": -0.5784581667,
+    "|S|·A_bleed/A_in": 0.3633374628,
+    "rel_to_Omega_m": 0.1522481151
+   },
+   {
+    "generation": 15,
+    "domain": "Astronomy",
+    "D_eff": 18,
+    "bulk_medium": false,
+    "S": 0.9074880552,
+    "|S|·A_bleed/A_in": 0.5700056227,
+    "rel_to_Omega_m": 0.8076525865
+   },
+   {
+    "generation": 15,
+    "domain": "Economics",
+    "D_eff": 18,
+    "bulk_medium": false,
+    "S": 0.9074880552,
+    "|S|·A_bleed/A_in": 0.5700056227,
+    "rel_to_Omega_m": 0.8076525865
+   },
+   {
+    "generation": 16,
+    "domain": "Planetary_Science",
+    "D_eff": 19,
+    "bulk_medium": false,
+    "S": 0.9030342054,
+    "|S|·A_bleed/A_in": 0.5672080989,
+    "rel_to_Omega_m": 0.7987808298
+   },
+   {
+    "generation": 17,
+    "domain": "Quantum_Gravity",
+    "D_eff": 21,
+    "bulk_medium": true,
+    "S": -0.5337062417,
+    "|S|·A_bleed/A_in": 0.3352281684,
+    "rel_to_Omega_m": 0.0631054179
+   },
+   {
+    "generation": 18,
+    "domain": "Particle_Astrophysics",
+    "D_eff": 23,
+    "bulk_medium": true,
+    "S": -0.5175673356,
+    "|S|·A_bleed/A_in": 0.3250911014,
+    "rel_to_Omega_m": 0.03095784837
+   },
+   {
+    "generation": 18,
+    "domain": "Astrophysics",
+    "D_eff": 23,
+    "bulk_medium": false,
+    "S": 0.8864814758,
+    "|S|·A_bleed/A_in": 0.5568111037,
+    "rel_to_Omega_m": 0.7658089529
+   },
+   {
+    "generation": 19,
+    "domain": "Cosmology",
+    "D_eff": 25,
+    "bulk_medium": true,
+    "S": -0.5023773182,
+    "|S|·A_bleed/A_in": 0.3155500444,
+    "rel_to_Omega_m": 0.0007003985833
+   }
+  ],
+  "D_scan_bulk_look": [
+   {
+    "D": 5,
+    "|S|·A_bleed/A_in": 0.4055559878
+   },
+   {
+    "D": 6,
+    "|S|·A_bleed/A_in": 0.4119863471
+   },
+   {
+    "D": 7,
+    "|S|·A_bleed/A_in": 0.4125410366
+   },
+   {
+    "D": 8,
+    "|S|·A_bleed/A_in": 0.4099280141
+   },
+   {
+    "D": 9,
+    "|S|·A_bleed/A_in": 0.4055501783
+   },
+   {
+    "D": 10,
+    "|S|·A_bleed/A_in": 0.4001845185
+   },
+   {
+    "D": 11,
+    "|S|·A_bleed/A_in": 0.394282564
+   },
+   {
+    "D": 12,
+    "|S|·A_bleed/A_in": 0.3881159002
+   },
+   {
+    "D": 13,
+    "|S|·A_bleed/A_in": 0.3818517559
+   },
+   {
+    "D": 14,
+    "|S|·A_bleed/A_in": 0.3755945122
+   },
+   {
+    "D": 15,
+    "|S|·A_bleed/A_in": 0.3694095488
+   },
+   {
+    "D": 16,
+    "|S|·A_bleed/A_in": 0.3633374628
+   },
+   {
+    "D": 17,
+    "|S|·A_bleed/A_in": 0.3574028128
+   },
+   {
+    "D": 18,
+    "|S|·A_bleed/A_in": 0.3516196371
+   },
+   {
+    "D": 19,
+    "|S|·A_bleed/A_in": 0.3459950129
+   },
+   {
+    "D": 20,
+    "|S|·A_bleed/A_in": 0.3405313939
+   },
+   {
+    "D": 21,
+    "|S|·A_bleed/A_in": 0.3352281684
+   },
+   {
+    "D": 22,
+    "|S|·A_bleed/A_in": 0.3300827116
+   },
+   {
+    "D": 23,
+    "|S|·A_bleed/A_in": 0.3250911014
+   },
+   {
+    "D": 24,
+    "|S|·A_bleed/A_in": 0.3202486105
+   },
+   {
+    "D": 25,
+    "|S|·A_bleed/A_in": 0.3155500444
+   }
+  ],
+  "D_where_product_equals_Omega_m": null
+ },
+ "multiscale": {
+  "poof": 0.1534822149,
+  "suction": 0.1470339854,
+  "nest_generations": 20,
+  "scale_factors": {
+   "single scale": 1.0,
+   "Poof^n per scale, infinite hierarchy": 1.181310089,
+   "Poof^n per scale, 20 nest generations": 1.181310089,
+   "(Poof+suction)^n per scale, infinite hierarchy": 1.429625676
+  },
+  "scale_weights_Poof": [
+   {
+    "scale_n": 0,
+    "weight_q^n": 1.0,
+    "Xi_n": 1.0
+   },
+   {
+    "scale_n": 1,
+    "weight_q^n": 0.1534822149,
+    "Xi_n": 0.1534822149
+   },
+   {
+    "scale_n": 2,
+    "weight_q^n": 0.02355679029,
+    "Xi_n": 0.02355679029
+   },
+   {
+    "scale_n": 3,
+    "weight_q^n": 0.003615548349,
+    "Xi_n": 0.003615548349
+   },
+   {
+    "scale_n": 4,
+    "weight_q^n": 0.0005549223687,
+    "Xi_n": 0.0005549223687
+   },
+   {
+    "scale_n": 5,
+    "weight_q^n": 8.517071424e-05,
+    "Xi_n": 8.517071424e-05
+   }
+  ],
+  "scenarios": [
+   {
+    "name": "IMF bound >20 M⊙; single scale; MD14 (Salpeter)",
+    "sfrd": "MD14 (Salpeter)",
+    "Xi_scale0": 0.07401676572,
+    "scale_factor": 1.0,
+    "Xi_total": 0.07401676572,
+    "Xi_over_IMF_bound": 1.0,
+    "H0_true": 67.41046011,
+    "Omega_BH0": 0.0143713549,
+    "BH_share_of_DE": 0.02095971182,
+    "baryon_survival": 0.9903913933,
+    "cpl": {
+     "w0": -1.000128047,
+     "wa": -0.006334372876,
+     "rms_rel_E2": 3.093134482e-05
+    },
+    "predictions": {
+     "H0_true": 67.41046011,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22219869,
+     "bao_bbn_theta": 67.23046049,
+     "bao_cmb": 67.37394238,
+     "local_ladder": 67.44883259,
+     "masers": 67.42677606,
+     "siren": 67.41771874,
+     "lensing": 67.40667497,
+     "lensing_min": 67.40368206,
+     "lensing_max": 67.40888947,
+     "sn_Omega_m": 0.314443642
+    }
+   },
+   {
+    "name": "ceiling: all stars >8 M⊙; single scale; MD14 (Salpeter)",
+    "sfrd": "MD14 (Salpeter)",
+    "Xi_scale0": 0.1389969796,
+    "scale_factor": 1.0,
+    "Xi_total": 0.1389969796,
+    "Xi_over_IMF_bound": 1.877912096,
+    "H0_true": 67.45833832,
+    "Omega_BH0": 0.02695282079,
+    "BH_share_of_DE": 0.03925969889,
+    "baryon_survival": 0.9819549728,
+    "cpl": {
+     "w0": -1.000230368,
+     "wa": -0.01193584194,
+     "rms_rel_E2": 5.881187088e-05
+    },
+    "predictions": {
+     "H0_true": 67.45833832,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.23634052,
+     "bao_bbn_theta": 67.25260512,
+     "bao_cmb": 67.38974692,
+     "local_ladder": 67.49442482,
+     "masers": 67.47368802,
+     "siren": 67.46516693,
+     "lensing": 67.45246269,
+     "lensing_min": 67.44774611,
+     "lensing_max": 67.45592043,
+     "sn_Omega_m": 0.3136263297
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, infinite hierarchy; MD14 (Salpeter)",
+    "sfrd": "MD14 (Salpeter)",
+    "Xi_scale0": 0.07401676572,
+    "scale_factor": 1.181310089,
+    "Xi_total": 0.0874367521,
+    "Xi_over_IMF_bound": 1.181310089,
+    "H0_true": 67.42034645,
+    "Omega_BH0": 0.01697243488,
+    "BH_share_of_DE": 0.02474680091,
+    "baryon_survival": 0.9886491379,
+    "cpl": {
+     "w0": -1.000149968,
+     "wa": -0.007488051142,
+     "rms_rel_E2": 3.663350133e-05
+    },
+    "predictions": {
+     "H0_true": 67.42034645,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22512428,
+     "bao_bbn_theta": 67.23503277,
+     "bao_cmb": 67.37720469,
+     "local_ladder": 67.45824669,
+     "masers": 67.43646279,
+     "siren": 67.42751625,
+     "lensing": 67.41612969,
+     "lensing_min": 67.41278119,
+     "lensing_max": 67.41860081,
+     "sn_Omega_m": 0.3142746994
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, 20 nest generations; MD14 (Salpeter)",
+    "sfrd": "MD14 (Salpeter)",
+    "Xi_scale0": 0.07401676572,
+    "scale_factor": 1.181310089,
+    "Xi_total": 0.0874367521,
+    "Xi_over_IMF_bound": 1.181310089,
+    "H0_true": 67.42034645,
+    "Omega_BH0": 0.01697243488,
+    "BH_share_of_DE": 0.02474680091,
+    "baryon_survival": 0.9886491379,
+    "cpl": {
+     "w0": -1.000149968,
+     "wa": -0.007488051142,
+     "rms_rel_E2": 3.663350133e-05
+    },
+    "predictions": {
+     "H0_true": 67.42034645,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22512428,
+     "bao_bbn_theta": 67.23503277,
+     "bao_cmb": 67.37720469,
+     "local_ladder": 67.45824669,
+     "masers": 67.43646279,
+     "siren": 67.42751625,
+     "lensing": 67.41612969,
+     "lensing_min": 67.41278119,
+     "lensing_max": 67.41860081,
+     "sn_Omega_m": 0.3142746994
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; (Poof+suction)^n per scale, infinite hierarchy; MD14 (Salpeter)",
+    "sfrd": "MD14 (Salpeter)",
+    "Xi_scale0": 0.07401676572,
+    "scale_factor": 1.429625676,
+    "Xi_total": 0.1058162687,
+    "Xi_over_IMF_bound": 1.429625676,
+    "H0_true": 67.4338878,
+    "Omega_BH0": 0.02053249378,
+    "BH_share_of_DE": 0.02992694752,
+    "baryon_survival": 0.9862629507,
+    "cpl": {
+     "w0": -1.00017931,
+     "wa": -0.009070809428,
+     "rms_rel_E2": 4.449005151e-05
+    },
+    "predictions": {
+     "H0_true": 67.4338878,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22912043,
+     "bao_bbn_theta": 67.24129613,
+     "bao_cmb": 67.38167468,
+     "local_ladder": 67.4711414,
+     "masers": 67.44973081,
+     "siren": 67.44093596,
+     "lensing": 67.42907982,
+     "lensing_min": 67.42524398,
+     "lensing_max": 67.4319025,
+     "sn_Omega_m": 0.3140434468
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; single scale; MF17 (Kroupa)",
+    "sfrd": "MF17 (Kroupa)",
+    "Xi_scale0": 0.116643561,
+    "scale_factor": 1.0,
+    "Xi_total": 0.116643561,
+    "Xi_over_IMF_bound": 1.0,
+    "H0_true": 67.41898729,
+    "Omega_BH0": 0.01545771254,
+    "BH_share_of_DE": 0.02253961693,
+    "baryon_survival": 0.9892385595,
+    "cpl": {
+     "w0": -1.000042008,
+     "wa": -0.007711809935,
+     "rms_rel_E2": 4.321381016e-05
+    },
+    "predictions": {
+     "H0_true": 67.41898729,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22512663,
+     "bao_bbn_theta": 67.23491269,
+     "bao_cmb": 67.37712108,
+     "local_ladder": 67.45699788,
+     "masers": 67.43515052,
+     "siren": 67.42617799,
+     "lensing": 67.41513306,
+     "lensing_min": 67.41203338,
+     "lensing_max": 67.41738606,
+     "sn_Omega_m": 0.3143092524
+    }
+   },
+   {
+    "name": "ceiling: all stars >8 M⊙; single scale; MF17 (Kroupa)",
+    "sfrd": "MF17 (Kroupa)",
+    "Xi_scale0": 0.2130070337,
+    "scale_factor": 1.0,
+    "Xi_total": 0.2130070337,
+    "Xi_over_IMF_bound": 1.826136239,
+    "H0_true": 67.4710949,
+    "Omega_BH0": 0.02818818241,
+    "BH_share_of_DE": 0.04104732535,
+    "baryon_survival": 0.9803468151,
+    "cpl": {
+     "w0": -1.000064408,
+     "wa": -0.01413267832,
+     "rms_rel_E2": 7.988607304e-05
+    },
+    "predictions": {
+     "H0_true": 67.4710949,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.2408455,
+     "bao_bbn_theta": 67.25942892,
+     "bao_cmb": 67.39461942,
+     "local_ladder": 67.50665568,
+     "masers": 67.48622285,
+     "siren": 67.47782488,
+     "lensing": 67.46521624,
+     "lensing_min": 67.46040546,
+     "lensing_max": 67.46867119,
+     "sn_Omega_m": 0.3134295937
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, infinite hierarchy; MF17 (Kroupa)",
+    "sfrd": "MF17 (Kroupa)",
+    "Xi_scale0": 0.116643561,
+    "scale_factor": 1.181310089,
+    "Xi_total": 0.1377922154,
+    "Xi_over_IMF_bound": 1.181310089,
+    "H0_true": 67.43042094,
+    "Omega_BH0": 0.01825471076,
+    "BH_share_of_DE": 0.0266101923,
+    "baryon_survival": 0.9872872132,
+    "cpl": {
+     "w0": -1.000047878,
+     "wa": -0.009117104673,
+     "rms_rel_E2": 5.118652586e-05
+    },
+    "predictions": {
+     "H0_true": 67.43042094,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22858051,
+     "bao_bbn_theta": 67.24029058,
+     "bao_cmb": 67.38095968,
+     "local_ladder": 67.46789373,
+     "masers": 67.44635688,
+     "siren": 67.43751049,
+     "lensing": 67.42612252,
+     "lensing_min": 67.42264775,
+     "lensing_max": 67.42863916,
+     "sn_Omega_m": 0.3141160193
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, 20 nest generations; MF17 (Kroupa)",
+    "sfrd": "MF17 (Kroupa)",
+    "Xi_scale0": 0.116643561,
+    "scale_factor": 1.181310089,
+    "Xi_total": 0.1377922154,
+    "Xi_over_IMF_bound": 1.181310089,
+    "H0_true": 67.43042094,
+    "Omega_BH0": 0.01825471076,
+    "BH_share_of_DE": 0.0266101923,
+    "baryon_survival": 0.9872872132,
+    "cpl": {
+     "w0": -1.000047878,
+     "wa": -0.009117104673,
+     "rms_rel_E2": 5.118652586e-05
+    },
+    "predictions": {
+     "H0_true": 67.43042094,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.22858051,
+     "bao_bbn_theta": 67.24029058,
+     "bao_cmb": 67.38095968,
+     "local_ladder": 67.46789373,
+     "masers": 67.44635688,
+     "siren": 67.43751049,
+     "lensing": 67.42612252,
+     "lensing_min": 67.42264775,
+     "lensing_max": 67.42863916,
+     "sn_Omega_m": 0.3141160193
+    }
+   },
+   {
+    "name": "IMF bound >20 M⊙; (Poof+suction)^n per scale, infinite hierarchy; MF17 (Kroupa)",
+    "sfrd": "MF17 (Kroupa)",
+    "Xi_scale0": 0.116643561,
+    "scale_factor": 1.429625676,
+    "Xi_total": 0.1667566297,
+    "Xi_over_IMF_bound": 1.429625676,
+    "H0_true": 67.44608213,
+    "Omega_BH0": 0.02208257046,
+    "BH_share_of_DE": 0.0321771228,
+    "baryon_survival": 0.9846146275,
+    "cpl": {
+     "w0": -1.000055037,
+     "wa": -0.01104533501,
+     "rms_rel_E2": 6.21745915e-05
+    },
+    "predictions": {
+     "H0_true": 67.44608213,
+     "cmb": 67.35594879,
+     "bao_bbn": 67.23330256,
+     "bao_bbn_theta": 67.2476575,
+     "bao_cmb": 67.38621712,
+     "local_ladder": 67.4828185,
+     "masers": 67.46170687,
+     "siren": 67.45303319,
+     "lensing": 67.44117528,
+     "lensing_min": 67.43718639,
+     "lensing_max": 67.44405313,
+     "sn_Omega_m": 0.3138515355
+    }
+   }
+  ],
+  "spread": [
+   {
+    "name": "IMF bound >20 M⊙; single scale; MD14 (Salpeter)",
+    "local_minus_cmb": 0.09288379721,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "ceiling: all stars >8 M⊙; single scale; MD14 (Salpeter)",
+    "local_minus_cmb": 0.1384760314,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, infinite hierarchy; MD14 (Salpeter)",
+    "local_minus_cmb": 0.1022979037,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, 20 nest generations; MD14 (Salpeter)",
+    "local_minus_cmb": 0.1022979037,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; (Poof+suction)^n per scale, infinite hierarchy; MD14 (Salpeter)",
+    "local_minus_cmb": 0.1151926091,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; single scale; MF17 (Kroupa)",
+    "local_minus_cmb": 0.1010490917,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "ceiling: all stars >8 M⊙; single scale; MF17 (Kroupa)",
+    "local_minus_cmb": 0.1507068952,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, infinite hierarchy; MF17 (Kroupa)",
+    "local_minus_cmb": 0.1119449362,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; Poof^n per scale, 20 nest generations; MF17 (Kroupa)",
+    "local_minus_cmb": 0.1119449362,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   },
+   {
+    "name": "IMF bound >20 M⊙; (Poof+suction)^n per scale, infinite hierarchy; MF17 (Kroupa)",
+    "local_minus_cmb": 0.126869715,
+    "ordering": "local_ladder > lensing > bao_cmb > cmb > bao_bbn"
+   }
+  ],
+  "smbh_channel_Omega_DE": {
+   "MD14 (Salpeter)": {
+    "local": 0.0002412557198,
+    "GWB": 0.001785292326
+   },
+   "MF17 (Kroupa)": {
+    "local": 0.0002317487626,
+    "GWB": 0.001714940843
+   }
+  },
+  "observed_local_minus_cmb": 6.14
+ },
+ "frb": {
+  "data": {
+   "file": "vendor/chime-frb/chimefrbcat2_subset.csv.gz",
+   "sha256": "6917b07bd48ebb7c8854d24f54609b6c6330bdbc53e79aa3e4eb4cee17d10b4c",
+   "n_events": 4147,
+   "n_repeater_events": 889,
+   "n_sources": 3339,
+   "n_repeater_sources": 81,
+   "selection": "excluded_flag = 1 and sidelobe_flag = 1 rows dropped; one record per event_id"
+  },
+  "concept_to_signatures": [
+   "Non-repeater = single tear ('a rock ripping through paper'): one event, no later bursts from the source.",
+   "Repeater = damped oscillation ('saloon doors flapping until they come to rest'): a sequence of bursts whose energy falls by a roughly constant ratio from one burst to the next, possibly set by Poof (0.1535) or 1 − Poof (0.8465).",
+   "Testable differences between the classes: width, bandwidth, fluence, number of sub-bursts, DM excess."
+  ],
+  "population_source_level": [
+   {
+    "n_a": 81,
+    "n_b": 3187,
+    "U_a": 171506.5,
+    "z": 5.064167579,
+    "p_two_sided": 4.101887097e-07,
+    "prob_a_gt_b": 0.6643753365,
+    "quantity": "boxcar width (s)",
+    "repeater_median": 0.00737279997,
+    "nonrepeater_median": 0.00393215986,
+    "statistic": "median",
+    "median_ratio_rep_over_nonrep": 1.875000059
+   },
+   {
+    "n_a": 81,
+    "n_b": 3187,
+    "U_a": 76661.0,
+    "z": -6.33907277,
+    "p_two_sided": 2.31152049e-10,
+    "prob_a_gt_b": 0.2969664571,
+    "quantity": "bandwidth (MHz)",
+    "repeater_median": 172.2900391,
+    "nonrepeater_median": 293.5058594,
+    "statistic": "median",
+    "median_ratio_rep_over_nonrep": 0.5870071536
+   },
+   {
+    "n_a": 81,
+    "n_b": 2942,
+    "U_a": 136065.0,
+    "z": 2.182640515,
+    "p_two_sided": 0.02906229367,
+    "prob_a_gt_b": 0.5709771634,
+    "quantity": "fluence (Jy ms)",
+    "repeater_median": 3.917231287,
+    "nonrepeater_median": 3.178565493,
+    "statistic": "median",
+    "median_ratio_rep_over_nonrep": 1.232389672
+   },
+   {
+    "n_a": 81,
+    "n_b": 3258,
+    "U_a": 79773.0,
+    "z": -6.087936609,
+    "p_two_sided": 1.143751368e-09,
+    "prob_a_gt_b": 0.3022872473,
+    "quantity": "DM excess, NE2001 (pc cm^-3)",
+    "repeater_median": 330.3751824,
+    "nonrepeater_median": 526.6072524,
+    "statistic": "median",
+    "median_ratio_rep_over_nonrep": 0.6273654244
+   },
+   {
+    "n_a": 81,
+    "n_b": 3258,
+    "U_a": 81225.0,
+    "z": -5.91851611,
+    "p_two_sided": 3.248591905e-09,
+    "prob_a_gt_b": 0.3077893732,
+    "quantity": "DM excess, YMW16 (pc cm^-3)",
+    "repeater_median": 326.3839823,
+    "nonrepeater_median": 523.2307162,
+    "statistic": "median",
+    "median_ratio_rep_over_nonrep": 0.6237859746
+   },
+   {
+    "n_a": 81,
+    "n_b": 3258,
+    "U_a": 183375.0,
+    "z": 15.63001343,
+    "p_two_sided": 4.547072445e-55,
+    "prob_a_gt_b": 0.6948707455,
+    "quantity": "source has ≥1 multi-sub-burst event (0/1)",
+    "repeater_median": 0.4320987654,
+    "nonrepeater_median": 0.0423572744,
+    "repeater_count": 35,
+    "nonrepeater_count": 138,
+    "statistic": "share of sources",
+    "median_ratio_rep_over_nonrep": null
+   }
+  ],
+  "n_tests_population": 6,
+  "width_ratio_vs_fsot_claim": {
+   "catalog2_source_median_ratio_rep_over_nonrep": 1.875000059,
+   "fsot_panel_repeater_width_class_ratio": 5.0
+  },
+  "fsot_puncture_classifier": {
+   "threshold_e_poof": 0.4172079157,
+   "event_level": {
+    "tp": 813,
+    "fn": 0,
+    "fp": 2939,
+    "tn": 3,
+    "repeater_recall": 1.0,
+    "nonrepeater_recall": 0.00101971448,
+    "balanced_accuracy": 0.5005098572,
+    "accuracy": 0.217310253,
+    "majority_baseline_accuracy": 0.7834886818
+   },
+   "source_level": {
+    "tp": 81,
+    "fn": 0,
+    "fp": 2939,
+    "tn": 3,
+    "repeater_recall": 1.0,
+    "nonrepeater_recall": 0.00101971448,
+    "balanced_accuracy": 0.5005098572,
+    "accuracy": 0.02778696659
+   },
+   "caveat": "A source labelled non-repeater in Catalog 2 may be a repeater not yet seen to repeat; repeater labels are lower bounds on the repeating population."
+  },
+  "sequences": {
+   "n_repeater_sources": 81,
+   "fluence_ratio_consecutive": {
+    "n_pairs": 678,
+    "frac_decreasing": 0.4955752212,
+    "sign_test_p": 0.8477413737,
+    "median_ratio": 1.005579125,
+    "mean_ln_ratio": 0.02249281318,
+    "sd_ln_ratio": 1.092797109
+   },
+   "consecutive_ratio_correlation": {
+    "n_triples": 565,
+    "corr": -0.501640691,
+    "vs_iid_null": {
+     "corr": -0.501640691,
+     "ci95_cluster_bootstrap": [
+      -0.5544671232,
+      -0.4349359384
+     ],
+     "target": -0.5,
+     "p_two_sided_vs_target": 0.925,
+     "n_sources": 51
+    },
+    "iid_null": -0.5,
+    "note": "For independent bursts, log(F2/F1) and log(F3/F2) share −log F2, so their correlation is −1/2 for any fluence distribution. A damped oscillator with ratio q would instead give positive correlation."
+   },
+   "waiting_time_correlation_all": {
+    "n_triples": 731,
+    "corr": 0.547923657,
+    "perm_p": 0.3313343328
+   },
+   "waiting_time_correlation_intra_session": {
+    "definition": "both gaps < 0.5 sidereal day (same transit)",
+    "n_triples": 124,
+    "corr": 0.1086835053,
+    "perm_p": 0.6936531734
+   },
+   "per_source": [
+    {
+     "source": "FRB20220912A",
+     "n_events": 324,
+     "n_ratios": 268,
+     "frac_decreasing": 0.5,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.002426498,
+     "longest_decreasing_run": 5
+    },
+    {
+     "source": "FRB20180916B",
+     "n_events": 104,
+     "n_ratios": 95,
+     "frac_decreasing": 0.4947368421,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.005106104,
+     "longest_decreasing_run": 4
+    },
+    {
+     "source": "FRB20190303A",
+     "n_events": 32,
+     "n_ratios": 29,
+     "frac_decreasing": 0.4827586207,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.137204709,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20201124A",
+     "n_events": 32,
+     "n_ratios": 27,
+     "frac_decreasing": 0.4444444444,
+     "sign_test_p": 0.7011080384,
+     "median_ratio": 1.029771458,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20190117A",
+     "n_events": 19,
+     "n_ratios": 10,
+     "frac_decreasing": 0.6,
+     "sign_test_p": 0.75390625,
+     "median_ratio": 0.5869406079,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20190417A",
+     "n_events": 18,
+     "n_ratios": 15,
+     "frac_decreasing": 0.6,
+     "sign_test_p": 0.6072387695,
+     "median_ratio": 0.7648025873,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20180814A",
+     "n_events": 17,
+     "n_ratios": 16,
+     "frac_decreasing": 0.4375,
+     "sign_test_p": 0.8036193848,
+     "median_ratio": 1.028162156,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20190208A",
+     "n_events": 17,
+     "n_ratios": 14,
+     "frac_decreasing": 0.5,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.026342934,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20200929C",
+     "n_events": 17,
+     "n_ratios": 10,
+     "frac_decreasing": 0.5,
+     "sign_test_p": 1.0,
+     "median_ratio": 0.9494629883,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20191106C",
+     "n_events": 16,
+     "n_ratios": 14,
+     "frac_decreasing": 0.5714285714,
+     "sign_test_p": 0.7905273438,
+     "median_ratio": 0.8907502364,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20181119A",
+     "n_events": 15,
+     "n_ratios": 13,
+     "frac_decreasing": 0.5384615385,
+     "sign_test_p": 1.0,
+     "median_ratio": 0.9954579106,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20220529A",
+     "n_events": 14,
+     "n_ratios": 11,
+     "frac_decreasing": 0.5454545455,
+     "sign_test_p": 1.0,
+     "median_ratio": 0.7467691396,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20190212A",
+     "n_events": 11,
+     "n_ratios": 8,
+     "frac_decreasing": 0.125,
+     "sign_test_p": 0.0703125,
+     "median_ratio": 1.530439993,
+     "longest_decreasing_run": 1
+    },
+    {
+     "source": "FRB20181030A",
+     "n_events": 9,
+     "n_ratios": 8,
+     "frac_decreasing": 0.375,
+     "sign_test_p": 0.7265625,
+     "median_ratio": 1.2720032,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20210601A",
+     "n_events": 9,
+     "n_ratios": 7,
+     "frac_decreasing": 0.4285714286,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.212109617,
+     "longest_decreasing_run": 1
+    },
+    {
+     "source": "FRB20190804E",
+     "n_events": 8,
+     "n_ratios": 7,
+     "frac_decreasing": 0.7142857143,
+     "sign_test_p": 0.453125,
+     "median_ratio": 0.7447255977,
+     "longest_decreasing_run": 3
+    },
+    {
+     "source": "FRB20190907A",
+     "n_events": 8,
+     "n_ratios": 7,
+     "frac_decreasing": 0.5714285714,
+     "sign_test_p": 1.0,
+     "median_ratio": 0.9104551362,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20220505A",
+     "n_events": 8,
+     "n_ratios": 5,
+     "frac_decreasing": 0.2,
+     "sign_test_p": 0.375,
+     "median_ratio": 1.254237789,
+     "longest_decreasing_run": 1
+    },
+    {
+     "source": "FRB20190915D",
+     "n_events": 7,
+     "n_ratios": 6,
+     "frac_decreasing": 0.3333333333,
+     "sign_test_p": 0.6875,
+     "median_ratio": 1.400419532,
+     "longest_decreasing_run": 1
+    },
+    {
+     "source": "FRB20190929E",
+     "n_events": 7,
+     "n_ratios": 6,
+     "frac_decreasing": 0.5,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.005216318,
+     "longest_decreasing_run": 2
+    },
+    {
+     "source": "FRB20190905A",
+     "n_events": 6,
+     "n_ratios": 5,
+     "frac_decreasing": 0.4,
+     "sign_test_p": 1.0,
+     "median_ratio": 2.87151247,
+     "longest_decreasing_run": 1
+    },
+    {
+     "source": "FRB20201221B",
+     "n_events": 6,
+     "n_ratios": 5,
+     "frac_decreasing": 0.4,
+     "sign_test_p": 1.0,
+     "median_ratio": 1.501288135,
+     "longest_decreasing_run": 1
+    }
+   ]
+  },
+  "subbursts": {
+   "repeater": {
+    "n_multi_sub_events": 165,
+    "median_sub_separation_ms": 9.23727639,
+    "peak_freq_down_pairs": 230,
+    "peak_freq_up_pairs": 42,
+    "frac_down": 0.8455882353,
+    "sign_test_p": 1.449172993e-32
+   },
+   "nonrepeater": {
+    "n_multi_sub_events": 138,
+    "median_sub_separation_ms": 5.937530659,
+    "peak_freq_down_pairs": 117,
+    "peak_freq_up_pairs": 64,
+    "frac_down": 0.6464088398,
+    "sign_test_p": 9.995331947e-05
+   },
+   "fisher_two_sided_down_fraction_differs": 1.523482762e-06
+  },
+  "poof_ratios": {
+   "Poof": 0.1534822149,
+   "1-Poof": 0.8465177851
+  }
+ },
+ "sources": {
+  "chime-cat2": {
+   "cite": "CHIME/FRB Collaboration, 'The Second CHIME/FRB Catalog of Fast Radio Bursts', arXiv:2601.09399 (2026); data release 20251231, CADC doi:10.11570/25.0066",
+   "url": "https://www.chime-frb.ca/catalogs/catalog2",
+   "printed": "4,539 bursts · 5,045 rows; Repeating sources 83 (catalog page). Column subset committed at vendor/chime-frb/chimefrbcat2_subset.csv.gz, sha256 6917b07b…0b4c; original CSV sha256 5108ada7…7a48."
+  },
+  "chime-cat1": {
+   "cite": "CHIME/FRB Collaboration, 'The First CHIME/FRB Fast Radio Burst Catalog', ApJS 257, 59 (2021), arXiv:2106.04352",
+   "url": "https://arxiv.org/abs/2106.04352",
+   "printed": "Catalog 1 bursts are included in Catalog 2 (catalog1_flag)."
+  },
+  "chime-rep2023": {
+   "cite": "CHIME/FRB Collaboration, 'CHIME/FRB Discovery of 25 Repeating Fast Radio Burst Sources', ApJ (2023), doi:10.3847/1538-4357/acc6c1",
+   "url": "https://doi.org/10.3847/1538-4357/acc6c1",
+   "printed": "Source-level table only in the machine-readable release: 'Its individual-burst machine-readable values are not reproduced in the paper text, so no burst-row JSON is claimed here.'"
+  },
+  "pleunis2021": {
+   "cite": "Z. Pleunis et al., 'Fast Radio Burst Morphology in the First CHIME/FRB Catalog', ApJ 923, 1 (2021), arXiv:2106.04356",
+   "url": "https://arxiv.org/abs/2106.04356",
+   "printed": "Repeating sources have larger widths and narrower bandwidths than apparent non-repeaters (Catalog 1)."
+  },
+  "fsot-frb-orifice": {
+   "cite": "FSOT-2.1-Lean data/frb_orifice_outgassing_benchmark.json at commit 1864f72 (Damian's FSOT repository)",
+   "url": "https://github.com/dappalumbo91/FSOT-2.1-Lean/blob/1864f72c64ef7a54c3bb9e931f397e68d57068f1/data/frb_orifice_outgassing_benchmark.json",
+   "printed": "source: 'BH→WH orifice (CONCEPTS C2): POOF outgassing, saloon-door vs paper-rip'; note 'E=width_ms×fluence vs e·POOF; saloon-door vs paper-rip'; threshold_e_poof 0.41720791573923177; classifier 37 of 37; policy 'repeater_is_post_poof', 'oneshot_is_single_rip'; repeater_width_class_ratio computed 5.0 vs Particle D_eff=5."
+  },
+  "omni-lock8": {
+   "cite": "FSOT-Omni-Solver LOCK8 §8.3 hub dynamics (toe-data data/rules/FSOT-Omni-Solver.jsonl, id fsot_omni_solver.phase3_locked8_lock8_md.00025)",
+   "url": "https://github.com/dappalumbo91/toe-data",
+   "printed": "'kappa = (POOF + SUCTION) A_BLEED: inter-scale coupling (bleed) coefficient.'"
+  },
+  "lacy2024": {
+   "cite": "M. Lacy et al., 'Constraints on Cosmological Coupling from the Accretion History of Supermassive Black Holes', ApJL 961, L33 (2024)",
+   "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ad1b5f",
+   "doi": "10.3847/2041-8213/ad1b5f",
+   "printed": "'Using an estimate of the local SMBH mass density of ≈1.0 × 10^6 M⊙ Mpc−1 [sic; Mpc−3] ... we constrain ... k, to lie in the range 0 < k ≲ 2'; 'if we adopt such a mass density at z = 0 of ≈7.4 × 10^6 M⊙ Mpc−1 [sic], this makes k = 3 viable'",
+   "rho_smbh_local": 1000000.0,
+   "rho_smbh_gwb": 7400000.0
+  },
+  "planck2018-vi-table2": {
+   "cite": "Planck Collaboration, 'Planck 2018 results. VI. Cosmological parameters', A&A 641, A6 (2020), arXiv:1807.06209v4, Table 2",
+   "url": "https://arxiv.org/pdf/1807.06209v4",
+   "doi": "10.1051/0004-6361/201833910",
+   "printed": "TT,TE,EE+lowE+lensing: Ωb h² 0.02237 ± 0.00015, Ωc h² 0.1200 ± 0.0012, z* 1089.92, r* 144.43 Mpc, 100θ* 1.04110 ± 0.00031; T0 = 2.7255 K; N_eff = 3.046, one 0.06 eV neutrino. +BAO: H0 67.66 ± 0.42."
+  }
+ }
+}
