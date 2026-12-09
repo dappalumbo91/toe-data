@@ -35,16 +35,20 @@ class Vendor(unittest.TestCase):
     def test_codata_and_pdg(self):
         legacy = _load("build_from_modules")
         legacy.CODATA_DST = VENDOR / "allascii.txt"
-        legacy.PDG_PATH = VENDOR / "mass_width_2024.txt"
+        legacy.PDG_PATH = VENDOR / "mass_width_2026.txt"
         conn = _memory()
         legacy.load_codata(conn)
         legacy.load_pdg(conn)
         fresh = [tuple(r[c] for c in VENDOR_COLS) for r in conn.execute("SELECT * FROM measurement ORDER BY id")]
         stored = [tuple(r[c] for c in VENDOR_COLS) for r in store.ledger_rows("measurement") if r["source_id"] == "codata-2022"]
         self.assertEqual(fresh, stored)
-        fresh_pdg = [tuple(r) for r in conn.execute("SELECT * FROM pdg_particle ORDER BY id")]
-        stored_pdg = [tuple(r.values()) for r in store.ledger_rows("pdg_particle")]
+        # pdg_particle carries the PDG 2026 Monte Carlo prints under the ids the 2024 import gave (other tables point at them).
+        # f(2)(2150) is the one line the 2026 file adds; it is not imported because particle_account has no row for it.
+        only_2026 = {("9070225", "f(2)(2150)          0")}
+        fresh_pdg = sorted(tuple(r)[1:] for r in conn.execute("SELECT * FROM pdg_particle") if (r["pdg_ids"], r["name_field"]) not in only_2026)
+        stored_pdg = sorted(tuple(r.values())[1:] for r in store.ledger_rows("pdg_particle"))
         self.assertEqual(fresh_pdg, stored_pdg)
+        self.assertEqual(sum(1 for r in conn.execute("SELECT * FROM pdg_particle")), len(stored_pdg) + len(only_2026))
 
     def test_sparc_and_pantheon(self):
         legacy = _load("build_from_modules")

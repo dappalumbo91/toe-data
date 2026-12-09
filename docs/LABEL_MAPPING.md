@@ -15,8 +15,8 @@ PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.
 | 3 | measurement | 1sigma | codata-2022 | standard uncertainty | approved as proposed |
 | 4 | measurement | 1sigma | nufit-6.0 | 68% interval | approved as proposed |
 | 5 | measurement | 1sigma | desi-dr2 | standard uncertainty | approved as proposed |
-| 6 | measurement | 1sigma | pdg-2024 | standard uncertainty | approved as proposed |
-| 7 | measurement | 1sigma | pdg-ckm-2024 | standard uncertainty | approved as proposed |
+| 6 | measurement | 1sigma | pdg-2026 | standard uncertainty | approved as proposed |
+| 7 | measurement | 1sigma | pdg-ckm-2026 | standard uncertainty | approved as proposed |
 | 8 | measurement | 1sigma | planck-2018 | 68% interval | maps to 68% interval like the other Planck rows |
 | 9 | measurement | 1sigma | fixsen-2009 | uncertainty as printed, level not stated | approved as proposed |
 | 10 | measurement | 1sigma | muon-g2-2025 | uncertainty as printed, level not stated | approved as proposed |
@@ -32,7 +32,7 @@ PGI's 22 labels (procedural-generated-intelligence@4e962a9 `pgi/corpus/measured.
 | 20 | measurement | 95pct | planck-2018, lee-2020 (limit=True) | uncertainty at CL = 95% | limit at 95% CL: Damian added the toe-data label 'uncertainty at CL = 95%' (not a PGI label; PGI is unchanged); limit_kind kept |
 | 21 | measurement | 95pct | planck-2018 (limit=False) | 95% interval | approved as proposed |
 | 22 | measurement | as_published | pdg-2024 | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
-| 23 | measurement | pdg_mc | pdg-2024-mc | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
+| 23 | measurement | pdg_mc | pdg-2026-mc | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian) |
 | 24 | table | (none) | pdg_particle | asymmetric standard uncertainty | asymmetric standard uncertainty (Damian); applies to the whole table, which has no label column |
 | 25 | fsot-coffee | SD | all rows | (unmapped) | left unmapped: sample spread |
 | 26 | fsot-coffee | SE | all rows | standard uncertainty | approved as proposed |

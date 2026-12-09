@@ -34,7 +34,7 @@ Discarded values are logged in `reports/discarded.md` and `reports/discarded.jso
 | 13 | m_s | (b), ledger only | no active record discarded; the only PDG 2024 copy is ledger #367 | ledger #367 (PDG 2024) vs PDG 2026 |
 | 14 | bbn.d_h | (b) + (c) | discarded `lean.toe_contested_sector_refresh.d_h` and `cpp.published.D_H` (PDG 2024 2.547e-5); kept PDG 2026 25.08e-6 | Cooke 2018 (`cpp.published.D_H_Cooke2018` 2.527e-5, independent measurement, (c)); ledger #419 (PDG 2024) |
 | 15 | bbn.li_h | (b) | discarded `lean.sota_observable_ledger_report.li7_abundance` 1.6e-10 (PDG 2024); kept PDG 2026 1.45e-10 | only ledger #422 (PDG 2024) |
-| 16 | bbn.y_p | **uncertain** | kept all | ledger #420 0.245 (PDG 2024 BBN), `cpp.published.Y_p` 0.2448 (PDG 2024 astrophysical-constants review), `pgi.pdg2026.bbn.y_p` 0.245 |
+| 16 | bbn.y_p | (b) | discarded `cpp.published.Y_p` 0.2448 (PDG 2024); kept PDG 2026 0.245; ledger #420 relabelled to PDG 2026 (same print) | none; the group agrees (Damian, 13:05) |
 | 17 | tau_n | (b) + (c) | discarded `cpp.published.tau_n_s` and `cpp.scoring_criteria_ironout1.tau_n_ucntau_877_82_0_287` (PDG 2024 878.4); kept PDG 2026 878.3 | UCNtau 2021 and 2025 single experiments ((c)); ledger #423 (PDG 2024 BBN input 879.4) |
 | 18 | ckm.v_ud | (c) | kept all: fit vs direct | fit vs direct, all PDG 2026 or matching |
 | 19 | ckm.v_us | (c) | kept all: fit vs direct | fit vs direct |
@@ -44,18 +44,18 @@ Discarded values are logged in `reports/discarded.md` and `reports/discarded.jso
 | 23 | ckm.v_cb | (b) + (c) | discarded `cpp.published.CKM_V_cb` (PDG 2024 fit) and the ironout2 direct pin 0.0411 (PDG 2024 direct); kept PDG 2026 fit and direct | fit vs direct; ledger #361 (PDG 2024 direct) |
 | 24 | ckm.v_td | (b) + (c) | discarded `cpp.published.CKM_V_td` (PDG 2024 fit); kept PDG 2026 fit | direct PDG 2026 vs fit PDG 2026 ((c)); ledger #362 (PDG 2024 direct) |
 | 25 | ckm.v_ts | (b) + (c) | discarded `cpp.published.CKM_V_ts` (PDG 2024 fit); kept PDG 2026 fit | direct PDG 2026 vs fit PDG 2026 ((c)); ledger #363 (PDG 2024 direct) |
-| 26 | ckm.v_tb | (c) + **uncertain** | kept all | fit PDG 2026 0.999115 vs direct single-top 1.010. The direct copy is PDG 2024 (`cpp.scoring_criteria_ironout2.ckm_v_tb_pin_wave9...`, ledger #364), and no PDG 2026 direct record exists |
+| 26 | ckm.v_tb | (b) + (c) | discarded the ironout2 direct pin 1.010 (PDG 2024); the PDG 2026 direct |V_tb| = 1.002 ± 0.024 (Eq. 12.15, verified in the PDF) is ledger #364, replaced in place; kept the PDG 2026 fit 0.999115 | fit vs direct ((c)) (Damian, 13:05) |
 | 27 | nufit.sin2_12 | (c) | kept all | PDG 2026 0.307 vs NuFIT 6.0 0.308; the stage-3 record `lean.neutrino_physics_panel_benchmark.sin2_theta12` 0.307 matches PDG 2024 and PDG 2026 |
-| 28 | nufit.sin2_13 | (c) + **uncertain** | kept all | PDG 2026 listing 0.0218 vs PDG 2026 summary 0.0217 (same edition, different tables); NuFIT 6.0 NO/IO |
+| 28 | nufit.sin2_13 | (c), decided | kept all | both kept by Damian (13:05): `cpp.published.sin2_13` 0.0218 is the PDG 2026 neutrino-mixing listing, `pgi.pdg2026.nu.sin2_theta13` 0.0217 is the PDG 2026 summary table, two different tables of the same edition (noted in the link basis); NuFIT 6.0 NO/IO |
 | 29 | nufit.sin2_23 | (b) + (c) | discarded `cpp.published.sin2_23` 0.558 (PDG 2024 NO); kept PDG 2026 NO 0.533 | PDG 2026 vs NuFIT 6.0; NO vs IO |
 | 30 | nufit.dm2_21 | (b) + (c) | discarded `cpp.published.dm2_21` and `lean.neutrino_physics_panel_benchmark.delta_m21_sq_ev2` (PDG 2024 7.53e-5); kept PDG 2026 7.60e-5 | PDG 2026 vs NuFIT 6.0 7.49e-5; `cpp.scoring_criteria_ironout1.43_5pp_dm2_21_solar` 7.49e-5 is a NuFIT-matching scoring target, kept |
 | 31 | nufit.dm2_3l | (b) + (c) | discarded `cpp.published.dm2_32` 2.455e-3 (PDG 2024 NO); kept PDG 2026 NO 2.445e-3 | PDG 2026 vs NuFIT 6.0; NO vs IO (sign) |
 | 32 | nufit.delta_cp | (c) | kept all | NuFIT 6.0 analyses (with/without SK) and NO/IO |
 | 33 | sigma0_had | (b) | discarded `cpp.published.sigma_had0_nb` 41.481 (PDG 2024); kept PDG 2026 41.4802 | none; the group agrees |
-| 34 | t_cmb | (c) + **uncertain** | kept all | Fixsen 2009 2.72548 K vs CO fit (Noterdaeme 2011) 2.725; `cpp.published.T0_K` 2.7255 (PDG 2024 astrophysical constants) may be Fixsen 2009 rounded |
+| 34 | t_cmb | (c), decided | kept all | Fixsen 2009 2.72548 K (ledger, PGI) and PDG 2.7255 K (`cpp.published.T0_K`) are each a source's own print, both kept by Damian (13:05); CO fit 2.725 (Noterdaeme 2011) is a different method |
 | 35 | a_mu.experiment | (c) | kept all | 2025 world average, FNAL run 1–6, PDG 2026, CODATA 2022 |
 | 36 | h0 | (c) | kept all | Planck vs SH0ES vs ACT and others |
-| 37–41 | gw150914.d_l, gw150914.m1, gw150914.m2, gw150914.m_final, gw150914.spin_final | **uncertain** | kept all | ledger (discovery paper, PRL 116, 061102 (2016)) vs PGI GWTC-1 (confident, GW150914 version 3). It is unclear whether this is a catalogue edition or a different analysis. |
+| 37–41 | gw150914.d_l, m1, m2, m_final, spin_final | (b) | discarded the detection-paper prints (PRL 116, 061102 (2016)) in ledger #452-456 (and #457 redshift), replaced in place by the GWTC-1 Table III prints, which now match the PGI records | none; the five groups agree (Damian, 13:05) |
 
 ## Conflict records
 
@@ -69,18 +69,37 @@ Discarded values are logged in `reports/discarded.md` and `reports/discarded.jso
 | migration.lean.neutrino_panel_rows_vs_pdg | (a) rows not printed by the assigned source / (b) | stage-3 moved 18 neutrino rows to manifests; the stage-3 record Δm²21 7.53e-5 was then discarded as superseded by PDG 2026; conflict record kept |
 | migration.lean.actuarial_panel_vs_ssa_2020 | not a measurement-edition question | 60 SSA rows already moved to row manifests by the stage-3 correction; conflict record kept |
 
+## Dial ledger update (Damian, Dec 9, 2026 13:05)
+
+The ledger rows are updated in place (ids kept) to the newest verified prints; the replaced prints are logged in `reports/discarded.md` section 2.
+- CKM direct, 9 rows (#356-364): PDG 2026 CKM review Eqs. (12.7)-(12.13), (12.15). #356 Vud 0.97367 ± 0.00032 is the same print; the other 8 changed.
+- Monte Carlo masses, 7 rows (#368-374): `mass_width_2026.txt` (c, b, t, H, W, Z, tau). #374 tau is the same print.
+- BBN, 4 rows (#419, #420, #422, #423): PDG 2026 review 24 Eqs. (24.2)-(24.4) and §24.2. #420 Y_p is the same print.
+- #5550 σ0_had: the same print, relabelled to PDG 2026 (Table 10.3).
+- GW150914, 6 rows (#452-457): GWTC-1 Table III replaces the detection-paper prints.
+- `pdg_particle`: 49 of 231 rows changed to the 2026 Monte Carlo file (ids kept). The 2026 file adds one particle, f(2)(2150), which is not imported because `particle_account` has no row for it.
+- Kept because the update needs a decision: ledger #365-367 (m_u, m_d, m_s at 2 GeV). PDG 2026 prints them symmetric with "CL = 90%" (2.16 ± 0.07, 4.70 ± 0.07, 92.9 ± 0.7 MeV), but the approved label mapping has only the PDG-2024 `as_published` row ("asymmetric standard uncertainty") for them, and the new print has no approved label. Adding a mapping row is Damian's call.
+- Narrative text, derived residuals and four dataset/checklist/pathway notes that quoted the old prints were updated: solutions m-H, m-W, m-Z, ckm-row1, Y_p, D_H, Li7_H, tau-n, gw150914; failure rows fields-lithium (z 4.00 → 4.29), fields-deuterium (z 0.17 → 0.47), ckm-uncorrelated (z -2.24 unchanged to two decimals, sum 0.99836).
+- Quoted PDG 2024 review statements (the 0.9983(7) first-row sum, Review 67) are left as quotations of that edition.
+
+## Still different within one edition (not (b))
+
+- m_c, m_w: ledger Monte Carlo prints (1.273, 80.362 ± 0.008) vs the PDG 2026 summary prints (1.2729, 80.3625 ± 0.0077): same edition, different tables or rounding.
+- τ_n: ledger #423 878.4 ± 0.5 s is the PDG 2026 BBN review's print; the PDG 2026 N Baryons listing prints 878.3 ± 0.4 s.
+- m_d, m_s: ledger #366-367 are PDG 2024 (see above).
+
 ## Not in scope (unchanged)
 
 - fsot_unified engine conflicts unified.d-01 .. unified.d-16 (16 conflicts).
 - The predictions store (`data/predictions/` and bulk shards). 20 prediction rows and 5 bulk prediction rows point via `compares_to` at discarded records; they are listed in `reports/discarded.md`.
-- The dial ledger `data/ledger/` (foreign keys).
+- The fsot_unified D-01..D-16 conflicts are unchanged; the predictions store changed only in `compares_to` (see discarded.md section 4).
 
 ## Counts
 
-- **Discarded from active records:** 29, all class (b) older edition.
+- **Discarded from active records:** 31, all class (b) older edition (29 on the first pass, plus `cpp.published.Y_p` and the ironout2 direct |V_tb| 1.010 at 13:05).
   - 4 are CODATA 2018 copies.
-  - 25 are PDG 2022 or PDG 2024 copies.
+  - 27 are PDG 2022 or PDG 2024 copies.
   - The 2 Lean rows with (a) wrong-attribution conflicts (D/H, Li/H) are counted under (b) because their values are the older PDG 2024 prints.
 - **Class (a) discarded on its own:** 0.
 - **Class (c) discarded:** 0. Every (c) member is kept side by side.
-- **Uncertain, kept and listed for Damian:** bbn.y_p, ckm.v_tb (direct 1.010), nufit.sin2_13 (listing vs summary), t_cmb (`cpp.published.T0_K`), and the 5 GW150914 keys.
+- **Uncertain:** none left from the first sift (all five groups decided by Damian, 13:05). Open: the ledger m_u, m_d, m_s rows need a label-mapping decision.

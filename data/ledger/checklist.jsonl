@@ -3,13 +3,13 @@
 {"id": "G", "section": "Constants", "item": "G", "status": "loaded", "detail": "CODATA 2022."}
 {"id": "masses", "section": "Constants", "item": "Electron, muon, proton, tau, quarks, W, Z, Higgs", "status": "loaded", "detail": "Metrology masses from CODATA. Quarks, tau, W, Z, and Higgs from PDG. Light quarks use the printed MS-bar interval, not the Monte Carlo error."}
 {"id": "g2", "section": "Particle", "item": "Muon magnetic anomaly", "status": "loaded", "detail": "2025 world average is the bar. Fermilab-only and the Standard Model value are stored beside it."}
-{"id": "ckm", "section": "Particle", "item": "CKM magnitudes", "status": "loaded", "detail": "Nine direct PDG 2024 magnitudes. Not a unitarity refit."}
+{"id": "ckm", "section": "Particle", "item": "CKM magnitudes", "status": "loaded", "detail": "Nine direct PDG 2026 magnitudes. Not a unitarity refit."}
 {"id": "pmns", "section": "Particle", "item": "PMNS angles and splittings", "status": "partial", "detail": "NuFIT 6.0 with-SK normal ordering is the unique dial, including sin²θ13 = 0.02215 +0.00056/−0.00058 and δCP = 212 +26/−41 degrees. Without-SK rows are stored at use_for_dial = 0. θ13 in degrees was not given an observable. NuFIT 6.1 was not loaded."}
 {"id": "cross", "section": "Particle", "item": "Scattering cross sections", "status": "partial", "detail": "PDG Z hadronic pole cross section is the dial bar. The energy-dependent series is not loaded."}
 {"id": "cmb-scalar", "section": "Early", "item": "Planck 2018 base parameters and T_CMB", "status": "loaded", "detail": "Six base parameters, three derived densities, Fixsen temperature."}
 {"id": "cmb-maps", "section": "Early", "item": "CMB maps and polarization", "status": "registered", "detail": "Planck Legacy Archive. Not copied in."}
 {"id": "bao", "section": "Early", "item": "Baryon acoustic oscillations", "status": "partial", "detail": "DESI DR2 Table IV baseline distances are loaded. Spectra and correlation functions are not."}
-{"id": "bbn", "section": "Early", "item": "Helium, deuterium, lithium", "status": "loaded", "detail": "PDG 2024 recommended abundances. No separate standard-BBN yield center."}
+{"id": "bbn", "section": "Early", "item": "Helium, deuterium, lithium", "status": "loaded", "detail": "PDG 2026 recommended abundances. No separate standard-BBN yield center."}
 {"id": "h0", "section": "Late", "item": "Hubble tension", "status": "loaded", "detail": "Planck 2018 ΛCDM inference and the 2026 local ladder are both dial bars. Two further comparison values are stored and not dial bars."}
 {"id": "snia", "section": "Late", "item": "Type Ia supernova catalog", "status": "partial", "detail": "1701 Pantheon+SH0ES distance moduli are loaded. The STAT+SYS covariance file is stored and hashed. w0 is not recomputed."}
 {"id": "rotation", "section": "Late", "item": "Galaxy rotation curves", "status": "loaded", "detail": "SPARC: 175 galaxies and 3391 curve points. Points are not dial bars."}

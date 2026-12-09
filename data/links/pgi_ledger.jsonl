@@ -110,7 +110,7 @@
 {"key": "nufit.dm2_21", "measurements": [391, 392, 393, 394], "records": ["pgi.nufit60.ic24.no.dm2_21", "pgi.nufit60.ic24.io.dm2_21", "pgi.pdg2026.nu.dm2_21"], "basis": "solar splitting"}
 {"key": "nufit.dm2_3l", "measurements": [395, 396, 397, 398], "records": ["pgi.nufit60.ic24.no.dm2_3l", "pgi.nufit60.ic24.io.dm2_3l", "pgi.pdg2026.nu.dm2_32_no", "pgi.pdg2026.nu.dm2_32_io"], "basis": "atmospheric splitting (NuFIT dm2_3l vs PDG dm2_32 are different definitions)"}
 {"key": "nufit.sin2_12", "measurements": [375, 376, 377, 378], "records": ["pgi.nufit60.ic24.no.sin2_theta12", "pgi.nufit60.ic24.io.sin2_theta12", "pgi.pdg2026.nu.sin2_theta12"], "basis": "NuFIT 6.0 (with/without SK, NO/IO) and PDG 2026"}
-{"key": "nufit.sin2_13", "measurements": [383, 384, 385, 386], "records": ["pgi.nufit60.ic24.no.sin2_theta13", "pgi.nufit60.ic24.io.sin2_theta13", "pgi.pdg2026.nu.sin2_theta13"], "basis": "reactor mixing"}
+{"key": "nufit.sin2_13", "measurements": [383, 384, 385, 386], "records": ["pgi.nufit60.ic24.no.sin2_theta13", "pgi.nufit60.ic24.io.sin2_theta13", "pgi.pdg2026.nu.sin2_theta13"], "basis": "reactor mixing; pgi.pdg2026.nu.sin2_theta13 0.0217 (PDG 2026 summary table) and cpp.published.sin2_13 0.0218 (PDG 2026 listing) are different tables of the same edition, both kept (Damian, Dec 9, 2026)"}
 {"key": "nufit.sin2_23", "measurements": [379, 380, 381, 382], "records": ["pgi.nufit60.ic24.no.sin2_theta23", "pgi.nufit60.ic24.io.sin2_theta23", "pgi.nufit60.ic19.no.sin2_theta23", "pgi.pdg2026.nu.sin2_theta23_no", "pgi.pdg2026.nu.sin2_theta23_io"], "basis": "atmospheric mixing"}
 {"key": "planck2018.ln_as", "measurements": [403], "records": ["pgi.planck2018.ln_as"], "basis": "same Planck 2018 VI Table 2 entry"}
 {"key": "planck2018.n_eff", "measurements": [412], "records": ["pgi.planck2018.n_eff"], "basis": "same Planck 2018 VI Table 2 entry"}
@@ -125,5 +125,5 @@
 {"key": "proton.e_pi0", "measurements": [424], "records": ["pgi.bound.superk2020.proton_e_pi0"], "basis": "same Super-K 2020 limit"}
 {"key": "sigma0_had", "measurements": [5550], "records": ["pgi.pdg2026.sigma_had0"], "basis": "Z hadronic pole cross section"}
 {"key": "skytree.alpha", "measurements": [434], "records": ["pgi.takamoto2020.redshift_alpha"], "basis": "same source (Takamoto 2020)"}
-{"key": "t_cmb", "measurements": [415], "records": ["pgi.fixsen2009.t_cmb"], "basis": "same source (Fixsen 2009)"}
+{"key": "t_cmb", "measurements": [415], "records": ["pgi.fixsen2009.t_cmb"], "basis": "same source (Fixsen 2009); Fixsen 2009 2.72548 K and PDG 2.7255 K (cpp.published.T0_K) are each a source's own print, both kept (Damian, Dec 9, 2026)"}
 {"key": "tau_n", "measurements": [423], "records": ["pgi.pdg2026.neutron_lifetime", "pgi.ucntau2021.neutron_lifetime", "pgi.ucntau2025.neutron_lifetime"], "basis": "free neutron lifetime; different sources and editions"}
