@@ -106,3 +106,18 @@ Vcd (engine 0.22514953904088916) is no longer outside: z 0.2043 against PDG 2026
 
 Items 2 and 3 need a ruling: retire or re-tag the stored D_H prediction, and decide whether Vcd gets a stored prediction
 or leaves the outside list. No data row was changed here.
+
+## Rulings applied Dec 9, 2026 (1:41 and 1:42 PM EST)
+- **Lithium guard removed, approved by Damian Dec 9, 2026.** His reason: toe-data is the refinement funnel toward
+  unification, so residuals are kept as data for refinement rather than blocked by a guard. The recomputed PDG 2026
+  lithium residual (4.2904, `fields-lithium`) stays. The review copy check (the quoted 4.4σ) is unchanged.
+- **D/H kept stored, flagged outside, approved by Damian Dec 9, 2026**; the funnel refines from it. Stored prediction
+  id 15 is kept. Its notes now say "Flagged outside: z = +1.2649 against PDG 2026 (25.08 ± 0.29) × 10^-6". The
+  outside-stored check accepts an outside leaf whose stored prediction carries that flag, and the two count checks
+  leave flagged rows out of the inside count. Nothing else in that check changed.
+- **V_cd moved to the inside list and stored, approved by Damian Dec 9, 2026.** Stored prediction id 32 has the engine
+  output 0.22514953904088916 (leaf POOF*(1+eta_eff), the same as V_us), written by script from `lean_more.bundle()`.
+  z = 0.2043 against PDG 2026 |V_cd| 0.2247 ± 0.0022. Provenance is in its notes.
+- `data/ledger/math_check.jsonl` was refreshed from the fresh verify output. It still held the pre-PDG-2026 values for
+  quadrature:fields-lithium (4.0000, now 4.2904), quadrature:fields-deuterium (0.1727, now 0.4655) and
+  ckm-propagation (-2.2410, now -2.2402). The `gap-leaf:D_H` row became `gap-leaf:Vcd`.

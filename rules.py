@@ -319,7 +319,7 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
     found: dict[str, sqlite3.Row] = {}
     for row in conn.execute(
         """
-        SELECT p.observable_id, p.value_real, p.expression, h.failure_id
+        SELECT p.observable_id, p.value_real, p.expression, p.notes, h.failure_id
         FROM prediction p
         JOIN hypothesis h ON h.id = p.hypothesis_id
         """
@@ -328,7 +328,11 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
             _fail(f"duplicate prediction {row['observable_id']}")
         found[row["observable_id"]] = row
     extra = packed["predictions"]
-    if len(found) != 3 + len(extra):
+    # D/H kept stored, flagged outside, approved by Damian Dec 9, 2026: the funnel refines from it.
+    # A stored prediction whose notes say "Flagged outside:" is accepted on the outside list and is
+    # not counted among the inside leaves.
+    flagged_outside = {k for k, r in found.items() if "Flagged outside:" in (r["notes"] or "")}
+    if len(found) - len(flagged_outside) != 3 + len(extra):
         _fail(f"prediction count {len(found)}")
     key_failure = {
         "leptons": "electroweak-inputs",
@@ -358,7 +362,7 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
             tol=0.0,
         )
     for observable_id, _variant in EXPECTED_OUTSIDE:
-        if observable_id in found:
+        if observable_id in found and observable_id not in flagged_outside:
             _fail(f"{observable_id} is outside the bar and was stored")
     n_hyp = conn.execute("SELECT COUNT(*) AS n FROM hypothesis").fetchone()["n"]
     if n_hyp != 2 + len(packed["hypotheses"]):
@@ -374,7 +378,7 @@ def _replay_gap(conn: sqlite3.Connection, hold) -> None:
         "gap-leaf",
         "inside-count",
         float(len(extra)),
-        float(len(found) - 3),
+        float(len(found) - 3 - len(flagged_outside)),
         "later leaves stored only when inside a dial bar",
         tol=0.0,
     )
@@ -429,12 +433,12 @@ def verify(conn: sqlite3.Connection) -> None:
         if row["kind"] != expect_kind or row["degree_unit"] != "sigma":
             _fail(f"{subject} kind {row['kind']} for z {z}")
 
-    lithium = _degree(conn, "fields-lithium")
+    # Lithium guard removed, approved by Damian Dec 9, 2026. toe-data is the refinement
+    # funnel toward unification, so the recomputed PDG 2026 lithium residual (4.2904,
+    # fields-lithium) is kept as data for refinement rather than blocked by a guard.
     review = _degree(conn, "lithium-review")
     if review["degree_value"] != 4.4 or review["degree_unit"] != "sigma_quoted":
         _fail("lithium review copy")
-    if abs(lithium["degree_value"] - 4.4) <= 0.2:
-        _fail("lithium ledger residual collided with the review's 4.4")
     hold("copy", "lithium-review", 4.4, review["degree_value"], "printed 4.4σ, not the ledger residual")
 
     for subject, observable, solution_id in (
