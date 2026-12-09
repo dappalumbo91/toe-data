@@ -67,13 +67,15 @@ def build(db, meas, seeds, li_rows, base, total0):
     conn.close()
     two = meas[("Li7_H", "pdg_2026_recommended")]
     runs = {r["config"]: r["Li7_H"] for r in li_rows}
+    eng_total = sum(z * z for k, z in base.items() if k[0] != "Li7_H")
     li_rows_out = []
     for cfg, lab in (("base", "FSOT η, PRIMAT rates"), ("nacreii", "FSOT η, NACRE II rates"), ("planck_eta", "Planck η (mainstream reference)")):
         p = runs[cfg]
         z2 = side_z(p, two["value_real"], two["unc_plus"], two["unc_minus"])
         zl = lower_bound_z(p, lb["value_real"], lb["unc_minus"])
         li_rows_out.append({"config": cfg, "label": lab, "Li7_H": p, "z_two_sided": z2, "z_lower_bound": zl,
-                            "total_two_sided": total0 + z2 * z2, "total_lower_bound": total0 + zl * zl})
+                            "total_two_sided": eng_total + z2 * z2, "total_lower_bound": eng_total + zl * zl,
+                            "total_both": eng_total + z2 * z2 + zl * zl, "total_engine_only": eng_total})
     li_bound = {
         "row_two_sided": {"id": two["id"], "printed": two["value_text"], "limit_kind": None, "use_for_dial": two["use_for_dial"]},
         "row_lower_bound": {"id": lb["id"], "printed": lb["value_text"], "limit_kind": lb["limit_kind"], "use_for_dial": lb["use_for_dial"],
@@ -81,10 +83,10 @@ def build(db, meas, seeds, li_rows, base, total0):
                             "mapping": "label-mapping row 6 (pdg-2026, 1sigma, no condition) already maps it to 'standard uncertainty'; no new mapping row needed"},
         "rows": li_rows_out,
         "total_z2_baseline": total0,
-        "total_definition_note": ("Approved by Damian on Dec 9, 2026 (3:45 PM EST): FSOT's Li-7 (the η leaf through PRyMordial with PRIMAT rates, ledger prediction 34) "
-                                  "is the 35th scored leaf, scored one-sided against the lower bound #5555. It scores z = 0, so the total stays 77.3907 and the leaf count "
-                                  "goes from 34 to 35. Had the two-sided row #422 been chosen instead, the total would be 77.3907 + 262.2 = 339.4. The 'if scored against' "
-                                  "columns show both; the stored choice is the lower bound."),
+        "total_definition_note": ("Approved by Damian on Dec 9, 2026 (4:05 PM EST): both lithium rows count, each as its own leaf (one-dial-row rule loosened). FSOT's Li-7 "
+                                  "(the η leaf through PRyMordial with PRIMAT rates) is scored against the lower bound #5555 one-sided (ledger prediction 34, z = 0) and against the two-sided row #422 "
+                                  "with the normal side rule (ledger prediction 35, z = +16.19). The total is 339.4424 over 36 leaves: 34 engine leaves (77.3907) plus the two Li-7 leaves (+262.05). "
+                                  "Before this decision only the bound was scored and the total was 77.3907 over 35 leaves."),
     }
     fs = {"H0": seeds["H0"], "Vud": seeds["Vud"], "Li7_H": runs["base"], "A_Li7": 12 + math.log10(runs["base"])}
     conn = sqlite3.connect(db)

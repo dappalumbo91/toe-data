@@ -243,7 +243,7 @@ def write_md(T):
     p = T["predictions"]
     L += ["", "## 6. Predictions comparison", "", f"- ledger prediction rows (v_score): {p['ledger_prediction_rows']}; bars: " + ", ".join(f"{a} {b}" for a, b in p["v_score_bars"].items()),
           f"- predictions store: {p['store']['main']} main, {p['store']['bulk']} bulk; compares_to: " + ", ".join(f"{a} {b}" for a, b in p["store"]["compares_to"].items()),
-          f"- engine replay (lean_more against the pinned engine): {T['engine_replay']['leaves']} engine leaves plus {T['engine_replay'].get('derived_leaves', 0)} derived leaf (Li-7, one-sided against the lower bound; total z² {T['engine_replay'].get('sum_z2') or 0:.4f} over {T['engine_replay'].get('scored_leaves')} leaves); stops it would raise on the new data: {len(T['engine_replay']['notes_new'])}. Old vs new z in `reports/residuals.md`.", ""]
+          f"- engine replay (lean_more against the pinned engine): {T['engine_replay']['leaves']} engine leaves plus {T['engine_replay'].get('derived_leaves', 0)} derived Li-7 leaves (one-sided against the lower bound #5555 and two-sided against #422; total z² {T['engine_replay'].get('sum_z2') or 0:.4f} over {T['engine_replay'].get('scored_leaves')} leaves); stops it would raise on the new data: {len(T['engine_replay']['notes_new'])}. Old vs new z in `reports/residuals.md`.", ""]
     u = T["ui"]
     L += ["## 7. User interface", "", f"- {u['server']}; endpoints {', '.join(u['endpoints'])}; audit page present: {u['audit_page']}", ""]
     L += ["## Broken or stale after today's changes", "", "| stage | kind | what | what to do |", "|---|---|---|---|"]

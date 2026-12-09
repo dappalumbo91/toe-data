@@ -1,8 +1,8 @@
 {
  "title": "FSOT refinement candidates (report-only)",
- "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, a freeze, a rule, a gate, a tolerance or a stored prediction. The one adopted item (the Δm²32 reading) was applied separately with Damian's approval and is listed under Adopted. Also stored separately with his approval (Dec 9, 2026, 3:45 PM EST): the Li-7 derived leaf (ledger prediction 34, the 35th scored leaf) and the correction-light ledger rows.",
+ "status": "Every candidate is a proposal awaiting Damian's review. This module changes nothing: not the engine, lean_more.py, a freeze, a rule, a gate, a tolerance or a stored prediction. The one adopted item (the Δm²32 reading) was applied separately with Damian's approval and is listed under Adopted. Also stored separately with his approval (Dec 9, 2026, 3:45 PM EST): the Li-7 derived leaves (ledger predictions 34 and 35) and the correction-light ledger rows.",
  "engine_sha256": "aeb2adad6e80f487772c5df90a2e3dda71624ab831a6a83b94ab471ac9aac170",
- "scored_leaves": 35,
+ "scored_leaves": 36,
  "engine_leaves": 34,
  "derived_leaves": [
   {
@@ -14,9 +14,19 @@
    "limit_kind": "lower",
    "predicted": 5.4970027742307e-10,
    "z": 0.0
+  },
+  {
+   "prediction_id": 35,
+   "observable_id": "Li7_H",
+   "variant": "pdg_2026_recommended",
+   "measurement_id": 422,
+   "measured": "(1.45 ± 0.25) × 10^-10",
+   "limit_kind": null,
+   "predicted": 5.4970027742307e-10,
+   "z": 16.188011096922796
   }
  ],
- "sum_z2_baseline": 77.39069323026034,
+ "sum_z2_baseline": 339.44239650435594,
  "baseline": [
   {
    "observable_id": "m_e",
@@ -262,6 +272,13 @@
    "predicted": 5.4970027742307e-10,
    "z": 0.0,
    "bar": "inside"
+  },
+  {
+   "observable_id": "Li7_H",
+   "variant": "pdg_2026_recommended",
+   "predicted": 5.4970027742307e-10,
+   "z": 16.188011096922796,
+   "bar": "outside"
   }
  ],
  "candidates": [
@@ -393,8 +410,8 @@
      "bar_after": "inside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 77.30043668590592,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 339.3521399600015,
    "delta_sum_z2": -0.09025654435441766,
    "delta_sum_z2_without_h0dn_row": -0.09025654435441766,
    "inside_broken": [],
@@ -491,10 +508,10 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 70.47440015199979,
-   "delta_sum_z2": -6.916293078260551,
-   "delta_sum_z2_without_h0dn_row": -6.916293078260555,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 332.52610342609535,
+   "delta_sum_z2": -6.916293078260594,
+   "delta_sum_z2_without_h0dn_row": -6.916293078260537,
    "inside_broken": [
     "sin2_13",
     "delta_cp",
@@ -548,8 +565,8 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 376.0541610396294,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 638.105864313725,
    "delta_sum_z2": 298.663467809369,
    "delta_sum_z2_without_h0dn_row": 298.663467809369,
    "inside_broken": [
@@ -592,9 +609,9 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 441.61806609645635,
-   "delta_sum_z2": 364.227372866196,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 703.669769370552,
+   "delta_sum_z2": 364.22737286619605,
    "delta_sum_z2_without_h0dn_row": 364.22737286619605,
    "inside_broken": [],
    "outside_to_inside": [],
@@ -643,10 +660,10 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 89.31074653399995,
-   "delta_sum_z2": 11.920053303739607,
-   "delta_sum_z2_without_h0dn_row": -3.968041255087705,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 351.36244980809556,
+   "delta_sum_z2": 11.920053303739621,
+   "delta_sum_z2_without_h0dn_row": -3.968041255087712,
    "inside_broken": [],
    "outside_to_inside": [
     "H0"
@@ -684,8 +701,8 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 78.7787956969609,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 340.8304989710565,
    "delta_sum_z2": 1.388102466700559,
    "delta_sum_z2_without_h0dn_row": 1.388102466700559,
    "inside_broken": [
@@ -725,10 +742,10 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 92.03075058441775,
-   "delta_sum_z2": 14.640057354157406,
-   "delta_sum_z2_without_h0dn_row": 14.640057354157399,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 354.0824538585133,
+   "delta_sum_z2": 14.640057354157364,
+   "delta_sum_z2_without_h0dn_row": 14.64005735415742,
    "inside_broken": [
     "omega_c"
    ],
@@ -802,10 +819,10 @@
      "bar_after": "inside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 93.81358584901713,
-   "delta_sum_z2": 16.42289261875679,
-   "delta_sum_z2_without_h0dn_row": -3.87615941361188,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 355.86528912311275,
+   "delta_sum_z2": 16.422892618756805,
+   "delta_sum_z2_without_h0dn_row": -3.8761594136119015,
    "inside_broken": [],
    "outside_to_inside": [
     "H0"
@@ -879,10 +896,10 @@
      "bar_after": "outside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 112.4674667410294,
-   "delta_sum_z2": 35.07677351076906,
-   "delta_sum_z2_without_h0dn_row": 0.9792705536331425,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 374.519170015125,
+   "delta_sum_z2": 35.076773510769044,
+   "delta_sum_z2_without_h0dn_row": 0.979270553633171,
    "inside_broken": [
     "Omega_m",
     "Omega_L"
@@ -919,10 +936,10 @@
      "bar_after": "inside"
     }
    ],
-   "sum_z2_before": 77.39069323026034,
-   "sum_z2_after": 77.31852467256064,
-   "delta_sum_z2": -0.07216855769969754,
-   "delta_sum_z2_without_h0dn_row": -0.07216855769969044,
+   "sum_z2_before": 339.44239650435594,
+   "sum_z2_after": 339.37022794665626,
+   "delta_sum_z2": -0.07216855769968333,
+   "delta_sum_z2_without_h0dn_row": -0.07216855769968333,
    "inside_broken": [],
    "outside_to_inside": [],
    "verdict": "improves the total without breaking an inside leaf"
@@ -933,7 +950,7 @@
    "ckm-exact",
    "cosmo-flat-lambda"
   ],
-  "sum_z2_after": 77.22826812820624
+  "sum_z2_after": 339.27997140230184
  },
  "adopted": [
   {
@@ -2229,7 +2246,7 @@
     "id": 422,
     "printed": "(1.45 ± 0.25) × 10^-10",
     "limit_kind": null,
-    "use_for_dial": 0
+    "use_for_dial": 1
    },
    "row_lower_bound": {
     "id": 5555,
@@ -2248,7 +2265,9 @@
      "z_two_sided": 16.188011096922796,
      "z_lower_bound": 0.0,
      "total_two_sided": 339.44239650435594,
-     "total_lower_bound": 77.39069323026034
+     "total_lower_bound": 77.39069323026034,
+     "total_both": 339.44239650435594,
+     "total_engine_only": 77.39069323026034
     },
     {
      "config": "nacreii",
@@ -2257,7 +2276,9 @@
      "z_two_sided": 15.011232459924688,
      "z_lower_bound": 0.0,
      "total_two_sided": 302.72779319615694,
-     "total_lower_bound": 77.39069323026034
+     "total_lower_bound": 77.39069323026034,
+     "total_both": 302.72779319615694,
+     "total_engine_only": 77.39069323026034
     },
     {
      "config": "planck_eta",
@@ -2266,11 +2287,13 @@
      "z_two_sided": 16.06678481537289,
      "z_lower_bound": 0.0,
      "total_two_sided": 335.53226753375725,
-     "total_lower_bound": 77.39069323026034
+     "total_lower_bound": 77.39069323026034,
+     "total_both": 335.53226753375725,
+     "total_engine_only": 77.39069323026034
     }
    ],
-   "total_z2_baseline": 77.39069323026034,
-   "total_definition_note": "Approved by Damian on Dec 9, 2026 (3:45 PM EST): FSOT's Li-7 (the η leaf through PRyMordial with PRIMAT rates, ledger prediction 34) is the 35th scored leaf, scored one-sided against the lower bound #5555. It scores z = 0, so the total stays 77.3907 and the leaf count goes from 34 to 35. Had the two-sided row #422 been chosen instead, the total would be 77.3907 + 262.2 = 339.4. The 'if scored against' columns show both; the stored choice is the lower bound."
+   "total_z2_baseline": 339.44239650435594,
+   "total_definition_note": "Approved by Damian on Dec 9, 2026 (4:05 PM EST): both lithium rows count, each as its own leaf (one-dial-row rule loosened). FSOT's Li-7 (the η leaf through PRyMordial with PRIMAT rates) is scored against the lower bound #5555 one-sided (ledger prediction 34, z = 0) and against the two-sided row #422 with the normal side rule (ledger prediction 35, z = +16.19). The total is 339.4424 over 36 leaves: 34 engine leaves (77.3907) plus the two Li-7 leaves (+262.05). Before this decision only the bound was scored and the total was 77.3907 over 35 leaves."
   },
   "ledger_rows": [
    {

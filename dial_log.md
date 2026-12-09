@@ -105,6 +105,13 @@ Copy the block below to the top of the entries, above the older ones. Status is 
 - Boundary: this is a derived leaf, not an engine leaf; it is consistent only because the bound is one-sided. The abundance is still a factor 3.8 above the plateau; a bound cannot tell a high prediction from a correct one.
 - Do not: Score it against the two-sided row and the one-sided row in the same total. Retune η or add a depletion factor to move it.
 
+### 2026-12-09 — both lithium rows scored (4:05 PM EST)
+- Status: stored (Damian: "Loosen the one-row rule so both lithium rows count"). Held-out count stays 0.
+- Tried: the same Li-7 derived value against #422 (two-sided, normal side rule) and #5555 (lower bound, one-sided), each as its own leaf. #422 is a dial bar again.
+- Result: z = +16.188 against #422 (z² = 262.05) and z = 0 against #5555. 36 leaves; total z² 339.4424 (was 77.3907 over 35).
+- Boundary: the rule change is approved by Damian, Dec 9, 2026, and applies only to the Li-7 pair. No new freeze: the total went up.
+- Do not: Average or combine the two lithium rows. Extend the multi-dial allowance to other observables without asking.
+
 ## Still open
 
 These have no entry above that closes them.

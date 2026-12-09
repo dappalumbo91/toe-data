@@ -102,7 +102,7 @@ RULES: tuple[tuple[int, str, str, str], ...] = (
         15,
         "derived-leaf",
         "Replay of the derived Li-7 leaf",
-        "FSOT's Li-7 prediction is its η leaf POOF^11/(π·γ) run through standard BBN (PRyMordial, PRIMAT key rates), not an engine leaf (Damian, Dec 9, 2026, 3:45 PM EST). The stored value must equal PRyMordial's stored output in vendor/bbn-prymordial/results.json, that file's η must equal a fresh evaluation of the pinned engine's η leaf, and the leaf is scored one-sided against the PDG 2026 lower bound (ledger row 5555): z = 0 at or above the bound, (predicted − bound) / unc_minus below it. NACRE II is noted beside it and is not stored. This replay does not clear fields-lithium and does not touch the engine or the Lean freezes.",
+        "FSOT's Li-7 prediction is its η leaf POOF^11/(π·γ) run through standard BBN (PRyMordial, PRIMAT key rates), not an engine leaf (Damian, Dec 9, 2026, 3:45 PM EST). The stored value must equal PRyMordial's stored output in vendor/bbn-prymordial/results.json, that file's η must equal a fresh evaluation of the pinned engine's η leaf, and the leaf is scored one-sided against the PDG 2026 lower bound (ledger row 5555): z = 0 at or above the bound, (predicted − bound) / unc_minus below it. NACRE II is noted beside it and is not stored. This replay does not clear fields-lithium and does not touch the engine or the Lean freezes. Approved by Damian, Dec 9, 2026 (4:05 PM EST: keep this check). Since 4:05 PM EST the derived Li-7 value is stored twice, against the lower bound #5555 (prediction 34, one-sided) and against the two-sided row #422 (prediction 35, normal side rule, z = +16.188), and both dial rows count; the one-dial-row-per-observable gate is loosened only for this pair, where each row is a separate approved reading mapped by approved mapping row 6. Justification: independent measurements of different kinds (a direct measurement and a bound) are both evidence, and the discard rule says genuine disagreements stay side by side.",
     ),
 )
 
@@ -146,7 +146,18 @@ def _codata(conn: sqlite3.Connection, quantity: str) -> sqlite3.Row:
     return row
 
 
+# One-dial-row-per-observable gate, loosened (approved by Damian, Dec 9, 2026, 4:05 PM EST): several dial rows for one observable
+# are allowed only for the observables listed here, and only if each dial row is a separate approved source/mapping row (checked in
+# _derived_dial_pair). Each such row is scored as its own leaf. Justification: independent measurements of different kinds (a direct
+# measurement and a bound) are both evidence, and the discard rule says genuine disagreements stay side by side.
+# For Li7_H the two dial rows are #422 (PDG 2026 eq. 24.4, two-sided) and #5555 (the same printed value read as a lower bound, approved
+# 3:33 PM EST); mapping row 6 maps both (pdg-2026, 1sigma). The quadrature check below uses the two-sided row, whose stored residual it reproduces.
+MULTI_DIAL = {"Li7_H": "pdg_2026_recommended"}
+
+
 def _dial(conn: sqlite3.Connection, observable: str, variant: str | None = None) -> sqlite3.Row:
+    if variant is None and observable in MULTI_DIAL:
+        variant = MULTI_DIAL[observable]
     if variant is None:
         sql = """
             SELECT value_real, unc_plus, unc_minus FROM measurement
@@ -319,6 +330,31 @@ def _replay_catalog(conn: sqlite3.Connection, hold) -> None:
     )
 
 
+def _derived_dial_pair(conn: sqlite3.Connection) -> None:
+    """Multi-dial gate for the observables in MULTI_DIAL (approved by Damian, Dec 9, 2026, 4:05 PM EST): each dial row must be a separate approved
+    source/mapping, i.e. its own source label mapped by exactly one approved mapping row, or its own approved limit reading. Exactly the Li-7 pair
+    is allowed: #422 two-sided and #5555 lower bound, both from pdg-2026 and mapped by row 6. Any other observable with several dial rows fails."""
+    from toedata import labels
+
+    for obs in [r["observable_id"] for r in conn.execute(
+            "SELECT observable_id FROM measurement WHERE use_for_dial = 1 AND observable_id IS NOT NULL GROUP BY observable_id HAVING COUNT(*) > 1")]:
+        if obs not in MULTI_DIAL and obs != "H0":
+            _fail(f"{obs}: several dial rows, not approved")
+    rows = conn.execute(
+        """
+        SELECT m.id, m.source_id, m.limit_kind, m.confidence, e.value_exact_status
+        FROM measurement m JOIN measurement_exact e ON e.measurement_id = m.id
+        WHERE m.observable_id = 'Li7_H' AND m.use_for_dial = 1 ORDER BY m.id
+        """
+    ).fetchall()
+    if [r["id"] for r in rows] != [422, 5555] or [r["limit_kind"] for r in rows] != [None, "lower"]:
+        _fail(f"Li7_H dial rows {[(r['id'], r['limit_kind']) for r in rows]}")
+    for r in rows:
+        hits = labels.match("measurement", r["source_id"], r["confidence"], {"value_exact_status": r["value_exact_status"], "limit": r["limit_kind"] is not None})
+        if len(hits) != 1 or not (hits[0]["approved"] or "").startswith("Approved by Damian"):
+            _fail(f"Li7_H dial row {r['id']}: {len(hits)} approved mapping rows apply")
+
+
 def _replay_derived(conn: sqlite3.Connection, hold) -> None:
     """Rule 15: the derived Li-7 leaf (Damian, Dec 9, 2026, 3:45 PM EST). The stored value must equal PRyMordial's stored output for FSOT's
     engine η leaf, that η must equal a fresh evaluation on the pinned engine, and the one-sided score against the lower bound must hold."""
@@ -335,22 +371,30 @@ def _replay_derived(conn: sqlite3.Connection, hold) -> None:
         WHERE p.run_id != 1
         """
     ).fetchall()
-    if len(rows) != 1 or rows[0]["observable_id"] != "Li7_H":
+    if sorted(r["observable_id"] for r in rows) != ["Li7_H", "Li7_H"]:
         _fail(f"derived predictions {[r['observable_id'] for r in rows]}")
-    row = rows[0]
+    by_limit = {r["limit_kind"]: r for r in rows}
+    if set(by_limit) != {"lower", None}:
+        _fail(f"derived Li-7 leaves are not one lower-bound row and one two-sided row: {sorted(map(str, by_limit))}")
+    row, two = by_limit["lower"], by_limit[None]
     leaf = derived.li7_leaf()
     F = _engine()[0]
     eta = float(F.POOF ** 11 / (F.PI * F.GAMMA))
-    if row["expression"] != leaf["expression"]:
-        _fail("Li7_H derived expression")
-    if row["limit_kind"] != "lower" or row["use_for_dial"] != 1:
-        _fail("Li7_H derived leaf is not scored against a lower-limit dial row")
+    for r in rows:
+        if r["expression"] != leaf["expression"] or abs(r["value_real"] - leaf["value"]) > 0.0:
+            _fail("Li7_H derived expression or value")
+        if r["use_for_dial"] != 1:
+            _fail("Li7_H derived leaf is not scored against a dial row")
     hold("derived-leaf", "Li7_H-eta-leaf", eta, leaf["eta"], "engine eta leaf POOF^11/(pi*gamma) against the eta given to PRyMordial", tol=1e-9)
     hold("derived-leaf", "Li7_H-replay", leaf["value"], row["value_real"], "PRyMordial output (PRIMAT rates) at the engine eta leaf; stored value equals results.json", tol=0.0)
     z = derived.one_sided_z(row["value_real"], row["bound"], row["unc_plus"], row["unc_minus"], row["limit_kind"])
     hold("derived-leaf", "Li7_H-one-sided-z", float(z), 0.0,
-         "lower bound: z = 0 at or above 1.45e-10, (pred - bound)/unc_minus below it; the stored prediction is at or above the bound, so z = 0", tol=0.0)
-    hold("derived-leaf", "leaf-count", float(len(rows)), 1.0, "one derived leaf beside the 34 engine leaves", tol=0.0)
+         "lower bound #5555: z = 0 at or above 1.45e-10, (pred - bound)/unc_minus below it; the stored prediction is at or above the bound, so z = 0", tol=0.0)
+    z2 = derived.one_sided_z(two["value_real"], two["bound"], two["unc_plus"], two["unc_minus"], two["limit_kind"])
+    hold("derived-leaf", "Li7_H-two-sided-z", float(z2), 16.188011096922796,
+         "two-sided row #422, normal side rule (Damian, Dec 9, 2026, 4:05 PM EST: both lithium rows count, each as its own leaf)", tol=5e-4)
+    hold("derived-leaf", "leaf-count", float(len(rows)), 2.0, "two derived Li-7 leaves beside the 34 engine leaves: 36 leaves in the total", tol=0.0)
+    _derived_dial_pair(conn)
 
 
 def _replay_gap(conn: sqlite3.Connection, hold) -> None:
@@ -844,7 +888,9 @@ def verify(conn: sqlite3.Connection) -> None:
         row["observable_id"]
         for row in conn.execute("SELECT DISTINCT observable_id FROM v_tension")
     }
-    if tension != {"H0"}:
+    # Tension set: H0 (two dial bars) and, since 2026-12-09 4:05 PM EST (Damian: loosen the one-row rule so both lithium rows count),
+    # Li7_H with its two-sided row and its lower-bound row.
+    if tension != {"H0"} | set(MULTI_DIAL):
         _fail(f"tension set {sorted(tension)}")
     hold(
         "missing-form",

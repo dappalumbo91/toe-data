@@ -72,12 +72,17 @@ class FsotRefine(unittest.TestCase):
         base = next(r for r in lb["rows"] if r["config"] == "base")
         self.assertEqual(base["z_lower_bound"], 0.0)
         self.assertGreater(base["z_two_sided"], 10)
-        # Li-7 is the 35th scored leaf, one-sided, z = 0: the total is unchanged
-        self.assertEqual(d["scored_leaves"], 35)
+        # Both lithium rows count (Damian, Dec 9, 2026, 4:05 PM EST): two derived Li-7 leaves, 36 scored leaves
+        self.assertEqual(d["scored_leaves"], 36)
         self.assertEqual(d["engine_leaves"], 34)
-        self.assertEqual([x["observable_id"] for x in d["derived_leaves"]], ["Li7_H"])
-        self.assertEqual(d["derived_leaves"][0]["z"], 0.0)
-        self.assertAlmostEqual(d["sum_z2_baseline"], 77.3907, places=3)
+        self.assertEqual([x["observable_id"] for x in d["derived_leaves"]], ["Li7_H", "Li7_H"])
+        self.assertEqual(sorted(x["measurement_id"] for x in d["derived_leaves"]), [422, 5555])
+        self.assertEqual(lb["row_two_sided"]["use_for_dial"], 1)
+        self.assertEqual(lb["row_lower_bound"]["use_for_dial"], 1)
+        z = {x["measurement_id"]: x["z"] for x in d["derived_leaves"]}
+        self.assertEqual(z[5555], 0.0)
+        self.assertAlmostEqual(z[422], 16.188, places=3)
+        self.assertAlmostEqual(d["sum_z2_baseline"], 339.4424, places=3)
         self.assertAlmostEqual(lb["total_z2_baseline"], d["sum_z2_baseline"])
         # every correction-light row is in the ledger with a mapped label and is not a dial bar
         self.assertEqual(len(cl["ledger_rows"]), 10)

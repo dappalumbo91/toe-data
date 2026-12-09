@@ -40,3 +40,13 @@ The engine itself (engine/FSOT-2.1-Lean, pinned AEB2AD) and the FSOT-2.1-Lean re
 - Look-elsewhere caveat: the lower-bound reading was chosen after the +16σ miss was seen. It is the review's own wording, but a one-sided score cannot fail by being too high.
   A prediction below the bound would score against it.
 - Replay: `rules.py` rule 15 (`derived-leaf`). The engine, `lean_more.py` and the Lean freezes are not changed.
+
+## Both lithium rows count (approved by Damian, 2026-12-09, 4:05 PM EST)
+
+- Damian: "Loosen the one-row rule so both lithium rows count." The dial swap of 3:45 PM EST is undone: #422 (two-sided) is a dial bar again (`use_for_dial` 1), and #5555 (PDG lower bound) stays a dial bar.
+- Stored predictions: prediction 34 (against #5555, one-sided, z = 0, `inside_limit`) and prediction 35 (same value, against #422, normal side rule, z = +16.188, outside). Both are on theory run 2.
+- Rule change, **approved by Damian, Dec 9, 2026**: the one-dial-row-per-observable gate (`rules.py` `_dial`, and the tension-set check) is loosened in the narrowest way. Several dial rows for one observable are allowed only for
+  Li-7 (and the pre-existing H0 pair), and only when each row is a separate approved source/mapping: checked by `_derived_dial_pair`, which requires the Li-7 dial rows to be exactly #422 (two-sided) and #5555 (lower bound), both from pdg-2026,
+  each mapped by exactly one approved mapping row (row 6). Each row is scored as its own leaf. Justification: independent measurements of different kinds (a direct measurement and a bound) are both evidence, and the discard rule says genuine disagreements stay side by side.
+- Effect: 36 scored leaves (34 engine + 2 Li-7); total z² 339.4424 = 77.3907 + 262.0517 (#422's z²). No new freeze is made: the freeze rule only allows a freeze with a lower total z².
+- Rule 15 (`derived-leaf`, the Li-7 recompute check) is kept: **approved by Damian, Dec 9, 2026** (4:05 PM EST).

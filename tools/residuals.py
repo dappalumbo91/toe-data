@@ -259,12 +259,12 @@ def write_md(r):
     if r.get("derived"):
         t = r["totals"]
         L += ["", "## E. Derived leaves (not engine leaves) and the total", "",
-              "Approved by Damian on Dec 9, 2026 (3:45 PM EST). Li-7 is FSOT's η leaf through PRyMordial (PRIMAT rates), scored one-sided against the PDG 2026 lower bound (ledger row 5555): "
+              "Approved by Damian on Dec 9, 2026 (3:45 PM EST). Li-7 is FSOT's η leaf through PRyMordial (PRIMAT rates), scored as two leaves: one-sided against the PDG 2026 lower bound (ledger row 5555) and two-sided against row 422 (Damian, 4:05 PM EST: both lithium rows count): "
               "z = 0 at or above the bound, (predicted − bound) / unc_minus below it.", "",
               "| prediction | observable | predicted | bar | z | bar state |", "|---|---|---|---|---|---|"]
         for d_ in r["derived"]:
             L.append(f"| {d_['prediction_id']} | {d_['observable_id']} | {d_['predicted']:.6g} | #{d_['measurement_id']} {d_['measured']} ({d_['limit_kind']} limit) | {f(d_['z'])} | {d_['bar']} |")
-        L += ["", f"Total z²: {t['sum_z2']:.4f} over {t['leaves']} leaves ({t['engine_leaves']} engine leaves, {t['sum_z2_engine']:.4f}; {t['derived_leaves']} derived leaf, 0).", ""]
+        L += ["", f"Total z²: {t['sum_z2']:.4f} over {t['leaves']} leaves ({t['engine_leaves']} engine leaves, {t['sum_z2_engine']:.4f}; {t['derived_leaves']} derived Li-7 leaves, {sum(d_['z'] ** 2 for d_ in r['derived']):.4f}).", ""]
     (ROOT / "reports" / "residuals.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
 

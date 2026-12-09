@@ -1,5 +1,5 @@
 {
- "head": "0fba3ae",
+ "head": "8936b79",
  "sources": {
   "ledger_source_rows": 35,
   "source_registry": 1750,
@@ -45,7 +45,7 @@
    "dataset": 13,
    "checklist": 22,
    "theory_run": 2,
-   "prediction": 34,
+   "prediction": 35,
    "sparc_galaxy": 175,
    "sparc_point": 3391,
    "sparc_baryon": 3391,
@@ -64,7 +64,7 @@
    "hypothesis": 12,
    "dial_target": 16,
    "math_rule": 15,
-   "math_check": 95
+   "math_check": 96
   },
   "measurement_by_source": {
    "sparc": 3391,
@@ -96,7 +96,7 @@
    "gw170817-h0-2017": 1,
    "molaro-2024": 1
   },
-  "dial_bars": 71,
+  "dial_bars": 72,
   "label_mapping_rows": 44,
   "sources_without_rows": [
    "cern-open",
@@ -111,7 +111,7 @@
   "solution": 83,
   "failure": 39,
   "closure_check": 17,
-  "math_check": 95
+  "math_check": 96
  },
  "rules_verify": {
   "engine_present": true,
@@ -120,10 +120,10 @@
   "error": null
  },
  "predictions": {
-  "ledger_prediction_rows": 34,
+  "ledger_prediction_rows": 35,
   "v_score_bars": {
    "inside": 32,
-   "outside": 1,
+   "outside": 2,
    "inside_limit": 1
   },
   "store": {
@@ -140,9 +140,9 @@
  "engine_replay": {
   "engine_present": true,
   "leaves": 34,
-  "derived_leaves": 1,
-  "scored_leaves": 35,
-  "sum_z2": 77.39069323026034,
+  "derived_leaves": 2,
+  "scored_leaves": 36,
+  "sum_z2": 339.44239650435594,
   "notes_new": []
  },
  "ui": {
@@ -163,6 +163,12 @@
    "severity": "info",
    "what": "v_score D_H (pdg_2026_recommended) z=+1.265 is outside",
    "fix": "kept stored and flagged outside (Damian, Dec 9, 2026; README says so)"
+  },
+  {
+   "stage": "predictions",
+   "severity": "stale",
+   "what": "v_score Li7_H (pdg_2026_recommended) z=+16.188 is outside",
+   "fix": "README still says every stored prediction is inside a bar"
   }
  ]
 }
